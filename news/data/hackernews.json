@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-11-29T12:47:16+00:00",
+  "updated_at": "2026-11-29T20:58:01+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "hot": "116"
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "hot": "341"
     },
     {
       "rank": 2,
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "hot": "124"
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "hot": "172"
     },
     {
       "rank": 3,
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "hot": "198"
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "hot": "156"
     },
     {
       "rank": 4,
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "hot": "339"
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "hot": "117"
     },
     {
       "rank": 5,
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "hot": "50"
+      "title": "How the US Economy Works – an interactive map",
+      "url": "https://economy.fogpier.com/",
+      "hot": "18"
     },
     {
       "rank": 6,
-      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-      "url": "https://akkartik.name/post/straumli",
-      "hot": "26"
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "hot": "60"
     },
     {
       "rank": 7,
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "hot": "79"
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "hot": "534"
     },
     {
       "rank": 8,
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "hot": "173"
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "hot": "165"
     },
     {
       "rank": 9,
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "hot": "160"
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "hot": "53"
     },
     {
       "rank": 10,
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "hot": "351"
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "hot": "72"
     }
   ]
 }

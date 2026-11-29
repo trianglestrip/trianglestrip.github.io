@@ -1,44 +1,44 @@
 {
   "source": "producthunt",
   "title": "Product Hunt",
-  "updated_at": "2026-11-29T12:46:32+00:00",
+  "updated_at": "2026-11-29T20:57:21+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "Aide",
+      "url": "https://www.producthunt.com/products/aide-4",
+      "hot": "2026-11-23T23:56:31-08:00"
+    },
+    {
+      "rank": 2,
       "title": "Voice Cursor",
       "url": "https://www.producthunt.com/products/voice-cursor",
       "hot": "2026-11-26T03:18:18-08:00"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "GLM-5.4",
+      "url": "https://www.producthunt.com/products/z-ai",
+      "hot": "2026-11-23T02:05:45-08:00"
+    },
+    {
+      "rank": 4,
       "title": "Nashra",
       "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
       "hot": "2026-10-17T23:29:11-07:00"
     },
     {
-      "rank": 3,
-      "title": "Rudimate",
-      "url": "https://www.producthunt.com/products/rudimate",
-      "hot": "2026-11-24T03:44:31-08:00"
-    },
-    {
-      "rank": 4,
-      "title": "T-Scriptor for iPhone & iPad",
-      "url": "https://www.producthunt.com/products/t-scriptor",
-      "hot": "2026-11-23T11:46:30-08:00"
-    },
-    {
       "rank": 5,
-      "title": "mellow",
-      "url": "https://www.producthunt.com/products/mellow-9",
-      "hot": "2026-11-25T05:58:17-08:00"
+      "title": "Earth Now",
+      "url": "https://www.producthunt.com/products/earth-now",
+      "hot": "2026-11-13T05:24:22-08:00"
     },
     {
       "rank": 6,
-      "title": "Yalqen Browser",
-      "url": "https://www.producthunt.com/products/yalqen-browser",
-      "hot": "2026-11-28T11:46:05-08:00"
+      "title": "DissNation",
+      "url": "https://www.producthunt.com/products/dissnation",
+      "hot": "2026-11-25T09:53:27-08:00"
     },
     {
       "rank": 7,
@@ -48,21 +48,21 @@
     },
     {
       "rank": 8,
-      "title": "GLM-5.4",
-      "url": "https://www.producthunt.com/products/z-ai",
-      "hot": "2026-11-23T02:05:45-08:00"
+      "title": "Nextcloud Office Desktop",
+      "url": "https://www.producthunt.com/products/nextcloud",
+      "hot": "2026-11-26T17:57:55-08:00"
     },
     {
       "rank": 9,
-      "title": "Aide",
-      "url": "https://www.producthunt.com/products/aide-4",
-      "hot": "2026-11-23T23:56:31-08:00"
+      "title": "IconJar 3",
+      "url": "https://www.producthunt.com/products/iconjar",
+      "hot": "2026-11-21T13:55:50-08:00"
     },
     {
       "rank": 10,
-      "title": "Earth Now",
-      "url": "https://www.producthunt.com/products/earth-now",
-      "hot": "2026-11-13T05:24:22-08:00"
+      "title": "mellow",
+      "url": "https://www.producthunt.com/products/mellow-9",
+      "hot": "2026-11-25T05:58:17-08:00"
     }
   ]
 }

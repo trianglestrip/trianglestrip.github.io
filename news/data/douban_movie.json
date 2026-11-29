@@ -1,7 +1,7 @@
 {
   "source": "douban_movie",
   "title": "豆瓣电影",
-  "updated_at": "2026-11-29T12:46:48+00:00",
+  "updated_at": "2026-11-29T20:57:35+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,51 +12,51 @@
     },
     {
       "rank": 2,
-      "title": "今天是太阳雨",
-      "url": "https://movie.douban.com/subject/36689621/",
-      "hot": "评分 7.9"
-    },
-    {
-      "rank": 3,
-      "title": "饥饿游戏：收获日出",
-      "url": "https://movie.douban.com/subject/36915988/",
-      "hot": "评分 6.3"
-    },
-    {
-      "rank": 4,
-      "title": "我的有罪之人",
-      "url": "https://movie.douban.com/subject/37806882/",
-      "hot": "评分 8.5"
-    },
-    {
-      "rank": 5,
       "title": "欢迎来龙餐馆",
       "url": "https://movie.douban.com/subject/35811064/",
       "hot": "评分 8.7"
     },
     {
+      "rank": 3,
+      "title": "今天是太阳雨",
+      "url": "https://movie.douban.com/subject/36689621/",
+      "hot": "评分 7.9"
+    },
+    {
+      "rank": 4,
+      "title": "饥饿游戏：收获日出",
+      "url": "https://movie.douban.com/subject/36915988/",
+      "hot": "评分 6.3"
+    },
+    {
+      "rank": 5,
+      "title": "我的有罪之人",
+      "url": "https://movie.douban.com/subject/37806882/",
+      "hot": "评分 8.5"
+    },
+    {
       "rank": 6,
+      "title": "泥面人",
+      "url": "https://movie.douban.com/subject/37154591/",
+      "hot": "评分 7.9"
+    },
+    {
+      "rank": 7,
       "title": "可能的爱",
       "url": "https://movie.douban.com/subject/36847425/",
       "hot": "评分 8.6"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "凡人修仙传 年番4",
       "url": "https://movie.douban.com/subject/37457082/",
       "hot": "评分 7.7"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "八仙！",
       "url": "https://movie.douban.com/subject/36882191/",
       "hot": "评分 8.2"
-    },
-    {
-      "rank": 9,
-      "title": "泥面人",
-      "url": "https://movie.douban.com/subject/37154591/",
-      "hot": "评分 7.9"
     },
     {
       "rank": 10,

@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-11-29T12:47:03+00:00",
+  "updated_at": "2026-11-29T20:57:53+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "AI Agent 工程化开发实战（十二）：MCP 与模型无关——接入外部工具生态、切换模型",
-      "url": "https://blog.csdn.net/xiaobing259/article/details/171438331",
-      "hot": "17284"
+      "title": "集中式与分布式怎么选？谈谈金仓数据库的架构取舍",
+      "url": "https://blog.csdn.net/lrq13965748542/article/details/171490905",
+      "hot": "19798"
     },
     {
       "rank": 2,
-      "title": "集中式与分布式怎么选？谈谈金仓数据库的架构取舍",
-      "url": "https://blog.csdn.net/lrq13965748542/article/details/171490905",
-      "hot": "16228"
+      "title": "AI Agent 工程化开发实战（十二）：MCP 与模型无关——接入外部工具生态、切换模型",
+      "url": "https://blog.csdn.net/xiaobing259/article/details/171438331",
+      "hot": "17129"
     },
     {
       "rank": 3,
-      "title": "【Linux网络】GET 和 POST 真的只是参数位置不同吗？从 HTTP 请求方法、抓包分析到长连接与路由实战",
-      "url": "https://blog.csdn.net/2402_87731470/article/details/171112894",
-      "hot": "13652"
+      "title": "AI技术学习｜检索增强生成：Embedding、向量数据库与Java RAG实现原理",
+      "url": "https://blog.csdn.net/2401_86112610/article/details/171095791",
+      "hot": "14904"
     },
     {
       "rank": 4,
-      "title": "AI技术学习｜检索增强生成：Embedding、向量数据库与Java RAG实现原理",
-      "url": "https://blog.csdn.net/2401_86112610/article/details/171095791",
-      "hot": "13289"
+      "title": "【AI大模型接入SDK】项目总结",
+      "url": "https://blog.csdn.net/2401_89899187/article/details/170774525",
+      "hot": "13857"
     },
     {
       "rank": 5,
-      "title": "AI文本水印：生成机制、统计检测与误报",
-      "url": "https://blog.csdn.net/weixin_74809706/article/details/170927066",
-      "hot": "13009"
+      "title": "【AI智能体】Codex 实现生产级服务迁移实战操作详解",
+      "url": "https://blog.csdn.net/zhangcongyi420/article/details/169366438",
+      "hot": "12434"
     },
     {
       "rank": 6,
       "title": "LSTM：给记忆的时间常数一个专职旋钮",
       "url": "https://blog.csdn.net/2604_97288100/article/details/171593775",
-      "hot": "12116"
+      "hot": "12272"
     },
     {
       "rank": 7,
-      "title": "【AI大模型接入SDK】项目总结",
-      "url": "https://blog.csdn.net/2401_89899187/article/details/170774525",
-      "hot": "12019"
+      "title": "Nacos 是个啥？怎么在自己电脑上跑起来？（一）",
+      "url": "https://blog.csdn.net/2502_93799892/article/details/171598617",
+      "hot": "11735"
     },
     {
       "rank": 8,
-      "title": "Nacos 是个啥？怎么在自己电脑上跑起来？（一）",
-      "url": "https://blog.csdn.net/2502_93799892/article/details/171598617",
-      "hot": "10519"
+      "title": "【Linux网络】GET 和 POST 真的只是参数位置不同吗？从 HTTP 请求方法、抓包分析到长连接与路由实战",
+      "url": "https://blog.csdn.net/2402_87731470/article/details/171112894",
+      "hot": "11514"
     },
     {
       "rank": 9,
-      "title": "Kubernetes 查询证书有效期及续签证书（适用于二进制部署）",
-      "url": "https://blog.csdn.net/liu_chen_yang/article/details/170984459",
-      "hot": "9349"
+      "title": "计算机网络篇26：传输层——五种 IO 模型与 select 多路转接，IO 的本质是等待加拷贝",
+      "url": "https://blog.csdn.net/2502_94387000/article/details/171555648",
+      "hot": "11197"
     },
     {
       "rank": 10,
-      "title": "Viren070/AIOStreams 工程评测｜多来源流聚合器：身份匹配机制与健康边界分析",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/171548486",
-      "hot": "9228"
+      "title": "AI文本水印：生成机制、统计检测与误报",
+      "url": "https://blog.csdn.net/weixin_74809706/article/details/170927066",
+      "hot": "10695"
     }
   ]
 }
