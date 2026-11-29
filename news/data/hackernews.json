@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-11-28T23:40:38+00:00",
+  "updated_at": "2026-11-29T03:56:24+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "PocketBase has moved off GitHub",
       "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "hot": "58"
+      "hot": "236"
     },
     {
       "rank": 2,
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "hot": "204"
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "hot": "1194"
     },
     {
       "rank": 3,
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "hot": "987"
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "hot": "182"
     },
     {
       "rank": 4,
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "hot": "883"
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "hot": "23"
     },
     {
       "rank": 5,
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "hot": "178"
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "hot": "344"
     },
     {
       "rank": 6,
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "hot": "140"
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "hot": "18"
     },
     {
       "rank": 7,
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "hot": "557"
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "hot": "323"
     },
     {
       "rank": 8,
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "hot": "205"
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "hot": "42"
     },
     {
       "rank": 9,
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "hot": "35"
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "hot": "937"
     },
     {
       "rank": 10,
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-      "hot": "60"
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "hot": "212"
     }
   ]
 }

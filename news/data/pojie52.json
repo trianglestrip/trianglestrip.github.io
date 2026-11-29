@@ -1,7 +1,7 @@
 {
   "source": "pojie52",
   "title": "吾爱破解",
-  "updated_at": "2026-11-28T23:40:35+00:00",
+  "updated_at": "2026-11-29T03:56:20+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,15 +12,15 @@
     },
     {
       "rank": 2,
-      "title": "披着系统助手的外衣——SystemHelper服务分析",
-      "url": "https://www.52pojie.cn/forum.php?mod=viewthread&tid=2137275",
-      "hot": "[md]## 一、概述\n\n近日在各大论坛帖子看到大量用户讨论，称 `com.mobiletools.systemhelper` 的系统组件会秘密上报多种敏感信息。我从Redmi K60 Ultra 提取出安装包，它在桌面上没有图标，唯一的界面 `TestActivity`  ..."
+      "title": "从handler层面谈谈VMProtect的反调试保护",
+      "url": "https://www.52pojie.cn/forum.php?mod=viewthread&tid=2137495",
+      "hot": "[md]近期在Windows x86下学习VMProtect的VM机制，下面从VM handler层面谈谈它的反调试保护。所用VMProtect由网络上流传的源码编译而来，不清楚对应哪个商业版本，此前也没有深入学习过。样本是一个简单的WIN32终端程序， ..."
     },
     {
       "rank": 3,
-      "title": "Navicat Premium 18.0.6：从汇编分析到原生 Keypatch 的完整复现",
-      "url": "https://www.52pojie.cn/forum.php?mod=viewthread&tid=2136796",
-      "hot": ""
+      "title": "披着系统助手的外衣——SystemHelper服务分析",
+      "url": "https://www.52pojie.cn/forum.php?mod=viewthread&tid=2137275",
+      "hot": "[md]## 一、概述\n\n近日在各大论坛帖子看到大量用户讨论，称 `com.mobiletools.systemhelper` 的系统组件会秘密上报多种敏感信息。我从Redmi K60 Ultra 提取出安装包，它在桌面上没有图标，唯一的界面 `TestActivity`  ..."
     },
     {
       "rank": 4,
