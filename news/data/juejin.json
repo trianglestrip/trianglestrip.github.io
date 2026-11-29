@@ -1,68 +1,68 @@
 {
   "source": "juejin",
   "title": "稀土掘金",
-  "updated_at": "2026-11-29T03:56:15+00:00",
+  "updated_at": "2026-11-29T12:47:01+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "年终总结，这可能是程序员最后一个冬天了",
-      "url": "https://juejin.cn/post/7712359514976731177",
-      "hot": "2034"
+      "title": "🧠2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景",
+      "url": "https://juejin.cn/post/7712561672912896027",
+      "hot": "684"
     },
     {
       "rank": 2,
-      "title": "🧠2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景",
-      "url": "https://juejin.cn/post/7712561672912896027",
-      "hot": "558"
+      "title": "没有AI，我根本不知道同事有多苦",
+      "url": "https://juejin.cn/post/7712759106054668324",
+      "hot": "477"
     },
     {
       "rank": 3,
-      "title": "Spring AI 还是 LangChain4j？2026 年 Java 接入大模型，我把这笔「架构赌注」的账算清楚了",
-      "url": "https://juejin.cn/post/7712084377979093033",
-      "hot": "432"
+      "title": "从 Java 21 升到 25、Spring Boot 3 升 4：一次可复现的迁移踩坑实录",
+      "url": "https://juejin.cn/post/7712321591590436898",
+      "hot": "270"
     },
     {
       "rank": 4,
-      "title": "没有AI，我根本不知道同事有多苦",
-      "url": "https://juejin.cn/post/7712759106054668324",
-      "hot": "396"
+      "title": "给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 一干活，通缉星级就亮",
+      "url": "https://juejin.cn/post/7712756337687871514",
+      "hot": "261"
     },
     {
       "rank": 5,
-      "title": "从 Java 21 升到 25、Spring Boot 3 升 4：一次可复现的迁移踩坑实录",
-      "url": "https://juejin.cn/post/7712321591590436898",
-      "hot": "252"
+      "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
+      "url": "https://juejin.cn/post/7712535963520892938",
+      "hot": "225"
     },
     {
       "rank": 6,
-      "title": "我写的 12 个 AI Skill，三个月后 8 个在吃空饷",
-      "url": "https://juejin.cn/post/7712307777096007720",
-      "hot": "252"
+      "title": "Jetpack Compose 1.13.0 来了：大量 API 弃用，表单代码要重构",
+      "url": "https://juejin.cn/post/7712561672913453083",
+      "hot": "189"
     },
     {
       "rank": 7,
-      "title": "运维加了个参数，我们的网页挂掉了",
-      "url": "https://juejin.cn/post/7712074988284002355",
-      "hot": "234"
-    },
-    {
-      "rank": 8,
-      "title": "给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 一干活，通缉星级就亮",
-      "url": "https://juejin.cn/post/7712756337687871514",
-      "hot": "216"
-    },
-    {
-      "rank": 9,
-      "title": "Jetpack Compose 1.13.0 来了：大量 API 弃用，表单代码要重构",
-      "url": "https://juejin.cn/post/7712561672913453083",
+      "title": "别再死背八股了：读完 Spring 7.0.8 源码，我学会了\"改\"框架",
+      "url": "https://juejin.cn/post/7712334617722732587",
       "hot": "162"
     },
     {
-      "rank": 10,
-      "title": "需求做完了，经验归零了：Agent 真正缺的是第二条闭环",
-      "url": "https://juejin.cn/post/7712284408648450083",
+      "rank": 8,
+      "title": "一个小小的颜色选择器，差点让我开发出一个组件库来",
+      "url": "https://juejin.cn/post/7712880724412891177",
       "hot": "153"
+    },
+    {
+      "rank": 9,
+      "title": "现代 Android 屏幕适配完全指南",
+      "url": "https://juejin.cn/post/7712535963541012490",
+      "hot": "153"
+    },
+    {
+      "rank": 10,
+      "title": "周涨星 3,229 的 ffmpeg-skill 实测：4 模型装与不装各跑 96 次",
+      "url": "https://juejin.cn/post/7712450008260493347",
+      "hot": "144"
     }
   ]
 }
