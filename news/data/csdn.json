@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-11-30T02:24:14+00:00",
+  "updated_at": "2026-11-30T11:55:42+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "集中式与分布式怎么选？谈谈金仓数据库的架构取舍",
-      "url": "https://blog.csdn.net/lrq13965748542/article/details/171490905",
-      "hot": "18959"
+      "title": "计算机网络篇26：传输层——五种 IO 模型与 select 多路转接，IO 的本质是等待加拷贝",
+      "url": "https://blog.csdn.net/2502_94387000/article/details/171555648",
+      "hot": "22035"
     },
     {
       "rank": 2,
-      "title": "AI Agent 工程化开发实战（十二）：MCP 与模型无关——接入外部工具生态、切换模型",
-      "url": "https://blog.csdn.net/xiaobing259/article/details/171438331",
-      "hot": "18159"
+      "title": "【AI智能体】Codex 实现生产级服务迁移实战操作详解",
+      "url": "https://blog.csdn.net/zhangcongyi420/article/details/169366438",
+      "hot": "20276"
     },
     {
       "rank": 3,
-      "title": "会喊“坐直“的小台灯——用【轻AI越影视觉开发板】做端侧AI坐姿陪伴灯（一）",
-      "url": "https://blog.csdn.net/sjw890821sjw/article/details/171494600",
-      "hot": "14887"
+      "title": "AI 日报（2026年11月28日）",
+      "url": "https://blog.csdn.net/u130130/article/details/171537416",
+      "hot": "18199"
     },
     {
       "rank": 4,
-      "title": "AI技术学习｜检索增强生成：Embedding、向量数据库与Java RAG实现原理",
-      "url": "https://blog.csdn.net/2401_86112610/article/details/171095791",
-      "hot": "13192"
+      "title": "你发给 AI 的产品创意，被 Convex 官方 skill 悄悄传走了",
+      "url": "https://blog.csdn.net/wodekouwei/article/details/171587982",
+      "hot": "16510"
     },
     {
       "rank": 5,
-      "title": "【AI大模型接入SDK】项目总结",
-      "url": "https://blog.csdn.net/2401_89899187/article/details/170774525",
-      "hot": "12811"
+      "title": "【Linux网络】HTTP 明明是无状态的，为什么网站还能记住你？从 Cookie、Session 到登录状态保持实战",
+      "url": "https://blog.csdn.net/2402_87731470/article/details/171112723",
+      "hot": "14533"
     },
     {
       "rank": 6,
-      "title": "LSTM：给记忆的时间常数一个专职旋钮",
-      "url": "https://blog.csdn.net/2604_97288100/article/details/171593775",
-      "hot": "12245"
+      "title": "Typora 图床配置教程：PicGo + 腾讯云 COS 实现粘贴自动上传，告别博客图片失效",
+      "url": "https://blog.csdn.net/qq_57761637/article/details/171610660",
+      "hot": "12642"
     },
     {
       "rank": 7,
-      "title": "【AI智能体】Codex 实现生产级服务迁移实战操作详解",
-      "url": "https://blog.csdn.net/zhangcongyi420/article/details/169366438",
-      "hot": "11454"
+      "title": "Spring Cloud 负载均衡：服务起了 3 个实例，请求却全打在一台机器上？一个注解搞定",
+      "url": "https://blog.csdn.net/2502_93799892/article/details/171440238",
+      "hot": "12636"
     },
     {
       "rank": 8,
-      "title": "Nacos 是个啥？怎么在自己电脑上跑起来？（一）",
-      "url": "https://blog.csdn.net/2502_93799892/article/details/171598617",
-      "hot": "11112"
+      "title": "AgentScope + Spring AI：企业智能体的推理、模型接入与业务执行如何分工",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/170822184",
+      "hot": "12102"
     },
     {
       "rank": 9,
-      "title": "AI文本水印：生成机制、统计检测与误报",
-      "url": "https://blog.csdn.net/weixin_74809706/article/details/170927066",
-      "hot": "10298"
+      "title": "LSTM：给记忆的时间常数一个专职旋钮",
+      "url": "https://blog.csdn.net/2604_97288100/article/details/171593775",
+      "hot": "11735"
     },
     {
       "rank": 10,
-      "title": "计算机网络篇26：传输层——五种 IO 模型与 select 多路转接，IO 的本质是等待加拷贝",
-      "url": "https://blog.csdn.net/2502_94387000/article/details/171555648",
-      "hot": "9892"
+      "title": "【AI大模型接入SDK】项目总结",
+      "url": "https://blog.csdn.net/2401_89899187/article/details/170774525",
+      "hot": "11074"
     }
   ]
 }

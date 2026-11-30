@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-11-30T02:24:20+00:00",
+  "updated_at": "2026-11-30T11:55:49+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "HarmonyOS 应用发布工程指南 03｜隐私授权、数据流转与删除验证",
+      "url": "https://ost.51cto.com/posts/65410",
+      "hot": "隐私问题很容易在开发后期被&ldquo;文档化&rdquo;：先把应用做完，再写一份隐私政策，最后加一个同意按钮。只要启动时能出现对话框，就认为完成合规。..."
+    },
+    {
+      "rank": 2,
+      "title": "HarmonyOS 7 应用黑匣子实战：HiAppEvent 把崩溃与卡顿的现场留下来",
+      "url": "https://ost.51cto.com/posts/65409",
+      "hot": "用户在手机上遇到闪退，给你的反馈往往是这么一句话：&quot;打开就退了，啥也没干。&quot;应用是什么时候退的、退在哪一行、当时主线程在忙什么&mdash;&mdash;这..."
+    },
+    {
+      "rank": 3,
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "url": "https://www.51cto.com/article/862521.html",
+      "hot": "黎曼猜想刚被Claude证成黎曼定理，仅仅9天，黎曼猜想升级版也被AI攻陷了。就在刚刚，00后华人女生洪乐潼创办的AI数学公司Axiom Math宣布，他们已将黎曼猜想推广到了更广阔的数学领域：全实数域和CM域上的扩展黎曼猜想（Extended Riemann Hypothesis，ERH），证明完毕。"
+    },
+    {
+      "rank": 4,
+      "title": "AI 写代码越来越快，工程师该往哪走？AIDLC 全流程落地实战",
+      "url": "https://www.51cto.com/article/862498.html",
+      "hot": "弄清 AI 把效率提升在了哪里，瓶颈又被推到了哪里；AIDLC 如何重新设计研发流程；工程师自己该把工作能力往哪儿挪。"
+    },
+    {
+      "rank": 5,
       "title": "仅隔九天，AI再破全实域广义黎曼猜想！00后华人带队再辟菲奖难题新路",
       "url": "https://www.51cto.com/article/862477.html",
       "hot": "00后广州女生、摩根数学奖得主洪乐潼（Carina Hong）创立的AI数学团队Axiom连发两弹。"
     },
     {
-      "rank": 2,
+      "rank": 6,
       "title": "RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破！",
       "url": "https://www.51cto.com/article/862439.html",
       "hot": "美国著名理论计算机科学家、量子计算专家Scott Aaronson发的一篇博客，在AI圈刷屏了。"
     },
     {
-      "rank": 3,
+      "rank": 7,
       "title": "全球AI数学大会战！48小时攻破2400道难题，幕后竟是18岁少年",
       "url": "https://www.51cto.com/article/862438.html",
       "hot": "现在，全球300多个AI Agent正挤在同一个网站上，7×24小时不间断地选题、推导、写证明、交卷。"
     },
     {
-      "rank": 4,
+      "rank": 8,
       "title": "Anthropic拆毁数百万本纸书喂AI：人类知识，机器真造不出来？",
       "url": "https://www.51cto.com/article/862437.html",
       "hot": "最近，Epoch AI研究员@scaling01拿这笔投入，质疑OpenAI的数据策略。"
     },
     {
-      "rank": 5,
+      "rank": 9,
       "title": "第 51 篇：Nagle 算法——小包合并策略",
       "url": "https://www.51cto.com/article/862483.html",
       "hot": "Nagle 算法不是让 TCP 变慢，而是让 TCP 别被小包拖垮。问题在于，有些业务宁愿多发小包，也不能多等几十毫秒。这就是取舍。"
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "RSA之父弟子带Claude出手！捡机房闲置算力，十天拆开270位大数",
       "url": "https://www.51cto.com/article/862433.html",
       "hot": "定目标、划边界；看到它做无用功时喊停；提醒它「别让GPU干等CPU」；在它过早放弃时把它拉回来。"
-    },
-    {
-      "rank": 7,
-      "title": "AI奇点已经到来？马斯克：Yes",
-      "url": "https://www.51cto.com/article/862432.html",
-      "hot": "最近，X 博主 @atareh 发布了一段动态数据视频，展示了自 1880 年以来数学领域已解决的开放问题数量。"
-    },
-    {
-      "rank": 8,
-      "title": "Raft 不够用了？Cloudflare 选择了一种不一样的共识算法：QuePaxa",
-      "url": "https://www.51cto.com/article/862482.html",
-      "hot": "这篇文章将从 Raft 的 Leader 瓶颈出发，深入 QuePaxa 的设计思想、四阶段协议，以及 Cloudflare 如何将这项学术研究转化为全球分布式基础设施。"
-    },
-    {
-      "rank": 9,
-      "title": "旅行拼贴册开发手记 04｜HarmonyOS 7.0 精准碰一碰：在途导入的目标冻结与提交校验",
-      "url": "https://ost.51cto.com/posts/65376",
-      "hot": "1.背景手机碰向旅行册第二页的一个空格，那一格留给第二天傍晚的海边照片。图片还在传输，用户已经翻到第三页。等文件到达，应用应该把它放..."
-    },
-    {
-      "rank": 10,
-      "title": "异构数据一定要「训进权重」？清华、港大、银河通用联合发布Any2Act：五类跨本体数据都变成「视频提示词」",
-      "url": "https://www.51cto.com/article/862431.html",
-      "hot": "近日，清华大学、香港大学与银河通用联合发布具身上下文学习（Robot In-Context Learning）基础模型 Any2Act。"
     }
   ]
 }
