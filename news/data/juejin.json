@@ -1,67 +1,67 @@
 {
   "source": "juejin",
   "title": "稀土掘金",
-  "updated_at": "2026-11-29T20:57:51+00:00",
+  "updated_at": "2026-11-30T02:24:12+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "🧠2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景",
-      "url": "https://juejin.cn/post/7712561672912896027",
-      "hot": "756"
+      "title": "没有AI，我根本不知道同事有多苦",
+      "url": "https://juejin.cn/post/7712759106054668324",
+      "hot": "693"
     },
     {
       "rank": 2,
-      "title": "没有AI，我根本不知道同事有多苦",
-      "url": "https://juejin.cn/post/7712759106054668324",
-      "hot": "513"
+      "title": "给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 一干活，通缉星级就亮",
+      "url": "https://juejin.cn/post/7712756337687871514",
+      "hot": "351"
     },
     {
       "rank": 3,
-      "title": "给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 一干活，通缉星级就亮",
-      "url": "https://juejin.cn/post/7712756337687871514",
+      "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
+      "url": "https://juejin.cn/post/7712535963520892938",
       "hot": "288"
     },
     {
       "rank": 4,
-      "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
-      "url": "https://juejin.cn/post/7712535963520892938",
-      "hot": "243"
+      "title": "现代 Android 屏幕适配完全指南",
+      "url": "https://juejin.cn/post/7712535963541012490",
+      "hot": "234"
     },
     {
       "rank": 5,
-      "title": "Jetpack Compose 1.13.0 来了：大量 API 弃用，表单代码要重构",
-      "url": "https://juejin.cn/post/7712561672913453083",
-      "hot": "216"
+      "title": "一个小小的颜色选择器，差点让我开发出一个组件库来",
+      "url": "https://juejin.cn/post/7712880724412891177",
+      "hot": "207"
     },
     {
       "rank": 6,
-      "title": "别再死背八股了：读完 Spring 7.0.8 源码，我学会了\"改\"框架",
-      "url": "https://juejin.cn/post/7712334617722732587",
-      "hot": "189"
+      "title": "别再背参数了：Kafka、RocketMQ、RabbitMQ 的设计取舍与生产级避坑指南",
+      "url": "https://juejin.cn/post/7712980904230633507",
+      "hot": "171"
     },
     {
       "rank": 7,
-      "title": "一个小小的颜色选择器，差点让我开发出一个组件库来",
-      "url": "https://juejin.cn/post/7712880724412891177",
-      "hot": "180"
+      "title": "周涨星 3,229 的 ffmpeg-skill 实测：4 模型装与不装各跑 96 次",
+      "url": "https://juejin.cn/post/7712450008260493347",
+      "hot": "171"
     },
     {
       "rank": 8,
-      "title": "现代 Android 屏幕适配完全指南",
-      "url": "https://juejin.cn/post/7712535963541012490",
-      "hot": "180"
+      "title": "CopyCraft 字帖工坊：React + Electron 做一个全平台本地字帖生成器",
+      "url": "https://juejin.cn/post/7712373269949841408",
+      "hot": "162"
     },
     {
       "rank": 9,
-      "title": "2026 流程图与架构图工具选型对比：draw.io、ProcessOn、Mermaid、Excalidraw、Archify 分别适合谁？",
-      "url": "https://juejin.cn/post/7712514434610446387",
+      "title": "Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？",
+      "url": "https://juejin.cn/post/7712409453094256682",
       "hot": "153"
     },
     {
       "rank": 10,
-      "title": "周涨星 3,229 的 ffmpeg-skill 实测：4 模型装与不装各跑 96 次",
-      "url": "https://juejin.cn/post/7712450008260493347",
+      "title": "性能优化 - 列表分页查询的优化",
+      "url": "https://juejin.cn/post/7712765229256163379",
       "hot": "153"
     }
   ]
