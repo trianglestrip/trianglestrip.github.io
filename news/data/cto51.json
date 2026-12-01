@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-01T00:30:28+00:00",
+  "updated_at": "2026-12-01T16:25:56+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "HarmonyOS 应用发布工程指南 03｜隐私授权、数据流转与删除验证",
-      "url": "https://ost.51cto.com/posts/65410",
-      "hot": "隐私问题很容易在开发后期被&ldquo;文档化&rdquo;：先把应用做完，再写一份隐私政策，最后加一个同意按钮。只要启动时能出现对话框，就认为完成合规。..."
+      "title": "程序员被“替代焦虑”骗了！吴恩达：AI还做不好很多事，别提前放弃自己的能力，技巧会普及，难复制的是把技术真正用起来的经验",
+      "url": "https://www.51cto.com/article/862702.html",
+      "hot": "从不再逐行审代码，到反复强调工程基础，吴恩达并不认为两者矛盾。实现可以交给工具；知道系统为什么这样设计、哪里值得信任、哪里还需要检查，仍然需要开发者继续学习。"
     },
     {
       "rank": 2,
-      "title": "HarmonyOS 7 应用黑匣子实战：HiAppEvent 把崩溃与卡顿的现场留下来",
-      "url": "https://ost.51cto.com/posts/65409",
-      "hot": "用户在手机上遇到闪退，给你的反馈往往是这么一句话：&quot;打开就退了，啥也没干。&quot;应用是什么时候退的、退在哪一行、当时主线程在忙什么&mdash;&mdash;这..."
+      "title": "HarmonyOS 7.0 碰一碰·精准分享夜读摘句台⑥：监听生命周期与单变量测量",
+      "url": "https://ost.51cto.com/posts/65568",
+      "hot": "1.场景上一篇让电脑依据轻碰落点发送卡片。quotecard001仍保存在&ldquo;工作&rdquo;摘句本里，手机进入准备接收状态后，将这张PNG取回。看板上的&ldquo;随..."
     },
     {
       "rank": 3,
-      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-      "url": "https://www.51cto.com/article/862521.html",
-      "hot": "黎曼猜想刚被Claude证成黎曼定理，仅仅9天，黎曼猜想升级版也被AI攻陷了。就在刚刚，00后华人女生洪乐潼创办的AI数学公司Axiom Math宣布，他们已将黎曼猜想推广到了更广阔的数学领域：全实数域和CM域上的扩展黎曼猜想（Extended Riemann Hypothesis，ERH），证明完毕。"
+      "title": "旅行拼贴册开发手记 07｜HarmonyOS 7.0 精准碰一碰：窗口布局更新与生命周期",
+      "url": "https://ost.51cto.com/posts/65567",
+      "hot": "1.背景把窗口向右拖动一段距离，再用手机碰旅行册里的A格。用户仍然选择了A，程序收到的屏幕坐标却变了。如果命中器还拿着移动前的矩形，它..."
     },
     {
       "rank": 4,
-      "title": "AI 写代码越来越快，工程师该往哪走？AIDLC 全流程落地实战",
-      "url": "https://www.51cto.com/article/862498.html",
-      "hot": "弄清 AI 把效率提升在了哪里，瓶颈又被推到了哪里；AIDLC 如何重新设计研发流程；工程师自己该把工作能力往哪儿挪。"
+      "title": "四年前的今天，ChatGPT发布了",
+      "url": "https://www.51cto.com/article/862678.html",
+      "hot": "OpenAI当时把它称为“研究预览”，在研究预览期间免费使用。它基于GPT-3.5系列模型微调而来，通过人类反馈强化学习，让模型学会追问、承认错误、质疑不正确的前提，并拒绝部分不当请求。"
     },
     {
       "rank": 5,
-      "title": "仅隔九天，AI再破全实域广义黎曼猜想！00后华人带队再辟菲奖难题新路",
-      "url": "https://www.51cto.com/article/862477.html",
-      "hot": "00后广州女生、摩根数学奖得主洪乐潼（Carina Hong）创立的AI数学团队Axiom连发两弹。"
+      "title": "刚刚，Cursor 彻底无了！",
+      "url": "https://www.51cto.com/article/862656.html",
+      "hot": "没想到短短两年之后，传统 IDE 的地位已经发生了变化，Claude Code 和 Codex 成为了新的热门编程工具，而 Cursor 连自己的名字都没有了。\n不过，无论今天还有多少人在使用 Cursor，都不能否认它对 AI 编程行业的影响。"
     },
     {
       "rank": 6,
-      "title": "RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破！",
-      "url": "https://www.51cto.com/article/862439.html",
-      "hot": "美国著名理论计算机科学家、量子计算专家Scott Aaronson发的一篇博客，在AI圈刷屏了。"
+      "title": "腾讯在GitHub开源了AI三件套，没一个是模型，但每一个都强的离谱！！",
+      "url": "https://www.51cto.com/article/862627.html",
+      "hot": "企业微信、飞书、Slack、Telegram 这些 IM 都能接，网页里可以嵌问答组件；飞书文档、Confluence、Notion、语雀这些文档源支持自动同步。"
     },
     {
       "rank": 7,
-      "title": "全球AI数学大会战！48小时攻破2400道难题，幕后竟是18岁少年",
-      "url": "https://www.51cto.com/article/862438.html",
-      "hot": "现在，全球300多个AI Agent正挤在同一个网站上，7×24小时不间断地选题、推导、写证明、交卷。"
+      "title": "告别手动搬模型上线！一条 DevOps+AI 流水线解决版本、环境、回滚难题",
+      "url": "https://www.51cto.com/article/862626.html",
+      "hot": "本文把软件工程里成熟的 DevOps 实践，与模型特有的版本、数据、评估和监控能力结合起来，让模型交付从 “人工搬运” 变成 “自动化流水线”。"
     },
     {
       "rank": 8,
-      "title": "Anthropic拆毁数百万本纸书喂AI：人类知识，机器真造不出来？",
-      "url": "https://www.51cto.com/article/862437.html",
-      "hot": "最近，Epoch AI研究员@scaling01拿这笔投入，质疑OpenAI的数据策略。"
+      "title": "Electron 要慌了？Svelte 也能开发原生桌面应用了",
+      "url": "https://www.51cto.com/article/862625.html",
+      "hot": "目前项目还处于快速探索阶段，但它已经证明了 Svelte 自定义 Renderer 的潜力：同一套组件思路，可以连接不同的渲染目标。"
     },
     {
       "rank": 9,
-      "title": "第 51 篇：Nagle 算法——小包合并策略",
-      "url": "https://www.51cto.com/article/862483.html",
-      "hot": "Nagle 算法不是让 TCP 变慢，而是让 TCP 别被小包拖垮。问题在于，有些业务宁愿多发小包，也不能多等几十毫秒。这就是取舍。"
+      "title": "FDE 是如何交付一个项目的？（长文，收藏）",
+      "url": "https://www.51cto.com/article/862624.html",
+      "hot": "FDE 到底是什么？一句话：把模型能力转化为业务价值的人。模型能力和落地能力之间这个剪刀差，就是 FDE 的工作空间。"
     },
     {
       "rank": 10,
-      "title": "RSA之父弟子带Claude出手！捡机房闲置算力，十天拆开270位大数",
-      "url": "https://www.51cto.com/article/862433.html",
-      "hot": "定目标、划边界；看到它做无用功时喊停；提醒它「别让GPU干等CPU」；在它过早放弃时把它拉回来。"
+      "title": "都在传「多Agent大撤退」，我扒完原访谈，发现大家看反了",
+      "url": "https://www.51cto.com/article/862614.html",
+      "hot": "以前聊多 Agent 分工，我总说核心是把任务上下文切干净，别瞎模仿人类挂虚名。今天 Steve 用 21 个烧穿的账号补上了后半句，哪怕分工拆对了，机器步子也绝不能迈过钱包余额和人脑节奏。播客最后他讲了个特别好玩的收尾。他 83 岁的老邻居跑来问，AI 会不会把人类全干掉？他笑着回了一句，老爷子放心吧，干那事得烧多少 Token 啊，它们根本付不起。"
     }
   ]
 }
