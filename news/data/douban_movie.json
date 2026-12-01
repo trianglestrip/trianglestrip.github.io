@@ -1,7 +1,7 @@
 {
   "source": "douban_movie",
   "title": "豆瓣电影",
-  "updated_at": "2026-11-30T11:55:20+00:00",
+  "updated_at": "2026-12-01T00:30:02+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,21 +24,21 @@
     },
     {
       "rank": 4,
-      "title": "饥饿游戏：收获日出",
-      "url": "https://movie.douban.com/subject/36915988/",
-      "hot": "评分 6.3"
-    },
-    {
-      "rank": 5,
       "title": "我的有罪之人",
       "url": "https://movie.douban.com/subject/37806882/",
       "hot": "评分 8.5"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "泥面人",
       "url": "https://movie.douban.com/subject/37154591/",
       "hot": "评分 7.7"
+    },
+    {
+      "rank": 6,
+      "title": "饥饿游戏：收获日出",
+      "url": "https://movie.douban.com/subject/36915988/",
+      "hot": "评分 6.3"
     },
     {
       "rank": 7,
@@ -60,9 +60,9 @@
     },
     {
       "rank": 10,
-      "title": "空枪",
-      "url": "https://movie.douban.com/subject/37508847/",
-      "hot": "评分 7.1"
+      "title": "一切如你所见",
+      "url": "https://movie.douban.com/subject/38643086/",
+      "hot": "评分 8.6"
     }
   ]
 }
