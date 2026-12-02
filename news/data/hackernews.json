@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-01T16:25:57+00:00",
+  "updated_at": "2026-12-02T14:00:13+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/2026",
-      "hot": "423"
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "hot": "311"
     },
     {
       "rank": 2,
-      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "hot": "207"
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hot": "1605"
     },
     {
       "rank": 3,
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "url": "https://hugo0.com/micromorts",
-      "hot": "104"
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "hot": "127"
     },
     {
       "rank": 4,
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "hot": "209"
+      "title": "TinyGo 0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "hot": "231"
     },
     {
       "rank": 5,
-      "title": "Why is pop culture dying?",
-      "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
-      "hot": "10"
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "hot": "111"
     },
     {
       "rank": 6,
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "hot": "135"
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "hot": "599"
     },
     {
       "rank": 7,
-      "title": "Bob's Company",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "hot": "384"
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "hot": "257"
     },
     {
       "rank": 8,
-      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-      "hot": "54"
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "hot": "312"
     },
     {
       "rank": 9,
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "hot": "756"
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "hot": "312"
     },
     {
       "rank": 10,
-      "title": "Nuclear magnetic resonance on a single atom with a local probe",
-      "url": "https://www.nature.com/articles/s41467-026-78801-5",
-      "hot": "53"
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "hot": "641"
     }
   ]
 }

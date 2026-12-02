@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-01T16:25:48+00:00",
+  "updated_at": "2026-12-02T13:59:56+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "【AI智能体】Codex 实现生产级服务迁移实战操作详解",
-      "url": "https://blog.csdn.net/zhangcongyi420/article/details/169366438",
-      "hot": "30791"
+      "title": "加密思维链泄露与大模型推理蒸馏｜《Stealing Reasoning Traces》论文解读",
+      "url": "https://blog.csdn.net/2401_83830408/article/details/171727906",
+      "hot": "17576"
     },
     {
       "rank": 2,
-      "title": "你发给 AI 的产品创意，被 Convex 官方 skill 悄悄传走了",
-      "url": "https://blog.csdn.net/wodekouwei/article/details/171587982",
-      "hot": "15735"
+      "title": "【QT】系统相关：TCP回显客户端",
+      "url": "https://blog.csdn.net/2401_89899187/article/details/171160035",
+      "hot": "15045"
     },
     {
       "rank": 3,
-      "title": "【AI大模型接入SDK】项目总结",
-      "url": "https://blog.csdn.net/2401_89899187/article/details/170774525",
-      "hot": "14819"
+      "title": "【L3 静态源码取证｜工程评测】python-oracledb：Oracle 官方 Python 驱动，样本偏差带来的评估陷阱",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/171644987",
+      "hot": "10619"
     },
     {
       "rank": 4,
-      "title": "Nacos 是个啥？怎么在自己电脑上跑起来？（一）",
-      "url": "https://blog.csdn.net/2502_93799892/article/details/171598617",
-      "hot": "14162"
+      "title": "Hive - 数据库与表的创建、查看与删除实操",
+      "url": "https://blog.csdn.net/qq_41187124/article/details/157659296",
+      "hot": "8962"
     },
     {
       "rank": 5,
-      "title": "【人工智能驱动的电催化研究-14】样本、特征、标签与回归分类",
-      "url": "https://blog.csdn.net/2402_84593233/article/details/171669146",
-      "hot": "13915"
+      "title": "Linux网络——应用层协议HTTP",
+      "url": "https://blog.csdn.net/2501_93697341/article/details/171376282",
+      "hot": "8910"
     },
     {
       "rank": 6,
-      "title": "国产库 + MyBatis 兼容改造实录（六类静默差异逐条落地）",
-      "url": "https://blog.csdn.net/sinat_41617212/article/details/171610381",
-      "hot": "11469"
+      "title": "【高等数学】最小二乘法",
+      "url": "https://blog.csdn.net/he_zhidan/article/details/171438137",
+      "hot": "8770"
     },
     {
       "rank": 7,
-      "title": "Hive - 数据库与表的创建、查看与删除实操",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157659296",
-      "hot": "10061"
+      "title": "【Linux网络】HTTP 明明是无状态的，为什么网站还能记住你？从 Cookie、Session 到登录状态保持实战",
+      "url": "https://blog.csdn.net/2402_87731470/article/details/171112723",
+      "hot": "7755"
     },
     {
       "rank": 8,
-      "title": "getarcaneapp/arcane 工程评测｜Docker 管理控制面的多数据库和身份契约",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/171603716",
-      "hot": "9870"
+      "title": "从0实现C++ AI大模型接入SDK（十）：DataManager业务实现——数据库CRUD、事务管理与数据一致性",
+      "url": "https://blog.csdn.net/Face_FeaR/article/details/171755218",
+      "hot": "7377"
     },
     {
       "rank": 9,
-      "title": "【BAS】规范精讲[5]: 一张通关地图收束五个关键缩写——从空口到服务发现的全链路命名",
-      "url": "https://blog.csdn.net/weixin_37800531/article/details/171255554",
-      "hot": "9725"
+      "title": "AI技术学习｜外部工具调用：Function Calling、Java函数执行与MCP协议",
+      "url": "https://blog.csdn.net/2401_86112610/article/details/171096541",
+      "hot": "6940"
     },
     {
       "rank": 10,
-      "title": "AI Agent 工程化开发实战（十三）：检索与 RAG 积木——从 Document 到 Retriever",
-      "url": "https://blog.csdn.net/xiaobing259/article/details/171597021",
-      "hot": "9541"
+      "title": "Typora 图床配置教程：PicGo + 腾讯云 COS 实现粘贴自动上传，告别博客图片失效",
+      "url": "https://blog.csdn.net/qq_57761637/article/details/171610660",
+      "hot": "6924"
     }
   ]
 }

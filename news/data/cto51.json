@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-01T16:25:56+00:00",
+  "updated_at": "2026-12-02T14:00:11+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "程序员被“替代焦虑”骗了！吴恩达：AI还做不好很多事，别提前放弃自己的能力，技巧会普及，难复制的是把技术真正用起来的经验",
-      "url": "https://www.51cto.com/article/862702.html",
-      "hot": "从不再逐行审代码，到反复强调工程基础，吴恩达并不认为两者矛盾。实现可以交给工具；知道系统为什么这样设计、哪里值得信任、哪里还需要检查，仍然需要开发者继续学习。"
+      "title": "HarmonyOS 7 交互开发实战：嵌套滚动谁说了算，nestedScroll 四模式逐项实测",
+      "url": "https://ost.51cto.com/posts/65632",
+      "hot": "长图页里嵌一块可拖动的大图、信息页里嵌一个横滑卡片、列表里塞一段吸顶滚动&mdash;&mdash;只要一个可滚动组件被放进另一个可滚动组件里，就绕不开一..."
     },
     {
       "rank": 2,
-      "title": "HarmonyOS 7.0 碰一碰·精准分享夜读摘句台⑥：监听生命周期与单变量测量",
-      "url": "https://ost.51cto.com/posts/65568",
-      "hot": "1.场景上一篇让电脑依据轻碰落点发送卡片。quotecard001仍保存在&ldquo;工作&rdquo;摘句本里，手机进入准备接收状态后，将这张PNG取回。看板上的&ldquo;随..."
+      "title": "【鸿蒙实战】第 41 篇：工作流编排的节点取舍与循环（HarmonyOS 7.x）",
+      "url": "https://ost.51cto.com/posts/65626",
+      "hot": "同一条工作流，用户说&quot;帮我专注25分钟&quot;能走对分支，换成&quot;总被消息打断，怎么安排&quot;就落到兜底，甚至没有响应。参数填了，问题常出在意图分类..."
     },
     {
       "rank": 3,
-      "title": "旅行拼贴册开发手记 07｜HarmonyOS 7.0 精准碰一碰：窗口布局更新与生命周期",
-      "url": "https://ost.51cto.com/posts/65567",
-      "hot": "1.背景把窗口向右拖动一段距离，再用手机碰旅行册里的A格。用户仍然选择了A，程序收到的屏幕坐标却变了。如果命中器还拿着移动前的矩形，它..."
+      "title": "CARE RSI 闭环：外卖售后客服 Agent，靠 OPSD 实现线上自迭代，成本直降 70.5%",
+      "url": "https://www.51cto.com/article/862786.html",
+      "hot": "本文拆解外卖售后客服场景落地的 CARE 架构，看一个能自我纠错的客服 Agent 是怎么搭起来的。"
     },
     {
       "rank": 4,
-      "title": "四年前的今天，ChatGPT发布了",
-      "url": "https://www.51cto.com/article/862678.html",
-      "hot": "OpenAI当时把它称为“研究预览”，在研究预览期间免费使用。它基于GPT-3.5系列模型微调而来，通过人类反馈强化学习，让模型学会追问、承认错误、质疑不正确的前提，并拒绝部分不当请求。"
+      "title": "第 52 篇： TCP Keepalive 到底在保谁的活？",
+      "url": "https://www.51cto.com/article/862785.html",
+      "hot": "这篇文章把 TCP Keepalive 的默认坑、探测包原理、NAT/防火墙联动、心跳配合策略、参数调优、抓包验证、代码实战，一次讲透。"
     },
     {
       "rank": 5,
-      "title": "刚刚，Cursor 彻底无了！",
-      "url": "https://www.51cto.com/article/862656.html",
-      "hot": "没想到短短两年之后，传统 IDE 的地位已经发生了变化，Claude Code 和 Codex 成为了新的热门编程工具，而 Cursor 连自己的名字都没有了。\n不过，无论今天还有多少人在使用 Cursor，都不能否认它对 AI 编程行业的影响。"
+      "title": "刚刚，OpenAI全新GPT-6.2登场！",
+      "url": "https://www.51cto.com/article/862784.html",
+      "hot": "AISI追踪显示，开源权重模型大约只落后前沿闭源模型4到6个月，到了2027年，开放模型里很可能就会出现接近Astra水平的网络能力。既然攻城的一方已经全面AI化，防守方自然也没了退路。四十年前，《神经漫游者》幻想人类造出「冰」来防黑客，只有幕后的AI在操控全局。"
     },
     {
       "rank": 6,
-      "title": "腾讯在GitHub开源了AI三件套，没一个是模型，但每一个都强的离谱！！",
-      "url": "https://www.51cto.com/article/862627.html",
-      "hot": "企业微信、飞书、Slack、Telegram 这些 IM 都能接，网页里可以嵌问答组件；飞书文档、Confluence、Notion、语雀这些文档源支持自动同步。"
+      "title": "这个GitHub标星14.5K+的开源项目能持续自我进化，关键核心代码只有三千行！！",
+      "url": "https://www.51cto.com/article/862782.html",
+      "hot": "Claude Code 管文件和终端，是编程工具。GenericAgent 奔着整台电脑去，键鼠、屏幕、手机它都碰。两者解决的不是同一类问题，谈不上谁替代谁。"
     },
     {
       "rank": 7,
-      "title": "告别手动搬模型上线！一条 DevOps+AI 流水线解决版本、环境、回滚难题",
-      "url": "https://www.51cto.com/article/862626.html",
-      "hot": "本文把软件工程里成熟的 DevOps 实践，与模型特有的版本、数据、评估和监控能力结合起来，让模型交付从 “人工搬运” 变成 “自动化流水线”。"
+      "title": "整个领域知识塞进单Agent上下文？Einsia AI开源AI Scientist高质量知识库InsightPro",
+      "url": "https://www.51cto.com/article/862757.html",
+      "hot": "AI Scientist 最大的挑战之一，不是能不能完成实验，而是能不能在实验开始之前，让它像资深研究者那样，真正「懂」一个领域，并找到值得研究的问题。"
     },
     {
       "rank": 8,
-      "title": "Electron 要慌了？Svelte 也能开发原生桌面应用了",
-      "url": "https://www.51cto.com/article/862625.html",
-      "hot": "目前项目还处于快速探索阶段，但它已经证明了 Svelte 自定义 Renderer 的潜力：同一套组件思路，可以连接不同的渲染目标。"
+      "title": "突发！Cursor 正式退场！",
+      "url": "https://www.51cto.com/article/862753.html",
+      "hot": "从 GitHub Copilot 到 Cursor，再到 Claude Code 和 Codex，每一次变化都在重新定义程序员的工作方式。"
     },
     {
       "rank": 9,
-      "title": "FDE 是如何交付一个项目的？（长文，收藏）",
-      "url": "https://www.51cto.com/article/862624.html",
-      "hot": "FDE 到底是什么？一句话：把模型能力转化为业务价值的人。模型能力和落地能力之间这个剪刀差，就是 FDE 的工作空间。"
+      "title": "微服务Token鉴权的七种方案",
+      "url": "https://www.51cto.com/article/862752.html",
+      "hot": "微服务安全如同城堡防御——单一的护城河无法阻挡所有入侵，需要城墙、箭塔、卫兵的多层防护。没有绝对安全的系统，只有不断提高的攻击成本。"
     },
     {
       "rank": 10,
-      "title": "都在传「多Agent大撤退」，我扒完原访谈，发现大家看反了",
-      "url": "https://www.51cto.com/article/862614.html",
-      "hot": "以前聊多 Agent 分工，我总说核心是把任务上下文切干净，别瞎模仿人类挂虚名。今天 Steve 用 21 个烧穿的账号补上了后半句，哪怕分工拆对了，机器步子也绝不能迈过钱包余额和人脑节奏。播客最后他讲了个特别好玩的收尾。他 83 岁的老邻居跑来问，AI 会不会把人类全干掉？他笑着回了一句，老爷子放心吧，干那事得烧多少 Token 啊，它们根本付不起。"
+      "title": "一架钢琴，912种考验：OmniPiano给具身智能出了一道难题",
+      "url": "https://www.51cto.com/article/862750.html",
+      "hot": "来自加州大学伯克利分校、上海交通大学、香港中文大学（深圳）、北陆先端科学技术大学院大学、香港中文大学、南京大学和同济大学的研究者，放出了一个面向强化学习的高维连续控制基准。"
     }
   ]
 }
