@@ -1,7 +1,7 @@
 {
   "source": "douban_movie",
   "title": "豆瓣电影",
-  "updated_at": "2026-12-02T13:59:36+00:00",
+  "updated_at": "2026-12-03T16:19:26+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -26,7 +26,7 @@
       "rank": 4,
       "title": "我的有罪之人",
       "url": "https://movie.douban.com/subject/37806882/",
-      "hot": "评分 8.5"
+      "hot": "评分 8.4"
     },
     {
       "rank": 5,
@@ -36,9 +36,9 @@
     },
     {
       "rank": 6,
-      "title": "饥饿游戏：收获日出",
-      "url": "https://movie.douban.com/subject/36915988/",
-      "hot": "评分 6.3"
+      "title": "凡人修仙传 年番4",
+      "url": "https://movie.douban.com/subject/37457082/",
+      "hot": "评分 7.7"
     },
     {
       "rank": 7,
@@ -48,21 +48,21 @@
     },
     {
       "rank": 8,
-      "title": "凡人修仙传 年番4",
-      "url": "https://movie.douban.com/subject/37457082/",
-      "hot": "评分 7.7"
+      "title": "饥饿游戏：收获日出",
+      "url": "https://movie.douban.com/subject/36915988/",
+      "hot": "评分 6.3"
     },
     {
       "rank": 9,
-      "title": "八仙！",
-      "url": "https://movie.douban.com/subject/36882191/",
-      "hot": "评分 8.2"
-    },
-    {
-      "rank": 10,
       "title": "一切如你所见",
       "url": "https://movie.douban.com/subject/38643086/",
       "hot": "评分 8.5"
+    },
+    {
+      "rank": 10,
+      "title": "八仙！",
+      "url": "https://movie.douban.com/subject/36882191/",
+      "hot": "评分 8.2"
     }
   ]
 }

@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-02T14:00:11+00:00",
+  "updated_at": "2026-12-03T16:19:58+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "HarmonyOS 7 交互开发实战：嵌套滚动谁说了算，nestedScroll 四模式逐项实测",
-      "url": "https://ost.51cto.com/posts/65632",
-      "hot": "长图页里嵌一块可拖动的大图、信息页里嵌一个横滑卡片、列表里塞一段吸顶滚动&mdash;&mdash;只要一个可滚动组件被放进另一个可滚动组件里，就绕不开一..."
+      "title": "HarmonyOS 7 本地密码保险箱，保存同一句口令为何得到两份密文",
+      "url": "https://ost.51cto.com/posts/65685",
+      "hot": "​​本地密封箱的完整工程与README​​把同一句演示口令连续保存两次，页面上一直是一排圆点，封包长度也没变。到模拟器的应用沙箱读取这两..."
     },
     {
       "rank": 2,
-      "title": "【鸿蒙实战】第 41 篇：工作流编排的节点取舍与循环（HarmonyOS 7.x）",
-      "url": "https://ost.51cto.com/posts/65626",
-      "hot": "同一条工作流，用户说&quot;帮我专注25分钟&quot;能走对分支，换成&quot;总被消息打断，怎么安排&quot;就落到兜底，甚至没有响应。参数填了，问题常出在意图分类..."
+      "title": "HarmonyOS 7 图像编辑实战：用 effectKit 滤镜链、drawing 离屏真水印与 ImagePacker 搭建像素级导出工坊",
+      "url": "https://ost.51cto.com/posts/65683",
+      "hot": "做社交发图、拍照打卡、电商海报或隐私脱敏类鸿蒙应用时，经常会遇到一个看起来简单、上线却很容易露馅的需求：给照片加上高斯模糊、黑白胶..."
     },
     {
       "rank": 3,
-      "title": "CARE RSI 闭环：外卖售后客服 Agent，靠 OPSD 实现线上自迭代，成本直降 70.5%",
-      "url": "https://www.51cto.com/article/862786.html",
-      "hot": "本文拆解外卖售后客服场景落地的 CARE 架构，看一个能自我纠错的客服 Agent 是怎么搭起来的。"
+      "title": "刚刚，OpenAI签约SpaceX：GPT-6登陆原Cursor",
+      "url": "https://www.51cto.com/article/862887.html",
+      "hot": "北京时间今日（12 月 3 日）早间 7:46 至 7:49，硅谷 AI 圈最让人意想不到的一幕突然上演：OpenAI 与 SpaceX（旗下原 Cursor 团队，现更名为 Grok Build）前后脚发布联合官宣，宣布双方已达成一项全新协议——OpenAI 全系列 GPT-6 模型正式接入 Grok Build。"
     },
     {
       "rank": 4,
-      "title": "第 52 篇： TCP Keepalive 到底在保谁的活？",
-      "url": "https://www.51cto.com/article/862785.html",
-      "hot": "这篇文章把 TCP Keepalive 的默认坑、探测包原理、NAT/防火墙联动、心跳配合策略、参数调优、抓包验证、代码实战，一次讲透。"
+      "title": "1800 多位科学家怎么用 ChatGPT 做研究",
+      "url": "https://www.51cto.com/article/862886.html",
+      "hot": "OpenAI 接下来会扩大这个学术计划，给全球 20 多万名研究者免费开放 ChatGPT。它说，帮科学家把想法变成能改善人们生活的发现，是“让 AGI 造福全人类”这一使命的核心。"
     },
     {
       "rank": 5,
-      "title": "刚刚，OpenAI全新GPT-6.2登场！",
-      "url": "https://www.51cto.com/article/862784.html",
-      "hot": "AISI追踪显示，开源权重模型大约只落后前沿闭源模型4到6个月，到了2027年，开放模型里很可能就会出现接近Astra水平的网络能力。既然攻城的一方已经全面AI化，防守方自然也没了退路。四十年前，《神经漫游者》幻想人类造出「冰」来防黑客，只有幕后的AI在操控全局。"
+      "title": "Google开源CellGemma：基于Gemma 4 E4B，把百万级虚拟筛选塞进单张工作站GPU",
+      "url": "https://www.51cto.com/article/862884.html",
+      "hot": "CellGemma 在 Gemma 4 原有的 262,144 个基础词表上，新增了 19,881 个标准人类蛋白编码基因专用 token。通过“1 个基因 = 1 个 token”，它实现了 2 到 5 倍的序列压缩。"
     },
     {
       "rank": 6,
-      "title": "这个GitHub标星14.5K+的开源项目能持续自我进化，关键核心代码只有三千行！！",
-      "url": "https://www.51cto.com/article/862782.html",
-      "hot": "Claude Code 管文件和终端，是编程工具。GenericAgent 奔着整台电脑去，键鼠、屏幕、手机它都碰。两者解决的不是同一类问题，谈不上谁替代谁。"
+      "title": "从堆内存 91% 告警到高可用搜索：商城订单系统 Elasticsearch 重构之路",
+      "url": "https://server.51cto.com/article/862879.html",
+      "hot": "本文介绍了 vivo 官方商城订单系统 Elasticsearch 集群堆内存告警的治理过程。"
     },
     {
       "rank": 7,
-      "title": "整个领域知识塞进单Agent上下文？Einsia AI开源AI Scientist高质量知识库InsightPro",
-      "url": "https://www.51cto.com/article/862757.html",
-      "hot": "AI Scientist 最大的挑战之一，不是能不能完成实验，而是能不能在实验开始之前，让它像资深研究者那样，真正「懂」一个领域，并找到值得研究的问题。"
+      "title": "OpenAI主动助手dots向全球Plus用户开放",
+      "url": "https://www.51cto.com/article/862878.html",
+      "hot": "dots 这次开放到全球 Plus，最大的变化是：主动助手从少数档位，走进了大众付费套餐。它能不能替你把事办好，取决于两件事：你给的权限够不够清楚，你对额度的预期够不够现实。聊天是入口，执行才是成本。记住这条边界，比急着尝鲜更重要。"
     },
     {
       "rank": 8,
-      "title": "突发！Cursor 正式退场！",
-      "url": "https://www.51cto.com/article/862753.html",
-      "hot": "从 GitHub Copilot 到 Cursor，再到 Claude Code 和 Codex，每一次变化都在重新定义程序员的工作方式。"
+      "title": "不训练、不用梯度：首个靠改写自身权重自我升级的机器人",
+      "url": "https://www.51cto.com/article/862877.html",
+      "hot": "我们这篇新的论文“Self-Upgrading Embodied Agents”，往前迈出了这一步：如今，机器人也可以靠改写自己的权重实现自我升级了，我们不再需要复杂的 pre-training 或 post-training，推理时也不再需要复杂的 harness 或 prompt 工程。"
     },
     {
       "rank": 9,
-      "title": "微服务Token鉴权的七种方案",
-      "url": "https://www.51cto.com/article/862752.html",
-      "hot": "微服务安全如同城堡防御——单一的护城河无法阻挡所有入侵，需要城墙、箭塔、卫兵的多层防护。没有绝对安全的系统，只有不断提高的攻击成本。"
+      "title": "研究者离职后公开信爆火：Anthropic又当又立，并不能让世界变得更好",
+      "url": "https://www.51cto.com/article/862873.html",
+      "hot": "曾经，Anthropic 内部还在争论要不要继续把 AI 推向前沿；如今，一名亲历者却担心，这家以安全为使命的公司，正在以「必须领先」为由，把整个行业推得更快。"
     },
     {
       "rank": 10,
-      "title": "一架钢琴，912种考验：OmniPiano给具身智能出了一道难题",
-      "url": "https://www.51cto.com/article/862750.html",
-      "hot": "来自加州大学伯克利分校、上海交通大学、香港中文大学（深圳）、北陆先端科学技术大学院大学、香港中文大学、南京大学和同济大学的研究者，放出了一个面向强化学习的高维连续控制基准。"
+      "title": "缓存与队列：RabbitMQ 交换机选错了？四种类型 + 三大业务案例一次讲透",
+      "url": "https://www.51cto.com/article/862871.html",
+      "hot": "本文把四种交换机的路由规则讲透，给出清晰的选型对照，然后用三个真实业务案例完整落地 Spring Boot 代码，每个案例都说明\"为什么用这个交换机、为什么不用别的\"。"
     }
   ]
 }
