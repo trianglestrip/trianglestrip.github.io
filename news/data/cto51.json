@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-03T16:19:58+00:00",
+  "updated_at": "2026-12-04T08:57:55+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "HarmonyOS 7 本地密码保险箱，保存同一句口令为何得到两份密文",
-      "url": "https://ost.51cto.com/posts/65685",
-      "hot": "​​本地密封箱的完整工程与README​​把同一句演示口令连续保存两次，页面上一直是一排圆点，封包长度也没变。到模拟器的应用沙箱读取这两..."
+      "title": "HarmonyOS 7 语音播报计算器实战：从参考图到应用市场",
+      "url": "https://ost.51cto.com/posts/65755",
+      "hot": "12位七段LCD、离线拟真人语音、沉浸式光感键帽与上架素材全流程计算器看起来是最适合入门的应用：几个数字、四个运算符、一个等号。但真正..."
     },
     {
       "rank": 2,
-      "title": "HarmonyOS 7 图像编辑实战：用 effectKit 滤镜链、drawing 离屏真水印与 ImagePacker 搭建像素级导出工坊",
-      "url": "https://ost.51cto.com/posts/65683",
-      "hot": "做社交发图、拍照打卡、电商海报或隐私脱敏类鸿蒙应用时，经常会遇到一个看起来简单、上线却很容易露馅的需求：给照片加上高斯模糊、黑白胶..."
+      "title": "HarmonyOS 7 用 Tabs 复核量具读数，同一批次的三种视图如何同步",
+      "url": "https://ost.51cto.com/posts/65722",
+      "hot": "​​量具复核台的完整工程与README​​总览说这一批有一处越限。交班的人想追到原始读数，得先知道哪一处越限，再拿它和标称值核算。这个小..."
     },
     {
       "rank": 3,
-      "title": "刚刚，OpenAI签约SpaceX：GPT-6登陆原Cursor",
-      "url": "https://www.51cto.com/article/862887.html",
-      "hot": "北京时间今日（12 月 3 日）早间 7:46 至 7:49，硅谷 AI 圈最让人意想不到的一幕突然上演：OpenAI 与 SpaceX（旗下原 Cursor 团队，现更名为 Grok Build）前后脚发布联合官宣，宣布双方已达成一项全新协议——OpenAI 全系列 GPT-6 模型正式接入 Grok Build。"
+      "title": "Agent 图工程：不是新算法，是给大模型套上确定性状态外壳",
+      "url": "https://www.51cto.com/article/863005.html",
+      "hot": "图工程（Graph Engineering）不是新算法，是一种被重新应用的老方法。它的核心是把控制流从隐式改成显式状态转移。"
     },
     {
       "rank": 4,
-      "title": "1800 多位科学家怎么用 ChatGPT 做研究",
-      "url": "https://www.51cto.com/article/862886.html",
-      "hot": "OpenAI 接下来会扩大这个学术计划，给全球 20 多万名研究者免费开放 ChatGPT。它说，帮科学家把想法变成能改善人们生活的发现，是“让 AGI 造福全人类”这一使命的核心。"
+      "title": "Gemini 4 Live 又来啦，带来这四点变化，老用户注意啦！",
+      "url": "https://www.51cto.com/article/863004.html",
+      "hot": "对我来说，这次真正值得盯紧的是 Proactive Video 加上后台并行调工具。AI 正在告别“你问一句它答一句”，开始往“看着你的屏幕、听着你的需求、后台顺手把活干了”跨出真正可用的一步。"
     },
     {
       "rank": 5,
-      "title": "Google开源CellGemma：基于Gemma 4 E4B，把百万级虚拟筛选塞进单张工作站GPU",
-      "url": "https://www.51cto.com/article/862884.html",
-      "hot": "CellGemma 在 Gemma 4 原有的 262,144 个基础词表上，新增了 19,881 个标准人类蛋白编码基因专用 token。通过“1 个基因 = 1 个 token”，它实现了 2 到 5 倍的序列压缩。"
+      "title": "AI 写代码时代，编程语言大洗牌！TypeScript 称王，Rust 狂飙，Java 暴跌，Go 稳吗？",
+      "url": "https://www.51cto.com/article/862942.html",
+      "hot": "AI 写代码的时代，编程语言的江湖正在重新洗牌。GitHub 一年的数据显示：TypeScript 五个维度全部登顶，Rust 一路杀进前四，Java 多项指标暴跌 4 到 8 个百分点。而对 Go 开发者来说，最值得玩味的是：一年前，Go 在五个维度的排名上全部领先 Rust；一年后，Rust 已经全线反超。Go 的位置，到底稳不稳？"
     },
     {
       "rank": 6,
-      "title": "从堆内存 91% 告警到高可用搜索：商城订单系统 Elasticsearch 重构之路",
-      "url": "https://server.51cto.com/article/862879.html",
-      "hot": "本文介绍了 vivo 官方商城订单系统 Elasticsearch 集群堆内存告警的治理过程。"
+      "title": "Anthropic最新长文解析：AI Agent性能瓶颈在于人类的目标设定与决策机制",
+      "url": "https://www.51cto.com/article/863003.html",
+      "hot": "Addy 在文末也留了一句现实提醒：他站在 AI 实验室的视角写下这些，而大多数团队还得精打细算自己的 Token 预算。这里并不需要盲目烧钱，从现有计划里挑出一个最具野心、最能摸清 Agent 能力边界的任务，就从这一个开始。"
     },
     {
       "rank": 7,
-      "title": "OpenAI主动助手dots向全球Plus用户开放",
-      "url": "https://www.51cto.com/article/862878.html",
-      "hot": "dots 这次开放到全球 Plus，最大的变化是：主动助手从少数档位，走进了大众付费套餐。它能不能替你把事办好，取决于两件事：你给的权限够不够清楚，你对额度的预期够不够现实。聊天是入口，执行才是成本。记住这条边界，比急着尝鲜更重要。"
+      "title": "mini-agent，架构升级到v4啦（长文，慎入）",
+      "url": "https://www.51cto.com/article/863000.html",
+      "hot": "前两场，咱们把 mini-agent 从能跑做到有记忆，又装上工具和 skill——能干活了。但能干活和敢上线，是两码事，上线前还有三项内容非常重要"
     },
     {
       "rank": 8,
-      "title": "不训练、不用梯度：首个靠改写自身权重自我升级的机器人",
-      "url": "https://www.51cto.com/article/862877.html",
-      "hot": "我们这篇新的论文“Self-Upgrading Embodied Agents”，往前迈出了这一步：如今，机器人也可以靠改写自己的权重实现自我升级了，我们不再需要复杂的 pre-training 或 post-training，推理时也不再需要复杂的 harness 或 prompt 工程。"
+      "title": "为什么越急着上线的 Agent，越栽在 99% 的准确率上",
+      "url": "https://www.51cto.com/article/862999.html",
+      "hot": "如果正类不到一成，把准确率从你的汇报里删掉，换成召回率加精确率并排。这一步不用改代码，只是把那个骗人的数字换成两个能指导动作的数字。然后建那张五列表，第一轮跑完把当前值填上。那就是你的基线，以后所有改进都跟它比。"
     },
     {
       "rank": 9,
-      "title": "研究者离职后公开信爆火：Anthropic又当又立，并不能让世界变得更好",
-      "url": "https://www.51cto.com/article/862873.html",
-      "hot": "曾经，Anthropic 内部还在争论要不要继续把 AI 推向前沿；如今，一名亲历者却担心，这家以安全为使命的公司，正在以「必须领先」为由，把整个行业推得更快。"
+      "title": "5 小时 18 分钟、50 美元：OpenAI 的 GPT-6.2 Astra 攻破了英国最难的网络靶场，跨职能安全团队建设还来得及吗？",
+      "url": "https://www.51cto.com/article/862995.html",
+      "hot": "跨职能安全团队把安全标准和最佳实践统一维护在一处，再通过工具和培训分发到每个产品团队。"
     },
     {
       "rank": 10,
-      "title": "缓存与队列：RabbitMQ 交换机选错了？四种类型 + 三大业务案例一次讲透",
-      "url": "https://www.51cto.com/article/862871.html",
-      "hot": "本文把四种交换机的路由规则讲透，给出清晰的选型对照，然后用三个真实业务案例完整落地 Spring Boot 代码，每个案例都说明\"为什么用这个交换机、为什么不用别的\"。"
+      "title": "爆火动画库 Anime.js 5.0 来了！可视化时间轴 + AI 协同工作流",
+      "url": "https://www.51cto.com/article/862994.html",
+      "hot": "这意味着，前端动画开发开始拥有一种新的工作方式：代码负责定义动画，编辑器负责可视化调整，两者可以协同完成整个开发过程。"
     }
   ]
 }
