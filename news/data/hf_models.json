@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-04T08:58:09+00:00",
+  "updated_at": "2026-12-04T17:39:19+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "2398"
+      "hot": "3720"
     },
     {
       "rank": 2,
       "title": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "hot": "2093"
+      "hot": "2172"
     },
     {
       "rank": 3,
       "title": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "hot": "1669"
+      "hot": "1733"
     },
     {
       "rank": 4,
-      "title": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "hot": "4073"
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "hot": "1181"
     },
     {
       "rank": 5,
-      "title": "unsloth/Qwen4-35B-A3B-GGUF",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "hot": "684"
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "hot": "4106"
     },
     {
       "rank": 6,
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "hot": "1185"
+      "hot": "1199"
     },
     {
       "rank": 7,
       "title": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "hot": "675"
+      "hot": "690"
     },
     {
       "rank": 8,
-      "title": "Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "hot": "13968"
+      "title": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "hot": "463"
     },
     {
       "rank": 9,
-      "title": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "hot": "435"
+      "title": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "hot": "14042"
     },
     {
       "rank": 10,
       "title": "google/cellgemma-e4b",
       "url": "https://huggingface.co/google/cellgemma-e4b",
-      "hot": "444"
+      "hot": "466"
     }
   ]
 }

@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-04T08:57:47+00:00",
+  "updated_at": "2026-12-04T17:38:56+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "AI Agent 工程化开发实战（十四）：Deep Agents 能力全景——它到底内置了什么",
       "url": "https://blog.csdn.net/xiaobing259/article/details/171597244",
-      "hot": "29041"
+      "hot": "31546"
     },
     {
       "rank": 2,
-      "title": "空间AI与GeoAI：多模态模型的下一个前沿",
-      "url": "https://blog.csdn.net/vipxieliang/article/details/171751261",
-      "hot": "16448"
+      "title": "AI技术学习｜智能体开发：Agent架构、ReAct执行循环与AI技术全貌",
+      "url": "https://blog.csdn.net/2401_86112610/article/details/171097529",
+      "hot": "19887"
     },
     {
       "rank": 3,
-      "title": "AI技术学习｜智能体开发：Agent架构、ReAct执行循环与AI技术全貌",
-      "url": "https://blog.csdn.net/2401_86112610/article/details/171097529",
-      "hot": "14760"
+      "title": "空间AI与GeoAI：多模态模型的下一个前沿",
+      "url": "https://blog.csdn.net/vipxieliang/article/details/171751261",
+      "hot": "16672"
     },
     {
       "rank": 4,
-      "title": "从0实现C++ AI大模型接入SDK（十）：DataManager业务实现——数据库CRUD、事务管理与数据一致性",
-      "url": "https://blog.csdn.net/Face_FeaR/article/details/171755218",
-      "hot": "13046"
+      "title": "第 3 篇：Nacos 负载均衡与健康检查：师傅太多，该派谁去？（三）",
+      "url": "https://blog.csdn.net/2502_93799892/article/details/171601078",
+      "hot": "14058"
     },
     {
       "rank": 5,
-      "title": "【QT】系统相关：TCP回显客户端",
-      "url": "https://blog.csdn.net/2401_89899187/article/details/171160035",
-      "hot": "12749"
+      "title": "【人工智能驱动的电催化研究-15】数据字典——电解液、pH、参比与归一化",
+      "url": "https://blog.csdn.net/2402_84593233/article/details/171815690",
+      "hot": "13842"
     },
     {
       "rank": 6,
-      "title": "【人工智能驱动的电催化研究-15】数据字典——电解液、pH、参比与归一化",
-      "url": "https://blog.csdn.net/2402_84593233/article/details/171815690",
-      "hot": "12595"
+      "title": "delta-io/delta-rs 工程评测：Rust 原生 Delta Lake 访问库的静态证据与迁移边界",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/171816531",
+      "hot": "13758"
     },
     {
       "rank": 7,
-      "title": "delta-io/delta-rs 工程评测：Rust 原生 Delta Lake 访问库的静态证据与迁移边界",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/171816531",
-      "hot": "12561"
+      "title": "K8s Operator 落地：调谐循环、Finalizer 与状态漂移的 4 个坑",
+      "url": "https://blog.csdn.net/2501_92769340/article/details/171775653",
+      "hot": "11334"
     },
     {
       "rank": 8,
-      "title": "第 3 篇：Nacos 负载均衡与健康检查：师傅太多，该派谁去？（三）",
-      "url": "https://blog.csdn.net/2502_93799892/article/details/171601078",
-      "hot": "12502"
+      "title": "从0实现C++ AI大模型接入SDK（十）：DataManager业务实现——数据库CRUD、事务管理与数据一致性",
+      "url": "https://blog.csdn.net/Face_FeaR/article/details/171755218",
+      "hot": "9752"
     },
     {
       "rank": 9,
-      "title": "WorkBuddy 制作AI武侠短片实战：无 ffmpeg 的 OpenCV 拼接实战",
-      "url": "https://blog.csdn.net/sinat_41617212/article/details/171722108",
-      "hot": "8749"
+      "title": "入职即立项，40克的AI眼镜是怎么磨出来的？讯飞葛畅：在大厂里，我把自己当成创业者 | 万有引力",
+      "url": "https://blog.csdn.net/tangxiaoyin/article/details/171865766",
+      "hot": "9587"
     },
     {
       "rank": 10,
-      "title": "加密思维链泄露与大模型推理蒸馏｜《Stealing Reasoning Traces》论文解读",
-      "url": "https://blog.csdn.net/2401_83830408/article/details/171727906",
-      "hot": "8247"
+      "title": "【Linux网络】UDP 为什么一次 sendto 对应一次 recvfrom？从端口分用、数据报到 Linux 内核 sk_buff 深入解析",
+      "url": "https://blog.csdn.net/2402_87731470/article/details/171862127",
+      "hot": "9532"
     }
   ]
 }

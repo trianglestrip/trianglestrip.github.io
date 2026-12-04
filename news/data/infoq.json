@@ -1,68 +1,68 @@
 {
   "source": "infoq",
   "title": "InfoQ",
-  "updated_at": "2026-12-04T08:58:02+00:00",
+  "updated_at": "2026-12-04T17:39:11+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 04 Dec 2026 18:11:03 GMT"
+    },
+    {
+      "rank": 2,
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 04 Dec 2026 17:21:24 GMT"
+    },
+    {
+      "rank": 3,
       "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
       "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
       "hot": "Fri, 04 Dec 2026 16:16:12 GMT"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
       "url": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
       "hot": "Fri, 04 Dec 2026 15:17:03 GMT"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
       "url": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&utm_medium=article",
       "hot": "Fri, 04 Dec 2026 14:00:00 GMT"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
       "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
       "hot": "Fri, 04 Dec 2026 13:00:00 GMT"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
       "url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
       "hot": "Fri, 04 Dec 2026 12:00:00 GMT"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
       "url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article",
       "hot": "Fri, 04 Dec 2026 11:00:00 GMT"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
       "url": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article",
       "hot": "Fri, 04 Dec 2026 10:20:15 GMT"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "Grafana 13.3 新增共享仪表板变量和 Notebooks 功能",
       "url": "https://www.infoq.cn/article/D0Gdap8SePLfUIJshgRJ?utm_source=rss&utm_medium=article",
       "hot": "Fri, 04 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "rank": 9,
-      "title": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&utm_medium=article",
-      "hot": "Fri, 04 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "rank": 10,
-      "title": "万人奔赴大会的InfoQ技术大会是如何策划的？",
-      "url": "https://www.infoq.cn/article/WHw8rB5veCS2EWjJO4d0?utm_source=rss&utm_medium=article",
-      "hot": "Fri, 04 Dec 2026 09:50:00 GMT"
     }
   ]
 }
