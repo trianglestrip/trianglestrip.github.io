@@ -1,67 +1,67 @@
 {
   "source": "juejin",
   "title": "稀土掘金",
-  "updated_at": "2026-12-04T17:38:54+00:00",
+  "updated_at": "2026-12-05T00:10:35+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图",
       "url": "https://juejin.cn/post/7714541774019067930",
-      "hot": "3159"
+      "hot": "3303"
     },
     {
       "rank": 2,
-      "title": "一段 Kotlin 协程代码，藏着 5 个问题：你能发现几个？",
-      "url": "https://juejin.cn/post/7714182610776178728",
-      "hot": "459"
+      "title": "Flutter 奇葩 Bug：错过一次合成，后续每帧的 Raster 都顺带变慢？",
+      "url": "https://juejin.cn/post/7714239662873608230",
+      "hot": "270"
     },
     {
       "rank": 3,
-      "title": "Flutter 奇葩 Bug：错过一次合成，后续每帧的 Raster 都顺带变慢？",
-      "url": "https://juejin.cn/post/7714239662873608230",
+      "title": "我用 Next.js 16 给电竞馆做了套排班工资系统：从 localStorage 到 MySQL，踩了 7 个坑",
+      "url": "https://juejin.cn/post/7714351960786812979",
       "hot": "261"
     },
     {
       "rank": 4,
-      "title": "我用 Next.js 16 给电竞馆做了套排班工资系统：从 localStorage 到 MySQL，踩了 7 个坑",
-      "url": "https://juejin.cn/post/7714351960786812979",
-      "hot": "243"
+      "title": "一人公司用 FastAPI+Vue3 搭工作台，我把 5 个阶段跑通了",
+      "url": "https://juejin.cn/post/7714718621200908338",
+      "hot": "225"
     },
     {
       "rank": 5,
-      "title": "一人公司用 FastAPI+Vue3 搭工作台，我把 5 个阶段跑通了",
-      "url": "https://juejin.cn/post/7714718621200908338",
-      "hot": "216"
+      "title": "别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动",
+      "url": "https://juejin.cn/post/7714720425897246756",
+      "hot": "225"
     },
     {
       "rank": 6,
-      "title": "别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动",
-      "url": "https://juejin.cn/post/7714720425897246756",
-      "hot": "207"
+      "title": "Laravel Go 高性能全栈框架发布",
+      "url": "https://juejin.cn/post/7714567094885253135",
+      "hot": "198"
     },
     {
       "rank": 7,
-      "title": "Laravel Go 高性能全栈框架发布",
-      "url": "https://juejin.cn/post/7714567094885253135",
-      "hot": "189"
+      "title": "2027 制药行业 ERP 系统架构选型笔记：从 GMP 合规追溯到动态 MCP 接入",
+      "url": "https://juejin.cn/post/7715034013349642280",
+      "hot": "180"
     },
     {
       "rank": 8,
-      "title": "2027 制药行业 ERP 系统架构选型笔记：从 GMP 合规追溯到动态 MCP 接入",
-      "url": "https://juejin.cn/post/7715034013349642280",
+      "title": "Claude Code 团队是如何做代码审查的",
+      "url": "https://juejin.cn/post/7714593032323645466",
       "hot": "162"
     },
     {
       "rank": 9,
-      "title": "Claude Code 团队是如何做代码审查的",
-      "url": "https://juejin.cn/post/7714593032323645466",
-      "hot": "153"
+      "title": "Flutter组件封装：聊天气包图片组件NChatBubble",
+      "url": "https://juejin.cn/post/7714541774018854938",
+      "hot": "162"
     },
     {
       "rank": 10,
-      "title": "Flutter组件封装：聊天气包图片组件NChatBubble",
-      "url": "https://juejin.cn/post/7714541774018854938",
+      "title": "基于踩过的坑，浅聊一下vh、svh、lvh、dvh",
+      "url": "https://juejin.cn/post/7714536746366566440",
       "hot": "153"
     }
   ]
