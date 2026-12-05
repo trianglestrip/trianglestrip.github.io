@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-05T16:32:50+00:00",
+  "updated_at": "2026-12-05T22:47:08+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "hot": "725"
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "hot": "117"
     },
     {
       "rank": 2,
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "hot": "203"
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "hot": "733"
     },
     {
       "rank": 3,
-      "title": "California to require businesses to provide customers with human support",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "hot": "415"
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "hot": "73"
     },
     {
       "rank": 4,
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "hot": "549"
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "hot": "58"
     },
     {
       "rank": 5,
-      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-      "hot": "42"
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "hot": "122"
     },
     {
       "rank": 6,
-      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
-      "url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
-      "hot": "15"
+      "title": "I'm Archiving the GTK Bindings",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "hot": "32"
     },
     {
       "rank": 7,
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "hot": "56"
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "hot": "492"
     },
     {
       "rank": 8,
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "hot": "40"
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "hot": "267"
     },
     {
       "rank": 9,
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "url": "https://github.com/microtun/microtun-boot",
-      "hot": "34"
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "hot": "29"
     },
     {
       "rank": 10,
-      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-      "hot": "15"
+      "title": "Science Fiction for People Who Hate Science Fiction",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "hot": "32"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-05T16:32:49+00:00",
+  "updated_at": "2026-12-05T22:47:06+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -42,27 +42,27 @@
     },
     {
       "rank": 7,
+      "title": "程序员的机会藏在旧代码里！Uber工程师：CTO都想回来写代码了，初级开发者更难入行了",
+      "url": "https://www.51cto.com/article/863047.html",
+      "hot": "AI让一些以前太费时间的工作，重新值得做了。程序员能否从中受益，最后还要看能不能把这些工作交付出去，而不只是多生成一些代码。"
+    },
+    {
+      "rank": 8,
       "title": "Agent 图工程：不是新算法，是给大模型套上确定性状态外壳",
       "url": "https://www.51cto.com/article/863005.html",
       "hot": "图工程（Graph Engineering）不是新算法，是一种被重新应用的老方法。它的核心是把控制流从隐式改成显式状态转移。"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Gemini 4 Live 又来啦，带来这四点变化，老用户注意啦！",
       "url": "https://www.51cto.com/article/863004.html",
       "hot": "对我来说，这次真正值得盯紧的是 Proactive Video 加上后台并行调工具。AI 正在告别“你问一句它答一句”，开始往“看着你的屏幕、听着你的需求、后台顺手把活干了”跨出真正可用的一步。"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "AI 写代码时代，编程语言大洗牌！TypeScript 称王，Rust 狂飙，Java 暴跌，Go 稳吗？",
       "url": "https://www.51cto.com/article/862942.html",
       "hot": "AI 写代码的时代，编程语言的江湖正在重新洗牌。GitHub 一年的数据显示：TypeScript 五个维度全部登顶，Rust 一路杀进前四，Java 多项指标暴跌 4 到 8 个百分点。而对 Go 开发者来说，最值得玩味的是：一年前，Go 在五个维度的排名上全部领先 Rust；一年后，Rust 已经全线反超。Go 的位置，到底稳不稳？"
-    },
-    {
-      "rank": 10,
-      "title": "Anthropic最新长文解析：AI Agent性能瓶颈在于人类的目标设定与决策机制",
-      "url": "https://www.51cto.com/article/863003.html",
-      "hot": "Addy 在文末也留了一句现实提醒：他站在 AI 实验室的视角写下这些，而大多数团队还得精打细算自己的 Token 预算。这里并不需要盲目烧钱，从现有计划里挑出一个最具野心、最能摸清 Agent 能力边界的任务，就从这一个开始。"
     }
   ]
 }
