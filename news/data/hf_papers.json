@@ -1,38 +1,38 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-05T00:10:59+00:00",
+  "updated_at": "2026-12-05T07:34:48+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "url": "https://huggingface.co/papers/2612.02442",
-      "hot": "177"
+      "hot": "179"
     },
     {
       "rank": 2,
-      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
-      "url": "https://huggingface.co/papers/2610.14224",
-      "hot": "82"
-    },
-    {
-      "rank": 3,
       "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
       "url": "https://huggingface.co/papers/2412.20138",
       "hot": "175"
     },
     {
+      "rank": 3,
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "url": "https://huggingface.co/papers/2610.14224",
+      "hot": "82"
+    },
+    {
       "rank": 4,
-      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.02557",
-      "hot": "48"
+      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "url": "https://huggingface.co/papers/2612.04209",
+      "hot": "16"
     },
     {
       "rank": 5,
-      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-      "url": "https://huggingface.co/papers/2612.04209",
-      "hot": "15"
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.02557",
+      "hot": "48"
     },
     {
       "rank": 6,
@@ -42,27 +42,27 @@
     },
     {
       "rank": 7,
-      "title": "Reconsolidatable Streaming 3D Reconstruction",
-      "url": "https://huggingface.co/papers/2611.36099",
-      "hot": "16"
-    },
-    {
-      "rank": 8,
       "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
       "url": "https://huggingface.co/papers/2309.06180",
       "hot": "79"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
       "url": "https://huggingface.co/papers/2612.02018",
       "hot": "43"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
       "url": "https://huggingface.co/papers/2612.02428",
       "hot": "123"
+    },
+    {
+      "rank": 10,
+      "title": "Reconsolidatable Streaming 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2611.36099",
+      "hot": "16"
     }
   ]
 }
