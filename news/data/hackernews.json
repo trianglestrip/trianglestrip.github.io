@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-05T07:34:33+00:00",
+  "updated_at": "2026-12-05T16:32:50+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "hot": "481"
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "hot": "725"
     },
     {
       "rank": 2,
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "hot": "63"
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "hot": "203"
     },
     {
       "rank": 3,
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "url": "https://bspicesim.com/",
-      "hot": "56"
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "hot": "415"
     },
     {
       "rank": 4,
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "hot": "169"
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "hot": "549"
     },
     {
       "rank": 5,
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "hot": "858"
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "hot": "42"
     },
     {
       "rank": 6,
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "hot": "166"
+      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+      "url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+      "hot": "15"
     },
     {
       "rank": 7,
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "hot": "226"
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "hot": "56"
     },
     {
       "rank": 8,
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "url": "https://tinybrowser.ericc.ch/",
-      "hot": "94"
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "hot": "40"
     },
     {
       "rank": 9,
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "url": "https://cleanyour.tv",
-      "hot": "495"
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "hot": "34"
     },
     {
       "rank": 10,
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "url": "https://blesswrong.com",
-      "hot": "453"
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "hot": "15"
     }
   ]
 }

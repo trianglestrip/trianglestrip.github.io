@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-05T07:34:48+00:00",
+  "updated_at": "2026-12-05T16:33:06+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "4543"
+      "hot": "4927"
     },
     {
       "rank": 2,
       "title": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "hot": "2273"
+      "hot": "2320"
     },
     {
       "rank": 3,
       "title": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "hot": "1838"
+      "hot": "1885"
     },
     {
       "rank": 4,
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "hot": "1522"
+      "hot": "1692"
     },
     {
       "rank": 5,
       "title": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "hot": "3981"
+      "hot": "3974"
     },
     {
       "rank": 6,
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "hot": "1247"
+      "hot": "1262"
     },
     {
       "rank": 7,
       "title": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "hot": "728"
+      "hot": "745"
     },
     {
       "rank": 8,
       "title": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "hot": "512"
+      "hot": "530"
     },
     {
       "rank": 9,
       "title": "google/cellgemma-e4b",
       "url": "https://huggingface.co/google/cellgemma-e4b",
-      "hot": "528"
+      "hot": "543"
     },
     {
       "rank": 10,
       "title": "Qwen/Qwen4-35B-A3B-FP8",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "hot": "452"
+      "hot": "478"
     }
   ]
 }

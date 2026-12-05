@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-05T07:34:32+00:00",
+  "updated_at": "2026-12-05T16:32:49+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "借展登记表的三种控件如何共用校验？以 HarmonyOS 7 ArkUI 为例",
+      "url": "https://ost.51cto.com/posts/65786",
+      "hot": "​​源码与README&middot;借展登记完整工程​​借展表单最后生成两张核对单。第一张写​​EX27​​和​​sealcheckedbydesk​​。返回后只改编号..."
+    },
+    {
+      "rank": 2,
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "url": "https://www.51cto.com/article/863060.html",
+      "hot": "炸裂，就在英伟达身处全球科技舆论风暴最中心的节骨眼上——老黄最值钱的护城河CUDA，在Github上被开源了……更准确说，是英伟达、高通、博通三家的GPU，都被一次性被开源，甚至还原生兼容。"
+    },
+    {
+      "rank": 3,
+      "title": "“国模天塌了？”  MiniMax M4：“不实。”",
+      "url": "https://www.51cto.com/article/863059.html",
+      "hot": "MiniMax终于赶在12月初发布了新模型MiniMax-M4，赶上了2026年底的这波模型更新。虽然来得稍晚，但MiniMax-M4不仅带来了实打实的能力、效率和场景升级，更大幅提升了实际的推理效率，实现了用户体验的全面升级。"
+    },
+    {
+      "rank": 4,
+      "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
+      "url": "https://www.51cto.com/article/863058.html",
+      "hot": "几周前，OpenAI 首席科学家 Jakub Pachocki 公开了OpenAI预训练损失曲线。他提议：只要用「预训练 Loss」这把尺子，就能量出 AI 的危险边界。\n但就在刚刚，Anthropic联合创始人兼首席科学官Jared Kaplan，正式发长文接招。"
+    },
+    {
+      "rank": 5,
+      "title": "沉寂八个月之后，Spring AI Alibaba 2.1正式发布",
+      "url": "https://www.51cto.com/article/863056.html",
+      "hot": "从 2026 年 3 月到 11 月，8 个半月的沉寂之后，Spring AI Alibaba 在 11 月 29 日 交出的这份答卷，不是堆功能，是补内功。2.0 埋下了 Session Memory、DecisionModel、Message Parts 这几颗种子，让 Graph 有了做复杂 Agent 编排的底子。"
+    },
+    {
+      "rank": 6,
       "title": "HarmonyOS 7 封装进度条，档案未排程和展签超量怎样显示",
       "url": "https://ost.51cto.com/posts/65780",
       "hot": "​​上线核查台的完整工程与README​​上线核查台收到两份工作进展。档案组还没有排出这批要归档几份，展签组已有四件计划，复核过一件。随..."
     },
     {
-      "rank": 2,
-      "title": "【鸿蒙实战】第 45 篇：意图框架：Schema 定义与智慧分发（HarmonyOS 7.x）",
-      "url": "https://ost.51cto.com/posts/65775",
-      "hot": "今年10月，我把专注时钟的语音入口从&quot;照抄PlayMusic&quot;改成&quot;自己起名StartFocus&quot;，AGC能力早已开通，说&quot;开始专注二十五分钟&quot;，小艺回了一句兜..."
-    },
-    {
-      "rank": 3,
+      "rank": 7,
       "title": "Agent 图工程：不是新算法，是给大模型套上确定性状态外壳",
       "url": "https://www.51cto.com/article/863005.html",
       "hot": "图工程（Graph Engineering）不是新算法，是一种被重新应用的老方法。它的核心是把控制流从隐式改成显式状态转移。"
     },
     {
-      "rank": 4,
+      "rank": 8,
       "title": "Gemini 4 Live 又来啦，带来这四点变化，老用户注意啦！",
       "url": "https://www.51cto.com/article/863004.html",
       "hot": "对我来说，这次真正值得盯紧的是 Proactive Video 加上后台并行调工具。AI 正在告别“你问一句它答一句”，开始往“看着你的屏幕、听着你的需求、后台顺手把活干了”跨出真正可用的一步。"
     },
     {
-      "rank": 5,
+      "rank": 9,
       "title": "AI 写代码时代，编程语言大洗牌！TypeScript 称王，Rust 狂飙，Java 暴跌，Go 稳吗？",
       "url": "https://www.51cto.com/article/862942.html",
       "hot": "AI 写代码的时代，编程语言的江湖正在重新洗牌。GitHub 一年的数据显示：TypeScript 五个维度全部登顶，Rust 一路杀进前四，Java 多项指标暴跌 4 到 8 个百分点。而对 Go 开发者来说，最值得玩味的是：一年前，Go 在五个维度的排名上全部领先 Rust；一年后，Rust 已经全线反超。Go 的位置，到底稳不稳？"
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "Anthropic最新长文解析：AI Agent性能瓶颈在于人类的目标设定与决策机制",
       "url": "https://www.51cto.com/article/863003.html",
       "hot": "Addy 在文末也留了一句现实提醒：他站在 AI 实验室的视角写下这些，而大多数团队还得精打细算自己的 Token 预算。这里并不需要盲目烧钱，从现有计划里挑出一个最具野心、最能摸清 Agent 能力边界的任务，就从这一个开始。"
-    },
-    {
-      "rank": 7,
-      "title": "mini-agent，架构升级到v4啦（长文，慎入）",
-      "url": "https://www.51cto.com/article/863000.html",
-      "hot": "前两场，咱们把 mini-agent 从能跑做到有记忆，又装上工具和 skill——能干活了。但能干活和敢上线，是两码事，上线前还有三项内容非常重要"
-    },
-    {
-      "rank": 8,
-      "title": "为什么越急着上线的 Agent，越栽在 99% 的准确率上",
-      "url": "https://www.51cto.com/article/862999.html",
-      "hot": "如果正类不到一成，把准确率从你的汇报里删掉，换成召回率加精确率并排。这一步不用改代码，只是把那个骗人的数字换成两个能指导动作的数字。然后建那张五列表，第一轮跑完把当前值填上。那就是你的基线，以后所有改进都跟它比。"
-    },
-    {
-      "rank": 9,
-      "title": "5 小时 18 分钟、50 美元：OpenAI 的 GPT-6.2 Astra 攻破了英国最难的网络靶场，跨职能安全团队建设还来得及吗？",
-      "url": "https://www.51cto.com/article/862995.html",
-      "hot": "跨职能安全团队把安全标准和最佳实践统一维护在一处，再通过工具和培训分发到每个产品团队。"
-    },
-    {
-      "rank": 10,
-      "title": "爆火动画库 Anime.js 5.0 来了！可视化时间轴 + AI 协同工作流",
-      "url": "https://www.51cto.com/article/862994.html",
-      "hot": "这意味着，前端动画开发开始拥有一种新的工作方式：代码负责定义动画，编辑器负责可视化调整，两者可以协同完成整个开发过程。"
     }
   ]
 }

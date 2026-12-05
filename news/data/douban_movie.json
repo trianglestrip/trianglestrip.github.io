@@ -1,7 +1,7 @@
 {
   "source": "douban_movie",
   "title": "豆瓣电影",
-  "updated_at": "2026-12-05T07:34:06+00:00",
+  "updated_at": "2026-12-05T16:32:16+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,15 +24,15 @@
     },
     {
       "rank": 4,
-      "title": "我的有罪之人",
-      "url": "https://movie.douban.com/subject/37806882/",
-      "hot": "评分 8.4"
-    },
-    {
-      "rank": 5,
       "title": "今天是太阳雨",
       "url": "https://movie.douban.com/subject/36689621/",
       "hot": "评分 7.9"
+    },
+    {
+      "rank": 5,
+      "title": "我的有罪之人",
+      "url": "https://movie.douban.com/subject/37806882/",
+      "hot": "评分 8.4"
     },
     {
       "rank": 6,
@@ -48,9 +48,9 @@
     },
     {
       "rank": 8,
-      "title": "凡人修仙传 年番4",
-      "url": "https://movie.douban.com/subject/37457082/",
-      "hot": "评分 7.7"
+      "title": "八仙！",
+      "url": "https://movie.douban.com/subject/36882191/",
+      "hot": "评分 8.2"
     },
     {
       "rank": 9,
@@ -60,9 +60,9 @@
     },
     {
       "rank": 10,
-      "title": "八仙！",
-      "url": "https://movie.douban.com/subject/36882191/",
-      "hot": "评分 8.2"
+      "title": "凡人修仙传 年番4",
+      "url": "https://movie.douban.com/subject/37457082/",
+      "hot": "评分 7.7"
     }
   ]
 }
