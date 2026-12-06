@@ -1,44 +1,44 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-06T03:32:10+00:00",
+  "updated_at": "2026-12-06T12:27:27+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "借展登记表的三种控件如何共用校验？以 HarmonyOS 7 ArkUI 为例",
-      "url": "https://ost.51cto.com/posts/65786",
-      "hot": "​​源码与README&middot;借展登记完整工程​​借展表单最后生成两张核对单。第一张写​​EX27​​和​​sealcheckedbydesk​​。返回后只改编号..."
+      "title": "鸿蒙 TaskPool 实战：把 1.4 秒的排序挪出主线程",
+      "url": "https://ost.51cto.com/posts/65822",
+      "hot": "前言列表排序、图片解码、文件解析，这类活儿都有个共同点：一旦开始，就是几百毫秒到几秒。放在主线程上跑，这段时间界面是死的。按钮点不..."
     },
     {
       "rank": 2,
+      "title": "摆摊清单的长按排序与重启恢复，用 HarmonyOS 7 实现",
+      "url": "https://ost.51cto.com/posts/65817",
+      "hot": "​​源码与README&middot;晨市摆摊清单完整工程​​这次从重开后的画面往前追。新进程的最后一项还是「摆放价签」，即使它在应用初装时排第三。要..."
+    },
+    {
+      "rank": 3,
       "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
       "url": "https://www.51cto.com/article/863060.html",
       "hot": "炸裂，就在英伟达身处全球科技舆论风暴最中心的节骨眼上——老黄最值钱的护城河CUDA，在Github上被开源了……更准确说，是英伟达、高通、博通三家的GPU，都被一次性被开源，甚至还原生兼容。"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "“国模天塌了？”  MiniMax M4：“不实。”",
       "url": "https://www.51cto.com/article/863059.html",
       "hot": "MiniMax终于赶在12月初发布了新模型MiniMax-M4，赶上了2026年底的这波模型更新。虽然来得稍晚，但MiniMax-M4不仅带来了实打实的能力、效率和场景升级，更大幅提升了实际的推理效率，实现了用户体验的全面升级。"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
       "url": "https://www.51cto.com/article/863058.html",
       "hot": "几周前，OpenAI 首席科学家 Jakub Pachocki 公开了OpenAI预训练损失曲线。他提议：只要用「预训练 Loss」这把尺子，就能量出 AI 的危险边界。\n但就在刚刚，Anthropic联合创始人兼首席科学官Jared Kaplan，正式发长文接招。"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "沉寂八个月之后，Spring AI Alibaba 2.1正式发布",
       "url": "https://www.51cto.com/article/863056.html",
       "hot": "从 2026 年 3 月到 11 月，8 个半月的沉寂之后，Spring AI Alibaba 在 11 月 29 日 交出的这份答卷，不是堆功能，是补内功。2.0 埋下了 Session Memory、DecisionModel、Message Parts 这几颗种子，让 Graph 有了做复杂 Agent 编排的底子。"
-    },
-    {
-      "rank": 6,
-      "title": "HarmonyOS 7 封装进度条，档案未排程和展签超量怎样显示",
-      "url": "https://ost.51cto.com/posts/65780",
-      "hot": "​​上线核查台的完整工程与README​​上线核查台收到两份工作进展。档案组还没有排出这批要归档几份，展签组已有四件计划，复核过一件。随..."
     },
     {
       "rank": 7,
