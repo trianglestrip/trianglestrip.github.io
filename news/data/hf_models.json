@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-06T12:27:40+00:00",
+  "updated_at": "2026-12-06T20:49:01+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "5511"
+      "hot": "5757"
     },
     {
       "rank": 2,
       "title": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "hot": "2433"
+      "hot": "2473"
     },
     {
       "rank": 3,
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "hot": "1967"
+      "hot": "2069"
     },
     {
       "rank": 4,
       "title": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "hot": "2397"
+      "hot": "2462"
     },
     {
       "rank": 5,
       "title": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "hot": "4000"
+      "hot": "4015"
     },
     {
       "rank": 6,
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "hot": "845"
+      "hot": "1046"
     },
     {
       "rank": 7,
-      "title": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "hot": "600"
+      "title": "google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "hot": "618"
     },
     {
       "rank": 8,
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "hot": "1318"
+      "hot": "1324"
     },
     {
       "rank": 9,
-      "title": "google/cellgemma-e4b",
-      "url": "https://huggingface.co/google/cellgemma-e4b",
-      "hot": "608"
+      "title": "Qwen/Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "hot": "544"
     },
     {
       "rank": 10,
-      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "hot": "813"
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "hot": "401"
     }
   ]
 }
