@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-05T22:47:08+00:00",
+  "updated_at": "2026-12-06T03:32:11+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "RSS Still Works",
-      "url": "https://toolbox.rss.here.now/",
-      "hot": "117"
+      "title": "Owls in Towels",
+      "url": "https://owlsintowels.org/",
+      "hot": "219"
     },
     {
       "rank": 2,
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "hot": "733"
+      "hot": "955"
     },
     {
       "rank": 3,
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "hot": "73"
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "hot": "152"
     },
     {
       "rank": 4,
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "hot": "58"
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "hot": "68"
     },
     {
       "rank": 5,
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "hot": "122"
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "hot": "60"
     },
     {
       "rank": 6,
-      "title": "I'm Archiving the GTK Bindings",
-      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-      "hot": "32"
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "hot": "220"
     },
     {
       "rank": 7,
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "hot": "492"
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "hot": "31"
     },
     {
       "rank": 8,
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "hot": "267"
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "hot": "1072"
     },
     {
       "rank": 9,
-      "title": "Cryptography rumors are getting more specific",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "hot": "29"
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "hot": "16"
     },
     {
       "rank": 10,
-      "title": "Science Fiction for People Who Hate Science Fiction",
-      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "hot": "32"
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "hot": "569"
     }
   ]
 }
