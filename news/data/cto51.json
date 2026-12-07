@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-07T02:06:39+00:00",
+  "updated_at": "2026-12-07T11:23:33+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "HarmonyOS 7.0 FAST Kit：算法集锦-FFT手搓吉他调音器",
-      "url": "https://ost.51cto.com/posts/65919",
-      "hot": "[TOC](HarmonyOS7.0FASTKit：算法集锦FFT)前言大家好，我是你们的老朋友木木。不知道你有没有注意或者好奇：一个简单的调音器App，是如何不..."
+      "title": "开发者吃不到AI通缩带来的红利！山姆·奥特曼：开源不等于所有人拥有同样的机会",
+      "url": "https://www.51cto.com/article/863240.html",
+      "hot": "对程序员来说，AI可以让软件更容易做，也可以让更多过去做不起的事情值得尝试。但模型开放，不代表资源条件相同；Agent变多，不代表有用结果同比增加；实现变快，也不能替代对问题本身的理解。"
     },
     {
       "rank": 2,
+      "title": "给值班短签设字数上限，在 HarmonyOS 7 中按字素保留表情",
+      "url": "https://ost.51cto.com/posts/65947",
+      "hot": "​​源码与README&middot;值班短签完整工程​​值班牌上只留四个用户能辨认的文字单位。先存下「值班👨👩👧👦到」，再换一条含旗帜、带肤色手势的..."
+    },
+    {
+      "rank": 3,
+      "title": "用 HMAC 分段校验来件清单，在 HarmonyOS 7 上复测等长改动",
+      "url": "https://ost.51cto.com/posts/65934",
+      "hot": "​​源码与README&middot;来件认证对照完整工程​​真机载入字节数与对照标签比较完整演示消息38匹配，分块与一次性计算一致。只改一处字符38不匹..."
+    },
+    {
+      "rank": 4,
+      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+      "url": "https://www.51cto.com/article/863185.html",
+      "hot": "搭一个多智能体Demo只需一个周末，但要让成千上万个分散在不同设备上、随时可能中断的异构Agent围绕前沿难题持续协作，是一道纸面推演永远解不开的系统工程题。"
+    },
+    {
+      "rank": 5,
+      "title": "MCP 打通 RAGFlow+WeKnora：复用已有知识库，智能体不用重复导文档",
+      "url": "https://www.51cto.com/article/863177.html",
+      "hot": "RAGFlow 和 WeKnora 可以通过 MCP 协议直接连接。这样，WeKnora 不需要重复管理知识库。RAGFlow 继续管理知识库，WeKnora 则负责智能体配置和任务执行，两边各自发挥作用。"
+    },
+    {
+      "rank": 6,
+      "title": "AI 时代的资深工程师：代码不再是门槛，判断力才是",
+      "url": "https://www.51cto.com/article/863176.html",
+      "hot": "资深工程师要守住的 “门槛”：能不能定义对的问题，能不能判断方案的好坏，能不能让身边的人也长出自己的判断力。"
+    },
+    {
+      "rank": 7,
+      "title": "“国模天塌了？”  MiniMax M4：“不实。”",
+      "url": "https://www.51cto.com/article/863059.html",
+      "hot": "MiniMax终于赶在12月初发布了新模型MiniMax-M4，赶上了2026年底的这波模型更新。虽然来得稍晚，但MiniMax-M4不仅带来了实打实的能力、效率和场景升级，更大幅提升了实际的推理效率，实现了用户体验的全面升级。"
+    },
+    {
+      "rank": 8,
       "title": "iPhone 也不等同安全：商业间谍软件混进 App Store 半年才发现",
       "url": "https://www.51cto.com/article/863175.html",
       "hot": "一款名叫 MySupport 的\"网络诊断工具\"在 App Store 上架半年、下载不到 5000 次，直到被意大利数字权利组织扒出来，才知道它是商业间谍软件。"
     },
     {
-      "rank": 3,
+      "rank": 9,
       "title": "给智能体装上「预演系统」，WIA打通世界建模与行动学习",
       "url": "https://www.51cto.com/article/863153.html",
       "hot": "来自小米、上海创智学院、华东师范大学、中国科学院自动化研究所等机构的 Darwin Agent 团队提出 World Intelligence Agent（WIA），将数字环境中的状态预测，与 Agent 的行动学习连接起来。"
     },
     {
-      "rank": 4,
+      "rank": 10,
       "title": "Grok 5，究竟能有多强？",
       "url": "https://www.51cto.com/article/863150.html",
       "hot": "一年过去，Grok 5 迟迟没有问世。但马斯克手中的筹码又多了不少：10 万亿参数模型的训练计划、耗时数月重建的底层软件栈，以及 SpaceX 积累了整整 25 年的工程数据。"
-    },
-    {
-      "rank": 5,
-      "title": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
-      "url": "https://www.51cto.com/article/863121.html",
-      "hot": "近日，开发者 Alexey Fateev 在 X 展示了自己的新项目 llm.asm：尝试不启动 Linux、不使用 NVIDIA 内核模块和 CUDA 运行时，直接从 UEFI 环境启动，在 RTX 3090 上运行 Qwen3.6-35B-A3B。"
-    },
-    {
-      "rank": 6,
-      "title": "HarmonyOS 7混合懒布局实战：让多种布局共享一个滚动容器",
-      "url": "https://ost.51cto.com/posts/65918",
-      "hot": "大家好，今天讲一下HarmonyOS7里的混合懒布局。这次做一个商城首页，上面是4条活动信息，中间是12个商品分类，下面是100项商品推荐。活动单..."
-    },
-    {
-      "rank": 7,
-      "title": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项",
-      "url": "https://www.51cto.com/article/863120.html",
-      "hot": "在最新论文《Agentic Geometric Perception》中，研究者使用 GPT-6 Astra 驱动 Codex，在 12 项任务、16 个基准测试设置中，有 15 项超过现有最强方法。"
-    },
-    {
-      "rank": 8,
-      "title": "NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取",
-      "url": "https://www.51cto.com/article/863119.html",
-      "hot": "为了兼顾真实场景中流式人声提取的质量与计算效率，研究团队构建了真实声学场景基准 RealSSA，设计了单次遍历多尺度分离器，并在训练中加入说话人对比约束。"
-    },
-    {
-      "rank": 9,
-      "title": "北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer",
-      "url": "https://www.51cto.com/article/863118.html",
-      "hot": "前几天在SGLang Summit上，刚重返OpenAI的翁荔，跟斯坦福教授Christos Kozyrakis聊了半个多小时。"
-    },
-    {
-      "rank": 10,
-      "title": "马斯克罕见急租GPU！坐拥大集群，Grok却要找外援",
-      "url": "https://www.51cto.com/article/863117.html",
-      "hot": "马斯克，居然在X上公开求租GPU了？12月5日，他发帖说SpaceX急需外部算力来跑Grok推理，好把Colossus 2尚未出租的算力全部留给模型训练。"
     }
   ]
 }
