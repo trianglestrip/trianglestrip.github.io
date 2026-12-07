@@ -1,69 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-06T20:48:35+00:00",
-  "fetch_ok": false,
-  "error": "\u001b[31m╭─\u001b[0m\u001b[31m────────────────────\u001b[0m\u001b[31m \u001b[0m\u001b[1;31mTraceback \u001b[0m\u001b[1;2;31m(most recent call last)\u001b[0m\u001b[31m \u001b[0m\u001b[31m─────────────────────\u001b[0m\u001b[31m─╮\u001b[0m \u001b[31m│\u001b[0m \u001b[2;33m/home/runner/.local/...",
+  "updated_at": "2026-12-07T02:06:34+00:00",
+  "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "SpringBoot3+Vue3+Flowable 项目工时管理：日工时、周报审批与人工成本怎么闭环",
-      "url": "https://blog.csdn.net/zhouzhongyan/article/details/166014911",
-      "hot": "12803"
+      "title": "从词向量到 Transformer：AI 大模型背后的原理拆解",
+      "url": "https://blog.csdn.net/zxc18344522713/article/details/171941785",
+      "hot": "20049"
     },
     {
       "rank": 2,
-      "title": "从0实现C++ AI大模型接入SDK（十一）：ChatSDK统一接口封装——门面模式、业务编排与流式回调",
-      "url": "https://blog.csdn.net/Face_FeaR/article/details/171905527",
-      "hot": "12604"
+      "title": "【AI智能体】DeepSeek Harness 从部署到高级技能使用实战操作详解",
+      "url": "https://blog.csdn.net/zhangcongyi420/article/details/171538323",
+      "hot": "17824"
     },
     {
       "rank": 3,
-      "title": "从词向量到 Transformer：AI 大模型背后的原理拆解",
-      "url": "https://blog.csdn.net/zxc18344522713/article/details/171941785",
-      "hot": "12155"
+      "title": "SpringBoot3+Vue3+Flowable 项目工时管理：日工时、周报审批与人工成本怎么闭环",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/166014911",
+      "hot": "14573"
     },
     {
       "rank": 4,
-      "title": "【Python编程快速上手—让繁琐工作自动化】(组织文件:用Python批量改名,把整个文件夹打包备份)",
-      "url": "https://blog.csdn.net/2401_87629362/article/details/171604616",
-      "hot": "11969"
+      "title": "【L3 静态源码取证｜工程评测】databricks-solutions/ai-dev-kit ：Databricks 编码代理技能与 MCP 工具入口静态取证分析",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/171846089",
+      "hot": "13314"
     },
     {
       "rank": 5,
-      "title": "【L3 静态源码取证｜工程评测】databricks-solutions/ai-dev-kit ：Databricks 编码代理技能与 MCP 工具入口静态取证分析",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/171846089",
-      "hot": "11729"
+      "title": "AI技术学习｜Codex：Prompt、Thread、Context与沙箱审批机制",
+      "url": "https://blog.csdn.net/2401_86112610/article/details/171910578",
+      "hot": "12687"
     },
     {
       "rank": 6,
-      "title": "AI 日报（2026年12月5日）",
-      "url": "https://blog.csdn.net/u130130/article/details/171893655",
-      "hot": "11691"
+      "title": "入职即立项，40克的AI眼镜是怎么磨出来的？讯飞葛畅：在大厂里，我把自己当成创业者 | 万有引力",
+      "url": "https://blog.csdn.net/tangxiaoyin/article/details/171865766",
+      "hot": "11187"
     },
     {
       "rank": 7,
-      "title": "入职即立项，40克的AI眼镜是怎么磨出来的？讯飞葛畅：在大厂里，我把自己当成创业者 | 万有引力",
-      "url": "https://blog.csdn.net/tangxiaoyin/article/details/171865766",
-      "hot": "11633"
+      "title": "我用 X6 Harness 做了块会自动拆解的 WebGPU 机械腕表：单文件、零引擎、7 章滚动拆解",
+      "url": "https://blog.csdn.net/m0_55394328/article/details/171862015",
+      "hot": "10756"
     },
     {
       "rank": 8,
-      "title": "AI技术学习｜Codex：Prompt、Thread、Context与沙箱审批机制",
-      "url": "https://blog.csdn.net/2401_86112610/article/details/171910578",
-      "hot": "10606"
+      "title": "从0实现C++ AI大模型接入SDK（十一）：ChatSDK统一接口封装——门面模式、业务编排与流式回调",
+      "url": "https://blog.csdn.net/Face_FeaR/article/details/171905527",
+      "hot": "10368"
     },
     {
       "rank": 9,
-      "title": "【AI智能体】DeepSeek Harness 从部署到高级技能使用实战操作详解",
-      "url": "https://blog.csdn.net/zhangcongyi420/article/details/171538323",
-      "hot": "7892"
+      "title": "【C++ 基于微服务的即时通讯系统】用户子服务业务接口实现（二）：手机号登录、信息查询与资料修改",
+      "url": "https://blog.csdn.net/2503_91389547/article/details/171943252",
+      "hot": "10231"
     },
     {
       "rank": 10,
       "title": "【Linux网络】UDP 为什么一次 sendto 对应一次 recvfrom？从端口分用、数据报到 Linux 内核 sk_buff 深入解析",
       "url": "https://blog.csdn.net/2402_87731470/article/details/171862127",
-      "hot": "7817"
+      "hot": "8884"
     }
   ]
 }

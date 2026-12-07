@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-06T20:48:49+00:00",
+  "updated_at": "2026-12-07T02:06:43+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "Termexo v0.21.5 发布，新增手机远程终端图片粘贴与上传进度",
+      "url": "https://www.oschina.net/news/504085",
+      "hot": "Sun, 06 Dec 2026 20:59:45 +0800"
+    },
+    {
+      "rank": 2,
+      "title": "星甘StarGantt上线自定义日历：排期终于按自己的日子算了",
+      "url": "https://www.oschina.net/news/504084",
+      "hot": "Sun, 06 Dec 2026 20:56:40 +0800"
+    },
+    {
+      "rank": 3,
+      "title": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
+      "url": "https://www.oschina.net/news/504081",
+      "hot": "Sun, 06 Dec 2026 18:48:22 +0800"
+    },
+    {
+      "rank": 4,
+      "title": "Verre 0.6.0 发布，降低空闲占用并支持手机推送",
+      "url": "https://www.oschina.net/news/504076",
+      "hot": "Sat, 05 Dec 2026 06:58:11 +0800"
+    },
+    {
+      "rank": 5,
       "title": "代码不再是瓶颈，那真正稀缺的是什么？",
       "url": "https://www.oschina.net/news/504073",
       "hot": "Fri, 04 Dec 2026 19:38:41 +0800"
     },
     {
-      "rank": 2,
+      "rank": 6,
       "title": "QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语",
       "url": "https://www.oschina.net/news/504072",
       "hot": "Fri, 04 Dec 2026 19:30:13 +0800"
     },
     {
-      "rank": 3,
+      "rank": 7,
       "title": "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验",
       "url": "https://www.oschina.net/news/504071",
       "hot": "Fri, 04 Dec 2026 18:25:37 +0800"
     },
     {
-      "rank": 4,
+      "rank": 8,
       "title": "qData 开源数据中台 v1.6.10 发布：新增数据同步字段映射，优化 MySQL 兼容性与 ETL 权限管理",
       "url": "https://www.oschina.net/news/504069",
       "hot": "Fri, 04 Dec 2026 17:11:43 +0800"
     },
     {
-      "rank": 5,
+      "rank": 9,
       "title": "qData 主数据平台（qData-mdm）开源版 v1.0.3 发布：新增主数据状态配置，升级批量导入审批与质量任务管控",
       "url": "https://www.oschina.net/news/504067",
       "hot": "Fri, 04 Dec 2026 15:48:25 +0800"
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "Orin v1.7.0 正式发布 向专业音乐播放器迈进",
       "url": "https://www.oschina.net/news/504066",
       "hot": "Fri, 04 Dec 2026 15:38:44 +0800"
-    },
-    {
-      "rank": 7,
-      "title": "Chrome 计划停止信任使用 ECDSA P-256 算法的 CA 密钥",
-      "url": "https://www.oschina.net/news/504065",
-      "hot": "Fri, 04 Dec 2026 14:49:12 +0800"
-    },
-    {
-      "rank": 8,
-      "title": "Qwen4-35B-A3B 开源发布：持百万上下文、可自托管部署",
-      "url": "https://www.oschina.net/news/504062",
-      "hot": "Fri, 04 Dec 2026 14:23:02 +0800"
-    },
-    {
-      "rank": 9,
-      "title": "DeepSeek 发布开源 AI 风险管控文件",
-      "url": "https://www.oschina.net/news/504061",
-      "hot": "Fri, 04 Dec 2026 14:11:38 +0800"
-    },
-    {
-      "rank": 10,
-      "title": "🔥Jync v2.6.0 · 多实例集群、ETL 运行监控与统一变更日志",
-      "url": "https://www.oschina.net/news/504060",
-      "hot": "Fri, 04 Dec 2026 14:04:33 +0800"
     }
   ]
 }
