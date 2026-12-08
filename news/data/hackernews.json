@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-07T11:23:34+00:00",
+  "updated_at": "2026-12-08T00:37:48+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Hardware design rules you should never break",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "hot": "296"
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "hot": "338"
     },
     {
       "rank": 2,
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "hot": "929"
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "hot": "596"
     },
     {
       "rank": 3,
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "hot": "164"
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "hot": "123"
     },
     {
       "rank": 4,
-      "title": "Chess Openings",
-      "url": "https://chess-visualization.joshuadam.com/",
-      "hot": "80"
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "hot": "21"
     },
     {
       "rank": 5,
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "hot": "166"
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "hot": "19"
     },
     {
       "rank": 6,
-      "title": "Visited Links Are Purple",
-      "url": "https://dbushell.com/2026/11/16/visited-links/",
-      "hot": "119"
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "hot": "217"
     },
     {
       "rank": 7,
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "hot": "347"
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "hot": "415"
     },
     {
       "rank": 8,
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "url": "https://chetaslua.github.io/pelican-ride/",
-      "hot": "524"
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "hot": "281"
     },
     {
       "rank": 9,
-      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-      "hot": "28"
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "hot": "268"
     },
     {
       "rank": 10,
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "hot": "419"
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "hot": "139"
     }
   ]
 }
