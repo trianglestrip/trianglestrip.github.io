@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-08T22:23:43+00:00",
+  "updated_at": "2026-12-09T06:52:36+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "6929"
+      "hot": "7136"
     },
     {
       "rank": 2,
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "hot": "2677"
+      "hot": "2778"
     },
     {
       "rank": 3,
       "title": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "hot": "2707"
+      "hot": "2781"
     },
     {
       "rank": 4,
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "hot": "1647"
+      "hot": "1771"
     },
     {
       "rank": 5,
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "hot": "1012"
+      "hot": "1116"
     },
     {
       "rank": 6,
       "title": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "hot": "2797"
+      "hot": "2877"
     },
     {
       "rank": 7,
-      "title": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "hot": "4102"
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "hot": "538"
     },
     {
       "rank": 8,
-      "title": "google/cellgemma-e4b",
-      "url": "https://huggingface.co/google/cellgemma-e4b",
-      "hot": "722"
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "hot": "4164"
     },
     {
       "rank": 9,
-      "title": "CohereLabs/cohere-transcribe-2.0",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "hot": "441"
+      "title": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "hot": "1089"
     },
     {
       "rank": 10,
-      "title": "openbmb/MiniCPM5-15B-A2.5B",
-      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "hot": "1010"
+      "title": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "hot": "532"
     }
   ]
 }

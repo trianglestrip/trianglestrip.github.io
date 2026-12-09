@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-08T22:23:28+00:00",
+  "updated_at": "2026-12-09T06:52:21+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "After the Lead Detonation in Iowa",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "hot": "136"
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "hot": "190"
     },
     {
       "rank": 2,
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "hot": "700"
+      "hot": "984"
     },
     {
       "rank": 3,
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "hot": "182"
+      "title": "Windows Subsystem for macOS",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "hot": "60"
     },
     {
       "rank": 4,
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "hot": "72"
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "hot": "88"
     },
     {
       "rank": 5,
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "hot": "544"
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "hot": "304"
     },
     {
       "rank": 6,
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "hot": "218"
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "hot": "799"
     },
     {
       "rank": 7,
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "hot": "43"
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "hot": "5"
     },
     {
       "rank": 8,
-      "title": "The New Autodidacts",
-      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "hot": "54"
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "hot": "22"
     },
     {
       "rank": 9,
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "hot": "144"
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "hot": "368"
     },
     {
       "rank": 10,
-      "title": "Copilot Fusion",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "hot": "125"
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "hot": "409"
     }
   ]
 }

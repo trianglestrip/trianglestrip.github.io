@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-08T22:23:26+00:00",
+  "updated_at": "2026-12-09T06:52:20+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "程序员以为AI来帮忙，结果对手也“开挂”了！马斯克谈AI奇点：AI还在加速改进，程序员今天的优势能维持多久？",
-      "url": "https://www.51cto.com/article/863359.html",
-      "hot": "模型能完成什么，和项目能交付什么，不是一回事；一个人能开展更多工作，和他能找到更多客户，也不是一回事。开发者确实可能获得更大的行动空间。过去需要更多人、更高成本才能尝试的事情，现在可以重新评估。但能力扩大的同时，对手也在变强，用户也拥有更多选择。"
+      "title": "闪控窗不是页面：一次跨 UI 实例的窗口交接实战",
+      "url": "https://ost.51cto.com/posts/66077",
+      "hot": "闪控窗不是页面：一次跨UI实例的窗口交接实战适用版本：闪控窗（ohos.window.floatView）从API26.0.0起支持；闪控球（ohos.window.floating..."
     },
     {
       "rank": 2,
-      "title": "Claude一口气连破八大世纪猜想，横扫数论界",
-      "url": "https://www.51cto.com/article/863358.html",
-      "hot": "呀嘞呀嘞？那个举Claude之力，搅动数学界风云的男人——又又又出手了。攻克黎曼猜想仅数天后，A社数学家Levent Alpöge再次扔出一枚核弹：他和一位深藏功与名的人类同事一起，把大半本现代数论的终极难题都解！开！了！"
+      "title": "【HarmonyOS 7】证件录入不该是手工活：卡证识别控件的接入与边界",
+      "url": "https://ost.51cto.com/posts/66078",
+      "hot": "证件录入不该是手工活：卡证识别控件的接入与边界一张身份证要手工敲进App的字段有六类：姓名、性别、民族、出生日期、住址、公民身份号码..."
     },
     {
       "rank": 3,
-      "title": "同一张领料单重试会多扣五件吗？用 HarmonyOS 7 RDB 核对库存和流水",
-      "url": "https://ost.51cto.com/posts/66034",
-      "hot": "源码与README&middot;​​备件领料台完整工程​​十八、十三、七，是领料台这次的三处余额。故障当场重新查询仍是十八。用同一张单补交成功才到十..."
+      "title": "OpenAI重磅解密，内部模型开始盘算下一代模型！",
+      "url": "https://www.51cto.com/article/863442.html",
+      "hot": "OpenAI的一款内部模型在接受训练时，展现出了名为「更新感知推理」的能力。"
     },
     {
       "rank": 4,
-      "title": "用 HarmonyOS 7 AVPlayer 核对插播导航提示时的音乐位置",
-      "url": "https://ost.51cto.com/posts/66023",
-      "hot": "源码与README&middot;​​路线提示监听台完整工程​​路线提示插进来以后，背景播放器仍报告​​playing​​。需要确定它是继续推进，还是只留着..."
+      "title": "刚刚，小扎放出最小模型！只花1%，编程反超自家旗舰",
+      "url": "https://www.51cto.com/article/863440.html",
+      "hot": "神秘免费模型「Tinsel Alpha」，今天终于揭开了真身！这就是Meta刚刚官宣的Muse Ember 1.1。"
     },
     {
       "rank": 5,
-      "title": "字节Agent一面， 上难度了....",
-      "url": "https://www.51cto.com/article/863306.html",
-      "hot": "整场面试的核心考点覆盖了五大块：Agent 架构与多智能体协作、上下文与记忆系统、MCP 工具调用、端侧与项目场景，最后还有一道二叉树算法题。"
+      "title": "MedIA 2026 | PathFound：病理诊断智能体（Agentic AI）如何主动寻找证据",
+      "url": "https://www.51cto.com/article/863439.html",
+      "hot": "上海交通大学、西京医院等机构在 Medical Image Analysis发表的 PathFound 研究，把“下一眼看哪里、还需要哪项检查”也交给了模型。作者用肾癌分型、前列腺癌分级和局部侵犯检测，检验初步诊断能否指导模型找到足以修正判断的证据。"
     },
     {
       "rank": 6,
-      "title": "Super Agent 到底「超级」在哪？一文拆解核心能力与架构",
-      "url": "https://www.51cto.com/article/863304.html",
-      "hot": "本文将按“前端交互与控制 → 事件分发→ 路由调度（Router）与任务执行（Worker）→ 长短期工作记忆 → 主动触发与运行环境”拆解整套架构方案，对比四款成型产品的取舍差异，最后梳理设计中需要权衡和验证的问题。"
+      "title": "AI Agent 落地难在哪里？从检索、记忆到治理，看懂 MongoDB Atlas Agent Engine",
+      "url": "https://www.51cto.com/article/863437.html",
+      "hot": "MongoDB 发布的 Atlas Agent Engine，正是针对这些问题提供的一套解决方案。它是一个面向生产级 AI 智能体的统一执行、记忆与治理层，目前已开启公开预览。团队既可以将其与现有模型和框架结合使用，也可以根据自身需求，单独采用其中的记忆层或治理层。"
     },
     {
       "rank": 7,
-      "title": "被腾讯干碎，已跪在 Agent 一面！",
-      "url": "https://www.51cto.com/article/863303.html",
-      "hot": "新风口下的 Agent 工程能力要扎实学，但操作系统和后端基础这些基本盘同样不能丢，两条腿走路才站得稳。"
+      "title": "微软开源 HyperHarness：个性化 Agent 从 “记忆存储” 升级到策略编译驱动控制流",
+      "url": "https://www.51cto.com/article/863435.html",
+      "hot": "本文重点拆解微软开源 HyperHarness 的三层架构、两组宿主协议，以及生产化时必须补齐的工程能力。"
     },
     {
       "rank": 8,
-      "title": "又一个 Agent 工作台火了：统一管理 Antigravity、Codex，DeepSeek Harness 也能接入",
-      "url": "https://www.51cto.com/article/863302.html",
-      "hot": "我发现很多小伙伴都在寻找这样一个 Agent 工作台，能把 Codex、Claude Code、DeepSeek Harness 接入进来，包括 Antigravity。尝试了很多个平台后，我觉得 Orca 还不错，目前在 GitHub 上也有 16 万 Star 了，支持 Windows、macOS、Linux 桌面端，以及iOS 和安卓手机端。"
+      "title": "一文搞懂本体论（Ontology）驱动的 FDE 交付模式：RAG、知识图谱、Ontology 和 Agent",
+      "url": "https://www.51cto.com/article/863434.html",
+      "hot": "文档给不了 AI 对业务世界的理解，Ontology才是把对象、关系、规则和动作连起来的那一层。"
     },
     {
       "rank": 9,
-      "title": "别盲目迁 Prometheus！Zabbix 旁挂 AI 动态基线改造方案",
-      "url": "https://www.51cto.com/article/863301.html",
-      "hot": "旁挂式架构的核心优势：AI 层任何故障，Zabbix 本身的采集和基础告警完全不受影响。这是渐进式改造能被团队接受的前提。"
+      "title": "跟 xAI 土豆姐学 Agent 提示词：不靠长篇模板，用对齐+自动化校验落地生产",
+      "url": "https://www.51cto.com/article/863433.html",
+      "hot": "过去 30 天，一个人往生产环境合入了 2462 个 PR。2462 个 PR 不是手速的胜利，是把 “人盯” 换成 “机器验” 的结果。"
     },
     {
       "rank": 10,
-      "title": "代码写完只是开始！Anthropic 的 Claude Ship，把审查、修 CI、审批全交给了 Agent",
-      "url": "https://www.51cto.com/article/863299.html",
-      "hot": "Claude Ship 把 Anthropic 的代码审查瓶颈从 “谁来审” 挪到了 “你手里有什么证据”。"
+      "title": "VikingDB：企业知识 Agent 复杂检索实战",
+      "url": "https://www.51cto.com/article/863428.html",
+      "hot": "企业知识 Agent 要交给用户的，是一组能支撑判断、经得起核对的资料。VikingDB 持续完善复杂检索，就是为了让企业多年的知识积累，在每一个具体问题上派上用场。"
     }
   ]
 }
