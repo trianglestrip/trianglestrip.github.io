@@ -1,68 +1,68 @@
 {
   "source": "infoq",
   "title": "InfoQ",
-  "updated_at": "2026-12-09T06:52:28+00:00",
+  "updated_at": "2026-12-09T21:49:03+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
-      "url": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 09 Dec 2026 14:08:00 GMT"
+      "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席",
+      "url": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 09 Dec 2026 22:53:58 GMT"
     },
     {
       "rank": 2,
+      "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+      "url": "https://www.infoq.cn/video/JJBsjGzOD2UJawUwCYer?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 09 Dec 2026 16:49:58 GMT"
+    },
+    {
+      "rank": 3,
+      "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 09 Dec 2026 15:37:16 GMT"
+    },
+    {
+      "rank": 4,
+      "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "url": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 09 Dec 2026 15:25:31 GMT"
+    },
+    {
+      "rank": 5,
+      "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 09 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "rank": 6,
+      "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "url": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 09 Dec 2026 14:08:01 GMT"
+    },
+    {
+      "rank": 7,
       "title": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
       "url": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
       "hot": "Wed, 09 Dec 2026 14:07:45 GMT"
     },
     {
-      "rank": 3,
+      "rank": 8,
       "title": "DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流",
       "url": "https://www.infoq.cn/article/qDA1wQ4PuCjesyjQjSKq?utm_source=rss&utm_medium=article",
       "hot": "Wed, 09 Dec 2026 14:00:00 GMT"
     },
     {
-      "rank": 4,
+      "rank": 9,
       "title": "从 XCTest 迁到 Swift Testing：1 万个测试，Depop 让 AI 跑流程，脚本做转换",
       "url": "https://www.infoq.cn/article/Uc6JvkayjRqPqUiCXx2p?utm_source=rss&utm_medium=article",
       "hot": "Wed, 09 Dec 2026 13:00:00 GMT"
     },
     {
-      "rank": 5,
+      "rank": 10,
       "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
       "url": "https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&utm_medium=article",
       "hot": "Wed, 09 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "rank": 6,
-      "title": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
-      "url": "https://www.infoq.cn/article/zcQEV2AMxuQefvR7BEdX?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 09 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "rank": 7,
-      "title": "AgentCore 现已推出代理质量优化功能，目前处于预览阶段",
-      "url": "https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 09 Dec 2026 11:31:29 GMT"
-    },
-    {
-      "rank": 8,
-      "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
-      "url": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 09 Dec 2026 11:31:23 GMT"
-    },
-    {
-      "rank": 9,
-      "title": "Datadog Java 生态现状报告",
-      "url": "https://www.infoq.cn/article/y5zV9xbHKlKOfXdvNqOa?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 09 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "rank": 10,
-      "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 09 Dec 2026 10:00:00 GMT"
     }
   ]
 }

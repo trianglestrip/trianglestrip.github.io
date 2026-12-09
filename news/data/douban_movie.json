@@ -1,7 +1,7 @@
 {
   "source": "douban_movie",
   "title": "豆瓣电影",
-  "updated_at": "2026-12-09T06:51:49+00:00",
+  "updated_at": "2026-12-09T21:48:39+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,45 +12,45 @@
     },
     {
       "rank": 2,
-      "title": "欢迎来龙餐馆",
-      "url": "https://movie.douban.com/subject/35811064/",
-      "hot": "评分 8.7"
-    },
-    {
-      "rank": 3,
       "title": "泥面人",
       "url": "https://movie.douban.com/subject/37154591/",
       "hot": "评分 7.6"
     },
     {
+      "rank": 3,
+      "title": "欢迎来龙餐馆",
+      "url": "https://movie.douban.com/subject/35811064/",
+      "hot": "评分 8.7"
+    },
+    {
       "rank": 4,
-      "title": "一切如你所见",
-      "url": "https://movie.douban.com/subject/38643086/",
-      "hot": "评分 8.5"
+      "title": "悲惨世界",
+      "url": "https://movie.douban.com/subject/36778103/",
+      "hot": "评分 8.3"
     },
     {
       "rank": 5,
-      "title": "可能的爱",
-      "url": "https://movie.douban.com/subject/36847425/",
-      "hot": "评分 8.6"
-    },
-    {
-      "rank": 6,
-      "title": "我的有罪之人",
-      "url": "https://movie.douban.com/subject/37806882/",
-      "hot": "评分 8.4"
-    },
-    {
-      "rank": 7,
       "title": "此刻的生活",
       "url": "https://movie.douban.com/subject/36449466/",
       "hot": ""
     },
     {
+      "rank": 6,
+      "title": "可能的爱",
+      "url": "https://movie.douban.com/subject/36847425/",
+      "hot": "评分 8.6"
+    },
+    {
+      "rank": 7,
+      "title": "一切如你所见",
+      "url": "https://movie.douban.com/subject/38643086/",
+      "hot": "评分 8.5"
+    },
+    {
       "rank": 8,
-      "title": "悲惨世界",
-      "url": "https://movie.douban.com/subject/36778103/",
-      "hot": "评分 8.3"
+      "title": "我的有罪之人",
+      "url": "https://movie.douban.com/subject/37806882/",
+      "hot": "评分 8.4"
     },
     {
       "rank": 9,

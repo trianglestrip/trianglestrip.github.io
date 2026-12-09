@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-09T06:52:20+00:00",
+  "updated_at": "2026-12-09T21:48:58+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "闪控窗不是页面：一次跨 UI 实例的窗口交接实战",
-      "url": "https://ost.51cto.com/posts/66077",
-      "hot": "闪控窗不是页面：一次跨UI实例的窗口交接实战适用版本：闪控窗（ohos.window.floatView）从API26.0.0起支持；闪控球（ohos.window.floating..."
+      "title": "PM已死！Serval工程师：传统PM角色正在转型，程序员走出IDE，才发现客户要的功能可能不值得开发",
+      "url": "https://www.51cto.com/article/863499.html",
+      "hot": "对开发者来说，变化不只是多开几场客户会议。以前可以等别人确认的需求，现在可能需要自己追问；以前只要解释怎样实现，现在还要解释为什么值得实现，以及什么时候应该换一个方案。"
     },
     {
       "rank": 2,
-      "title": "【HarmonyOS 7】证件录入不该是手工活：卡证识别控件的接入与边界",
-      "url": "https://ost.51cto.com/posts/66078",
-      "hot": "证件录入不该是手工活：卡证识别控件的接入与边界一张身份证要手工敲进App的字段有六类：姓名、性别、民族、出生日期、住址、公民身份号码..."
+      "title": "HarmonyOS7 鸿蒙图像超分实战：把一张 90 后「非主流」老图放大四倍",
+      "url": "https://ost.51cto.com/posts/66156",
+      "hot": "引子先看一张图：476×463。粉色毛线袖口，两只勾在一起的小指，左手无名指上一枚水钻戒指，右边飘着粉色的像素爱心和蝴蝶结，中间一行竖排..."
     },
     {
       "rank": 3,
+      "title": "滚出视口的 GIF 还在拆帧吗？在 HarmonyOS 7 给动画加一道可见门槛",
+      "url": "https://ost.51cto.com/posts/66155",
+      "hot": "源码与README&middot;​​像素巡演完整工程与动图样本​​把滚动容器当成位置来源，把播放器当成发请求的一方。两者之间若只连了画面可见与否，离..."
+    },
+    {
+      "rank": 4,
       "title": "OpenAI重磅解密，内部模型开始盘算下一代模型！",
       "url": "https://www.51cto.com/article/863442.html",
       "hot": "OpenAI的一款内部模型在接受训练时，展现出了名为「更新感知推理」的能力。"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "刚刚，小扎放出最小模型！只花1%，编程反超自家旗舰",
       "url": "https://www.51cto.com/article/863440.html",
       "hot": "神秘免费模型「Tinsel Alpha」，今天终于揭开了真身！这就是Meta刚刚官宣的Muse Ember 1.1。"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "MedIA 2026 | PathFound：病理诊断智能体（Agentic AI）如何主动寻找证据",
       "url": "https://www.51cto.com/article/863439.html",
       "hot": "上海交通大学、西京医院等机构在 Medical Image Analysis发表的 PathFound 研究，把“下一眼看哪里、还需要哪项检查”也交给了模型。作者用肾癌分型、前列腺癌分级和局部侵犯检测，检验初步诊断能否指导模型找到足以修正判断的证据。"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "AI Agent 落地难在哪里？从检索、记忆到治理，看懂 MongoDB Atlas Agent Engine",
       "url": "https://www.51cto.com/article/863437.html",
       "hot": "MongoDB 发布的 Atlas Agent Engine，正是针对这些问题提供的一套解决方案。它是一个面向生产级 AI 智能体的统一执行、记忆与治理层，目前已开启公开预览。团队既可以将其与现有模型和框架结合使用，也可以根据自身需求，单独采用其中的记忆层或治理层。"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "微软开源 HyperHarness：个性化 Agent 从 “记忆存储” 升级到策略编译驱动控制流",
       "url": "https://www.51cto.com/article/863435.html",
       "hot": "本文重点拆解微软开源 HyperHarness 的三层架构、两组宿主协议，以及生产化时必须补齐的工程能力。"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "一文搞懂本体论（Ontology）驱动的 FDE 交付模式：RAG、知识图谱、Ontology 和 Agent",
       "url": "https://www.51cto.com/article/863434.html",
       "hot": "文档给不了 AI 对业务世界的理解，Ontology才是把对象、关系、规则和动作连起来的那一层。"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "跟 xAI 土豆姐学 Agent 提示词：不靠长篇模板，用对齐+自动化校验落地生产",
       "url": "https://www.51cto.com/article/863433.html",
       "hot": "过去 30 天，一个人往生产环境合入了 2462 个 PR。2462 个 PR 不是手速的胜利，是把 “人盯” 换成 “机器验” 的结果。"
-    },
-    {
-      "rank": 10,
-      "title": "VikingDB：企业知识 Agent 复杂检索实战",
-      "url": "https://www.51cto.com/article/863428.html",
-      "hot": "企业知识 Agent 要交给用户的，是一组能支撑判断、经得起核对的资料。VikingDB 持续完善复杂检索，就是为了让企业多年的知识积累，在每一个具体问题上派上用场。"
     }
   ]
 }
