@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-09T21:49:01+00:00",
+  "updated_at": "2026-12-10T10:07:46+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "开源模型解决了 65 年的经典数学问题",
-      "url": "https://www.oschina.net/news/504168/tencent-research-hymath",
-      "hot": "Wed, 09 Dec 2026 19:28:17 +0800"
+      "title": "向 ChatGPT 提问一次耗费多少水和电？OpenAI 把两笔账算了一遍",
+      "url": "https://www.oschina.net/news/504198/how-much-water-and-electricity-does-ai-use",
+      "hot": "Thu, 10 Dec 2026 17:13:04 +0800"
     },
     {
       "rank": 2,
-      "title": "你还没按回车，Chrome 就已经提前渲染页面了",
-      "url": "https://www.oschina.net/news/504167/chrome-prerendering-is-weird",
-      "hot": "Wed, 09 Dec 2026 18:14:31 +0800"
+      "title": "MiMo 负责人罗福莉公布团队研究成果：循环语言模型架构“MiMiMo”",
+      "url": "https://www.oschina.net/news/504197",
+      "hot": "Thu, 10 Dec 2026 16:51:19 +0800"
     },
     {
       "rank": 3,
-      "title": "蚂蚁发布 LingDT-Decision-Fast-1.0，决策与信息抽取模型",
-      "url": "https://www.oschina.net/news/504162",
-      "hot": "Wed, 09 Dec 2026 16:13:32 +0800"
+      "title": "OpenRoute 年度报告发布：Token 使用量暴涨至 3130 万亿、中国大模型领跑开源",
+      "url": "https://www.oschina.net/news/504194/openrouter-ai-state-of-ai-2026",
+      "hot": "Thu, 10 Dec 2026 15:52:46 +0800"
     },
     {
       "rank": 4,
-      "title": "MiniMax 自研新一代稀疏注意力架构 MSA2",
-      "url": "https://www.oschina.net/news/504160/minimax-msa2",
-      "hot": "Wed, 09 Dec 2026 15:32:34 +0800"
+      "title": "iDroid 正式开源：能在 Android 运行完整 iOS 的 App",
+      "url": "https://www.oschina.net/news/504192",
+      "hot": "Thu, 10 Dec 2026 14:49:39 +0800"
     },
     {
       "rank": 5,
-      "title": "Cloudflare CLI (cf) 1.0 正式 GA，人类和编码 Agent 都适用的 CLI 工具",
-      "url": "https://www.oschina.net/news/504159/cloudflarecli-1-0-general-availability",
-      "hot": "Wed, 09 Dec 2026 15:17:08 +0800"
+      "title": "IoTLink V2 首个正式版发布 v1.0.6",
+      "url": "https://www.oschina.net/news/504191",
+      "hot": "Thu, 10 Dec 2026 14:28:05 +0800"
     },
     {
       "rank": 6,
-      "title": "免费电子书网站「古腾堡」恢复访问，曾被“Claude kiddies”攻击导致下线",
-      "url": "https://www.oschina.net/news/504158/project-gutenberg-stuck-offline-by-claude-kiddies",
-      "hot": "Wed, 09 Dec 2026 15:07:54 +0800"
+      "title": "🔥Jync v2.7.1 · 工作流内置节点、邮件告警与多跳中继加固",
+      "url": "https://www.oschina.net/news/504190",
+      "hot": "Thu, 10 Dec 2026 14:10:45 +0800"
     },
     {
       "rank": 7,
-      "title": "开源 MOM/MES 底座 SmartMOM 开源发布：覆盖 ISA-95 四大运营、多协议设备直连与虚拟仿真工厂",
-      "url": "https://www.oschina.net/news/504155",
-      "hot": "Wed, 09 Dec 2026 14:24:17 +0800"
+      "title": "来开物基地做三天增长实战｜Mini 增长加速营",
+      "url": "https://www.oschina.net/news/504189",
+      "hot": "Thu, 10 Dec 2026 13:52:37 +0800"
     },
     {
       "rank": 8,
-      "title": "Linux 基金会成立「太空级 Linux」基金会",
-      "url": "https://www.oschina.net/news/504154/linux-foundation-launches-space-grade-linux-foundation",
-      "hot": "Wed, 09 Dec 2026 14:14:58 +0800"
+      "title": "Zed 创始人为 GPUI 创建独立仓库，一款支持 GPU 加速的开源 UI 框架",
+      "url": "https://www.oschina.net/news/504185/gpui-own-repository",
+      "hot": "Thu, 10 Dec 2026 11:46:38 +0800"
     },
     {
       "rank": 9,
-      "title": "Nano Banana 3 上手实测：出图质感差一口气，AI 修图终于能分图层了",
-      "url": "https://www.oschina.net/news/504153",
-      "hot": "Wed, 09 Dec 2026 12:29:40 +0800"
+      "title": "MyPanel集成面板，支持agent的AI面板！",
+      "url": "https://www.oschina.net/news/504182",
+      "hot": "Thu, 10 Dec 2026 11:25:36 +0800"
     },
     {
       "rank": 10,
-      "title": "国产 PHP 工作流引擎 Ingenious 发布 v3：核心仍是 7 张表，新增事件订阅与双模式设计器",
-      "url": "https://www.oschina.net/news/504149",
-      "hot": "Wed, 09 Dec 2026 11:03:03 +0800"
+      "title": "有人把 BeOS 重新做了一遍，还让 AI 能直接读懂每个窗口",
+      "url": "https://www.oschina.net/news/504178/olo-desktop-beos",
+      "hot": "Thu, 10 Dec 2026 10:55:10 +0800"
     }
   ]
 }

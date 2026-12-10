@@ -1,8 +1,9 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-09T21:48:58+00:00",
-  "fetch_ok": true,
+  "updated_at": "2026-12-10T10:07:42+00:00",
+  "fetch_ok": false,
+  "error": "Command '['hotboard', 'cto51', '--format', 'json']' timed out after 60 seconds",
   "items": [
     {
       "rank": 1,

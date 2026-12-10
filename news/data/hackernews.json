@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-09T21:48:59+00:00",
+  "updated_at": "2026-12-10T10:07:43+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "hot": "436"
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "hot": "264"
     },
     {
       "rank": 2,
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "hot": "281"
+      "title": "I'm funding my open source CMS with $300K",
+      "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
+      "hot": "13"
     },
     {
       "rank": 3,
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "hot": "419"
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "hot": "1081"
     },
     {
       "rank": 4,
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "hot": "37"
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "hot": "74"
     },
     {
       "rank": 5,
-      "title": "Proofs for Free",
-      "url": "https://elm-lang.org/news/proofs-for-free",
-      "hot": "112"
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "hot": "167"
     },
     {
       "rank": 6,
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-      "hot": "178"
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "hot": "225"
     },
     {
       "rank": 7,
-      "title": "GPUI Has Its Own Repository",
-      "url": "https://zed.dev/blog/gpui-own-repository",
-      "hot": "61"
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "hot": "175"
     },
     {
       "rank": 8,
-      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "hot": "219"
+      "title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "url": "https://toaster.locust.lol",
+      "hot": "93"
     },
     {
       "rank": 9,
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
-      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "hot": "40"
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "hot": "435"
     },
     {
       "rank": 10,
-      "title": "Plants That Live Off Fungi",
-      "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
-      "hot": "12"
+      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+      "hot": "15"
     }
   ]
 }
