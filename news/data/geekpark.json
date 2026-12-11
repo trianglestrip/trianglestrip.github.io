@@ -1,69 +1,68 @@
 {
   "source": "geekpark",
   "title": "极客公园",
-  "updated_at": "2026-12-10T10:00:43+00:00",
-  "fetch_ok": false,
-  "error": "\u001b[31m╭─\u001b[0m\u001b[31m────────────────────\u001b[0m\u001b[31m \u001b[0m\u001b[1;31mTraceback \u001b[0m\u001b[1;2;31m(most recent call last)\u001b[0m\u001b[31m \u001b[0m\u001b[31m─────────────────────\u001b[0m\u001b[31m─╮\u001b[0m \u001b[31m│\u001b[0m \u001b[2;33m/home/runner/.local/...",
+  "updated_at": "2026-12-11T03:02:14+00:00",
+  "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "url": "https://www.geekpark.net/news/375149",
-      "hot": "2726"
+      "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
+      "url": "https://www.geekpark.net/news/375238",
+      "hot": "1862"
     },
     {
       "rank": 2,
-      "title": "字节告别「APP 工厂」",
-      "url": "https://www.geekpark.net/news/375150",
-      "hot": "2745"
+      "title": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
+      "url": "https://www.geekpark.net/news/375235",
+      "hot": "4766"
     },
     {
       "rank": 3,
-      "title": "决战 384 天：阿里与荣耀战略合作始末",
-      "url": "https://www.geekpark.net/news/375142",
-      "hot": "2271"
+      "title": "70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」",
+      "url": "https://www.geekpark.net/news/375233",
+      "hot": "4801"
     },
     {
       "rank": 4,
-      "title": "不是「用 AI 改造一切」，而是「为 AI 改造一切」",
-      "url": "https://www.geekpark.net/news/375115",
-      "hot": "4684"
+      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
+      "url": "https://www.geekpark.net/news/375231",
+      "hot": "4618"
     },
     {
       "rank": 5,
-      "title": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
-      "url": "https://www.geekpark.net/news/375098",
-      "hot": "6016"
+      "title": "一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业",
+      "url": "https://www.geekpark.net/news/375230",
+      "hot": "2952"
     },
     {
       "rank": 6,
-      "title": "姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
-      "url": "https://www.geekpark.net/news/375094",
-      "hot": "6033"
+      "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+      "url": "https://www.geekpark.net/news/375204",
+      "hot": "5658"
     },
     {
       "rank": 7,
-      "title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
-      "url": "https://www.geekpark.net/news/375087",
-      "hot": "6133"
+      "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道",
+      "url": "https://www.geekpark.net/news/375151",
+      "hot": "6119"
     },
     {
       "rank": 8,
-      "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
-      "url": "https://www.geekpark.net/news/375031",
-      "hot": "8934"
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "url": "https://www.geekpark.net/news/375149",
+      "hot": "9890"
     },
     {
       "rank": 9,
-      "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
-      "url": "https://www.geekpark.net/news/375030",
-      "hot": "14076"
+      "title": "字节告别「APP 工厂」",
+      "url": "https://www.geekpark.net/news/375150",
+      "hot": "9853"
     },
     {
       "rank": 10,
-      "title": "国产大模型，出了一口恶气",
-      "url": "https://www.geekpark.net/news/375027",
-      "hot": "14036"
+      "title": "决战 384 天：阿里与荣耀战略合作始末",
+      "url": "https://www.geekpark.net/news/375142",
+      "hot": "5961"
     }
   ]
 }

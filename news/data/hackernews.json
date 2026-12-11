@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-10T10:07:43+00:00",
+  "updated_at": "2026-12-11T03:04:32+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Run iOS 27 as an App on Android",
-      "url": "https://github.com/tiann/iDroid",
-      "hot": "264"
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "hot": "32"
     },
     {
       "rank": 2,
-      "title": "I'm funding my open source CMS with $300K",
-      "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
-      "hot": "13"
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "hot": "443"
     },
     {
       "rank": 3,
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "hot": "1081"
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "hot": "209"
     },
     {
       "rank": 4,
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "hot": "74"
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "hot": "374"
     },
     {
       "rank": 5,
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "hot": "167"
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "hot": "338"
     },
     {
       "rank": 6,
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "hot": "225"
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "hot": "431"
     },
     {
       "rank": 7,
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "hot": "175"
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "hot": "77"
     },
     {
       "rank": 8,
-      "title": "Toaster – Turns whatever’s playing into live Strudel code",
-      "url": "https://toaster.locust.lol",
-      "hot": "93"
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "hot": "141"
     },
     {
       "rank": 9,
-      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "url": "https://olo-desktop.com/",
-      "hot": "435"
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "hot": "48"
     },
     {
       "rank": 10,
-      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
-      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
-      "hot": "15"
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "hot": "668"
     }
   ]
 }

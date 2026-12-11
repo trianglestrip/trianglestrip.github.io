@@ -1,69 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-10T10:07:42+00:00",
-  "fetch_ok": false,
-  "error": "Command '['hotboard', 'cto51', '--format', 'json']' timed out after 60 seconds",
+  "updated_at": "2026-12-11T03:04:31+00:00",
+  "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "PM已死！Serval工程师：传统PM角色正在转型，程序员走出IDE，才发现客户要的功能可能不值得开发",
-      "url": "https://www.51cto.com/article/863499.html",
-      "hot": "对开发者来说，变化不只是多开几场客户会议。以前可以等别人确认的需求，现在可能需要自己追问；以前只要解释怎样实现，现在还要解释为什么值得实现，以及什么时候应该换一个方案。"
+      "title": "HarmonyOS 7实战：用LazyVWaterFlowLayout做一页混合布局的信息流",
+      "url": "https://ost.51cto.com/posts/66362",
+      "hot": "大家好，今天讲一下LazyVWaterFlowLayout。例如做一个周末活动页时，顶部通常有一块占满整行的公告，中间是两列活动卡片，滑到底还要看到一..."
     },
     {
       "rank": 2,
-      "title": "HarmonyOS7 鸿蒙图像超分实战：把一张 90 后「非主流」老图放大四倍",
-      "url": "https://ost.51cto.com/posts/66156",
-      "hot": "引子先看一张图：476×463。粉色毛线袖口，两只勾在一起的小指，左手无名指上一枚水钻戒指，右边飘着粉色的像素爱心和蝴蝶结，中间一行竖排..."
+      "title": "一文搞懂Harness工程：AgentLoop、Context、Memory、Tools与SubAgent",
+      "url": "https://www.51cto.com/article/863692.html",
+      "hot": "本文按五个核心部件拆开讲：Agent Loop、Context、Memory、Tools、SubAgent，再补上把五者串起来的那条生命周期。"
     },
     {
       "rank": 3,
-      "title": "滚出视口的 GIF 还在拆帧吗？在 HarmonyOS 7 给动画加一道可见门槛",
-      "url": "https://ost.51cto.com/posts/66155",
-      "hot": "源码与README&middot;​​像素巡演完整工程与动图样本​​把滚动容器当成位置来源，把播放器当成发请求的一方。两者之间若只连了画面可见与否，离..."
+      "title": "HarmonyOS 7用RichEditor的scrollToVisible实现长笔记搜索定位",
+      "url": "https://ost.51cto.com/posts/66352",
+      "hot": "一篇交接笔记刚写完时，几段内容扫一眼就能看全。等版本记录、验收步骤和回退说明都补进去，要找上周写的「部署」就得来回滑。加个搜索框可..."
     },
     {
       "rank": 4,
-      "title": "OpenAI重磅解密，内部模型开始盘算下一代模型！",
-      "url": "https://www.51cto.com/article/863442.html",
-      "hot": "OpenAI的一款内部模型在接受训练时，展现出了名为「更新感知推理」的能力。"
+      "title": "Maven 依赖冲突深度解析，搞懂仲裁优先级、冲突排查、规范解决方案",
+      "url": "https://www.51cto.com/article/863632.html",
+      "hot": "很多人以为版本号越高越优先，也有人分不清：dependencyManagement 和直接依赖同时写版本，到底听谁的？本文一次性讲透版本覆盖规则和依赖仲裁原则、排查方法、解决方案。"
     },
     {
       "rank": 5,
-      "title": "刚刚，小扎放出最小模型！只花1%，编程反超自家旗舰",
-      "url": "https://www.51cto.com/article/863440.html",
-      "hot": "神秘免费模型「Tinsel Alpha」，今天终于揭开了真身！这就是Meta刚刚官宣的Muse Ember 1.1。"
+      "title": "刚刚，DeepMind 再放核弹推出 AlphaFold Kinome，人类终于摸到「虚拟细胞」大门！",
+      "url": "https://www.51cto.com/article/863683.html",
+      "hot": "DeepMind 基于 AlphaFold 3 开发出了 AlphaFold Kinome，简称 AFK。"
     },
     {
       "rank": 6,
-      "title": "MedIA 2026 | PathFound：病理诊断智能体（Agentic AI）如何主动寻找证据",
-      "url": "https://www.51cto.com/article/863439.html",
-      "hot": "上海交通大学、西京医院等机构在 Medical Image Analysis发表的 PathFound 研究，把“下一眼看哪里、还需要哪项检查”也交给了模型。作者用肾癌分型、前列腺癌分级和局部侵犯检测，检验初步诊断能否指导模型找到足以修正判断的证据。"
+      "title": "让人形机器人边走边听指令，北大等团队开源Motion Mamba 2.0：276ms生成两秒动作，长时序实时可控",
+      "url": "https://www.51cto.com/article/863680.html",
+      "hot": "近日，来自北京大学、高丽大学、蒙纳士大学和南洋理工大学的联合研究团队提出了 Motion Mamba 2.0，一种面向长时序人形机器人控制的自回归扩散模型。"
     },
     {
       "rank": 7,
-      "title": "AI Agent 落地难在哪里？从检索、记忆到治理，看懂 MongoDB Atlas Agent Engine",
-      "url": "https://www.51cto.com/article/863437.html",
-      "hot": "MongoDB 发布的 Atlas Agent Engine，正是针对这些问题提供的一套解决方案。它是一个面向生产级 AI 智能体的统一执行、记忆与治理层，目前已开启公开预览。团队既可以将其与现有模型和框架结合使用，也可以根据自身需求，单独采用其中的记忆层或治理层。"
+      "title": "美国要求HuggingFace与GitHub AI用户实名制",
+      "url": "https://www.51cto.com/article/863678.html",
+      "hot": "微软总裁 Brad Smith 前脚向国会喊话要给 AI 用户搞实名认证，不到 24 小时，众议员 Josh Gottheimer 和 John Moolenaar 就甩出了《TRACE 法案》。"
     },
     {
       "rank": 8,
-      "title": "微软开源 HyperHarness：个性化 Agent 从 “记忆存储” 升级到策略编译驱动控制流",
-      "url": "https://www.51cto.com/article/863435.html",
-      "hot": "本文重点拆解微软开源 HyperHarness 的三层架构、两组宿主协议，以及生产化时必须补齐的工程能力。"
+      "title": "突发：Anthropic未发布模型自创秘密语言",
+      "url": "https://www.51cto.com/article/863677.html",
+      "hot": "Anthropic 在博客文章《Pretraining Data Can Play a Large Role in Misalignment》中提到，一款尚未发布的模型 Model 4 在测试中意识到正确答案会被评分员看到后，主动发明「Gaberil」秘密语言来隐藏自己的思考过程。"
     },
     {
       "rank": 9,
-      "title": "一文搞懂本体论（Ontology）驱动的 FDE 交付模式：RAG、知识图谱、Ontology 和 Agent",
-      "url": "https://www.51cto.com/article/863434.html",
-      "hot": "文档给不了 AI 对业务世界的理解，Ontology才是把对象、关系、规则和动作连起来的那一层。"
+      "title": "Hermes的兜底清单：Agent出错时运行时做了什么",
+      "url": "https://www.51cto.com/article/863676.html",
+      "hot": "Hermes Agent 是 Nous Research 做的开源个人 Agent：常驻服务器，带长期记忆和技能，可以通过 cron 自己排任务。"
     },
     {
       "rank": 10,
-      "title": "跟 xAI 土豆姐学 Agent 提示词：不靠长篇模板，用对齐+自动化校验落地生产",
-      "url": "https://www.51cto.com/article/863433.html",
-      "hot": "过去 30 天，一个人往生产环境合入了 2462 个 PR。2462 个 PR 不是手速的胜利，是把 “人盯” 换成 “机器验” 的结果。"
+      "title": "多Agent交接时，究竟丢失了什么？研究发现局部正确不代表整体正确",
+      "url": "https://www.51cto.com/article/863619.html",
+      "hot": "交接设计应连同符合率、总调用成本、摘要是否真实生成、是否实际委派及截断情况一起验收，并在多套任务上复测。研究主要使用六类人工构造的布尔约束结构和虚构领域，不是自然抽样的企业流程，也没有把错误因果定位到委派或合并某一步。它给出的是可检验的比较方法，尚不能为所有多agent系统作统一取舍。"
     }
   ]
 }
