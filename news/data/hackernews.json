@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-11T03:04:32+00:00",
+  "updated_at": "2026-12-11T19:15:57+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "hot": "32"
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "hot": "150"
     },
     {
       "rank": 2,
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "hot": "443"
+      "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "hot": "218"
     },
     {
       "rank": 3,
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "hot": "209"
+      "title": "Crush v1.0.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "hot": "39"
     },
     {
       "rank": 4,
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "hot": "374"
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "hot": "671"
     },
     {
       "rank": 5,
-      "title": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "hot": "338"
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "hot": "26"
     },
     {
       "rank": 6,
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "hot": "431"
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "hot": "29"
     },
     {
       "rank": 7,
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "hot": "77"
-    },
-    {
-      "rank": 8,
-      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "url": "https://thanosapollo.org/posts/romacs-intro/",
-      "hot": "141"
-    },
-    {
-      "rank": 9,
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
+      "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+      "url": "https://arxiv.org/abs/2509.24372",
       "hot": "48"
     },
     {
+      "rank": 8,
+      "title": "What insurance claims say about Waymo safety",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "hot": "7"
+    },
+    {
+      "rank": 9,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "hot": "1001"
+    },
+    {
       "rank": 10,
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "hot": "668"
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "hot": "203"
     }
   ]
 }

@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-11T03:04:45+00:00",
+  "updated_at": "2026-12-11T19:16:13+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "8043"
+      "hot": "8446"
     },
     {
       "rank": 2,
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "hot": "3236"
+      "hot": "3382"
     },
     {
       "rank": 3,
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "hot": "2549"
+      "hot": "2932"
     },
     {
       "rank": 4,
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "hot": "1445"
+      "hot": "1680"
     },
     {
       "rank": 5,
       "title": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "hot": "3093"
+      "hot": "3139"
     },
     {
       "rank": 6,
-      "title": "CohereLabs/cohere-transcribe-2.0",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "hot": "788"
+      "title": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "hot": "775"
     },
     {
       "rank": 7,
-      "title": "ideogram-ai/Ideogram-4.6-dev",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "hot": "664"
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "hot": "830"
     },
     {
       "rank": 8,
-      "title": "Amazon-FMR/Ergo",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "hot": "2974"
+      "title": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "hot": "804"
     },
     {
       "rank": 9,
-      "title": "Qwen/Qwen4-35B-A3B-FP8",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "hot": "923"
+      "title": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "hot": "3022"
     },
     {
       "rank": 10,
-      "title": "Nanbeige/Nanbeige4.3-3B",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "hot": "644"
+      "title": "strata-engine/Qwen4-35B-A3B-Strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "hot": "882"
     }
   ]
 }

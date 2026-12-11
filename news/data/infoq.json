@@ -1,68 +1,68 @@
 {
   "source": "infoq",
   "title": "InfoQ",
-  "updated_at": "2026-12-11T03:04:37+00:00",
+  "updated_at": "2026-12-11T19:16:03+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "AlwaysPreTouch 可以删了吗？JDK 28 把 ZGC 内存准备搬到后台",
-      "url": "https://www.infoq.cn/article/Cpqjbi32WY0hBBEsbd4v?utm_source=rss&utm_medium=article",
-      "hot": "Fri, 11 Dec 2026 10:00:00 GMT"
+      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 15:48:39 GMT"
     },
     {
       "rank": 2,
-      "title": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/DDXqFAMWS2BhDqhbMax7?utm_source=rss&utm_medium=article",
-      "hot": "Fri, 11 Dec 2026 10:00:00 GMT"
+      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 15:37:16 GMT"
     },
     {
       "rank": 3,
-      "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
-      "url": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 10 Dec 2026 21:39:39 GMT"
+      "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 15:00:00 GMT"
     },
     {
       "rank": 4,
-      "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
-      "url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 10 Dec 2026 18:41:51 GMT"
+      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 14:00:00 GMT"
     },
     {
       "rank": 5,
-      "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 10 Dec 2026 15:00:00 GMT"
+      "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+      "url": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 13:36:15 GMT"
     },
     {
       "rank": 6,
-      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-      "url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 10 Dec 2026 14:57:25 GMT"
+      "title": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟",
+      "url": "https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 13:00:00 GMT"
     },
     {
       "rank": 7,
-      "title": "Claude 写了 800 行脚本完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
-      "url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 10 Dec 2026 14:00:00 GMT"
+      "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+      "url": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 12:00:00 GMT"
     },
     {
       "rank": 8,
-      "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
-      "url": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 10 Dec 2026 13:00:00 GMT"
+      "title": "容器普及了，虚拟机退场了吗？CNCF 调研：平均 53% 的生产应用仍跑在虚拟机上",
+      "url": "https://www.infoq.cn/article/RHgU7pYbY9qOrF2iOHdf?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 12:00:00 GMT"
     },
     {
       "rank": 9,
-      "title": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/I8B9oaV5fNTcLVdqd7dC?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 10 Dec 2026 12:00:00 GMT"
+      "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+      "url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 11:00:00 GMT"
     },
     {
       "rank": 10,
-      "title": "一个端点开放整段 CIDR：PrivateLink 是更方便了，还是风险更大了？",
-      "url": "https://www.infoq.cn/article/TfaWZ7jsmklzk7P04J4I?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 10 Dec 2026 12:00:00 GMT"
+      "title": "AlwaysPreTouch 可以删了吗？JDK 28 把 ZGC 内存准备搬到后台",
+      "url": "https://www.infoq.cn/article/Cpqjbi32WY0hBBEsbd4v?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 11 Dec 2026 10:00:00 GMT"
     }
   ]
 }

@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-11T03:04:25+00:00",
+  "updated_at": "2026-12-11T19:15:48+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "「让 AI 落地，用实战说话」—— 2026 CSDN 硬核技术实战征文",
       "url": "https://blog.csdn.net/blogdevteam/article/details/172163178",
-      "hot": "32007"
+      "hot": "32560"
     },
     {
       "rank": 2,
       "title": "NSA要给用AI研究密码发许可证，谷歌和OpenAI先停了",
       "url": "https://blog.csdn.net/wodekouwei/article/details/172123956",
-      "hot": "14876"
+      "hot": "14509"
     },
     {
       "rank": 3,
-      "title": "极空间NAS部署R3PLAY：Docker网页音乐播放器、搜索与歌词展示",
-      "url": "https://blog.csdn.net/Dovis5884/article/details/172117748",
-      "hot": "14660"
+      "title": "【开源一页纸评测｜L3 静态取证】databrickslabs/ontobricks｜Unity Catalog 表→动态知识图谱 + Agent 工具入口源码核验、边界与验收清单",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172125000",
+      "hot": "13169"
     },
     {
       "rank": 4,
-      "title": "【Linux网络】TCP 明明会丢包，为什么还能可靠传输？从 TCP 报头、ACK 到三次握手与四次挥手深度解析",
-      "url": "https://blog.csdn.net/2402_87731470/article/details/172098496",
-      "hot": "13155"
+      "title": "12 款模型当一个团队用：一份Token Plan + WorkBuddy 的科研工作流",
+      "url": "https://blog.csdn.net/m0_64336780/article/details/172108833",
+      "hot": "11611"
     },
     {
       "rank": 5,
-      "title": "【开源一页纸评测｜L3 静态取证】databrickslabs/ontobricks｜Unity Catalog 表→动态知识图谱 + Agent 工具入口源码核验、边界与验收清单",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172125000",
-      "hot": "12012"
+      "title": "极空间NAS部署R3PLAY：Docker网页音乐播放器、搜索与歌词展示",
+      "url": "https://blog.csdn.net/Dovis5884/article/details/172117748",
+      "hot": "10771"
     },
     {
       "rank": 6,
-      "title": "12 款模型当一个团队用：一份Token Plan + WorkBuddy 的科研工作流",
-      "url": "https://blog.csdn.net/m0_64336780/article/details/172108833",
-      "hot": "11859"
+      "title": "IoT平台分层架构设计：展示层、协议接入、平台业务与消息数据如何分层",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/172119701",
+      "hot": "10344"
     },
     {
       "rank": 7,
-      "title": "小贷贷前审核怎么查流水？识别、结构化与人工复核是关键",
-      "url": "https://blog.csdn.net/sinat_41617212/article/details/172116848",
-      "hot": "11825"
+      "title": "【Linux网络】TCP 明明会丢包，为什么还能可靠传输？从 TCP 报头、ACK 到三次握手与四次挥手深度解析",
+      "url": "https://blog.csdn.net/2402_87731470/article/details/172098496",
+      "hot": "9188"
     },
     {
       "rank": 8,
-      "title": "C++ 高性能内存池（三）：调试与验证篇 —— 断言、分段自测、性能基准与崩溃排查",
-      "url": "https://blog.csdn.net/2601_94861874/article/details/172058235",
-      "hot": "10828"
+      "title": "集中式与分布式：门店断网时，库存账由谁确认",
+      "url": "https://blog.csdn.net/Mrxiao_bo/article/details/172122749",
+      "hot": "7886"
     },
     {
       "rank": 9,
-      "title": "「华为云码道」一件事，两种手艺｜我让码道采访了我 8 轮，就复刻出一座会开花、会刮风的 3D 花园，果办又给它做了份 10 页的 PPT",
-      "url": "https://blog.csdn.net/qq_57761637/article/details/172046886",
-      "hot": "9804"
+      "title": "AI只会告诉你怎么建文件？Cherry Studio接入MCP后能直接创建本地文档",
+      "url": "https://blog.csdn.net/u010726809/article/details/172181272",
+      "hot": "7381"
     },
     {
       "rank": 10,
-      "title": "两条告警只缺一张图，检查全过也能放行错图？华为云码道 × 果办 OfficeAce 交稿排雷实测",
-      "url": "https://blog.csdn.net/2401_87629362/article/details/172059641",
-      "hot": "9504"
+      "title": "集中式与分布式这场选型，我踩过的坑和想明白的一些事（上）",
+      "url": "https://blog.csdn.net/qq_32682301/article/details/172195370",
+      "hot": "6248"
     }
   ]
 }

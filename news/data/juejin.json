@@ -1,68 +1,68 @@
 {
   "source": "juejin",
   "title": "稀土掘金",
-  "updated_at": "2026-12-11T03:04:19+00:00",
+  "updated_at": "2026-12-11T19:15:44+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "前端html转pdf分页问题终极解决方案，已开源",
-      "url": "https://juejin.cn/post/7716747988887453747",
-      "hot": "1620"
+      "title": "Code Review？还Review个球啊！",
+      "url": "https://juejin.cn/post/7717548407396532267",
+      "hot": "990"
     },
     {
       "rank": 2,
-      "title": "用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis",
-      "url": "https://juejin.cn/post/7716808229380997147",
-      "hot": "441"
+      "title": "为什么越来越多人用Kong？",
+      "url": "https://juejin.cn/post/7717485594670432266",
+      "hot": "729"
     },
     {
       "rank": 3,
-      "title": "为什么越来越多人用Kong？",
-      "url": "https://juejin.cn/post/7717485594670432266",
-      "hot": "414"
-    },
-    {
-      "rank": 4,
-      "title": "30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战",
-      "url": "https://juejin.cn/post/7716512074034217014",
-      "hot": "378"
-    },
-    {
-      "rank": 5,
-      "title": "我们不再怀疑 AI 了，这才是最危险的信号",
-      "url": "https://juejin.cn/post/7716778077447045154",
+      "title": "Android ProfilingManager ：一个 App 怎么把 ANR 降低 56%，P99 内存降低 35.5%？",
+      "url": "https://juejin.cn/post/7716813283810541568",
       "hot": "369"
     },
     {
-      "rank": 6,
-      "title": "设计和开发全流程打通！纯用AI我搓了一个跨端APP",
-      "url": "https://juejin.cn/post/7716606322779127842",
-      "hot": "342"
+      "rank": 4,
+      "title": "一个中医用 Three.js 做了个能玩的 3D 天体模型，解开人体循环千年悖论",
+      "url": "https://juejin.cn/post/7716924329208512531",
+      "hot": "324"
     },
     {
-      "rank": 7,
-      "title": "Android ProfilingManager ：一个 App 怎么把 ANR 降低 56%，P99 内存降低 35.5%？",
-      "url": "https://juejin.cn/post/7716813283810541568",
+      "rank": 5,
+      "title": "Android Studio 更新后 Gradle Sync 突然全挂：一次 NoSuchElementException 的完整排查",
+      "url": "https://juejin.cn/post/7717217322612555810",
       "hot": "297"
     },
     {
+      "rank": 6,
+      "title": "用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册",
+      "url": "https://juejin.cn/post/7717202523476606976",
+      "hot": "243"
+    },
+    {
+      "rank": 7,
+      "title": "Flutter 准备重写 Android Hybrid Composition，终于啊！！",
+      "url": "https://juejin.cn/post/7717572795618377743",
+      "hot": "234"
+    },
+    {
       "rank": 8,
-      "title": "如果明天没有 AI 可用，我们还剩下什么？写给所有重度依赖 AI 的工程师们",
-      "url": "https://juejin.cn/post/7716606322780307490",
-      "hot": "270"
+      "title": "我笔记本的 RTX 4070 解锁后，性能翻倍了！",
+      "url": "https://juejin.cn/post/7717120272349265946",
+      "hot": "207"
     },
     {
       "rank": 9,
-      "title": "为什么你用 AI 开发的产品，总是一眼就能被看出来",
-      "url": "https://juejin.cn/post/7716498203596652586",
-      "hot": "261"
+      "title": "刚刚，Gemini 上线 Nano Banana 3，太带劲了。",
+      "url": "https://juejin.cn/post/7717519268204691494",
+      "hot": "198"
     },
     {
       "rank": 10,
-      "title": "一个中医用 Three.js 做了个能玩的 3D 天体模型，解开人体循环千年悖论",
-      "url": "https://juejin.cn/post/7716924329208512531",
-      "hot": "225"
+      "title": "用 Java 探索微信防撤回思路",
+      "url": "https://juejin.cn/post/7717128076677496874",
+      "hot": "189"
     }
   ]
 }
