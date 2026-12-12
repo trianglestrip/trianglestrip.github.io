@@ -1,26 +1,26 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-11T19:16:13+00:00",
+  "updated_at": "2026-12-12T10:08:49+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "url": "https://huggingface.co/papers/2612.15631",
-      "hot": "43"
+      "hot": "50"
     },
     {
       "rank": 2,
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "url": "https://huggingface.co/papers/2612.02442",
-      "hot": "120"
+      "hot": "119"
     },
     {
       "rank": 3,
       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
       "url": "https://huggingface.co/papers/2612.05429",
-      "hot": "194"
+      "hot": "196"
     },
     {
       "rank": 4,
@@ -38,31 +38,31 @@
       "rank": 6,
       "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
       "url": "https://huggingface.co/papers/2612.02332",
-      "hot": "14"
+      "hot": "15"
     },
     {
       "rank": 7,
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "url": "https://huggingface.co/papers/2612.01618",
+      "hot": "61"
+    },
+    {
+      "rank": 8,
       "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
       "url": "https://huggingface.co/papers/2412.20138",
       "hot": "177"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
       "url": "https://huggingface.co/papers/2612.17346",
-      "hot": "29"
-    },
-    {
-      "rank": 9,
-      "title": "The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction",
-      "url": "https://huggingface.co/papers/2609.18063",
-      "hot": "39"
+      "hot": "32"
     },
     {
       "rank": 10,
       "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
       "url": "https://huggingface.co/papers/2612.13700",
-      "hot": "42"
+      "hot": "52"
     }
   ]
 }

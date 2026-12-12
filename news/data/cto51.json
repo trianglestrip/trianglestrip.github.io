@@ -1,20 +1,20 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-11T19:15:55+00:00",
+  "updated_at": "2026-12-12T10:08:28+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "鸿蒙AI编程工具：CodeGenie、DevEco Code、DevEco CLI 到底啥区别？",
-      "url": "https://ost.51cto.com/posts/66384",
-      "hot": "这三个名字摆一起，第一反应基本都一样：不都是鸿蒙的AI编程工具吗，装哪个不是装。真用下来会发现它们压根不在一个层面上。我自己的比喻是..."
+      "title": "HarmonyOS 7.0 AEAD 一次调用做完：AeadParamsSpec 的附加数据与标签长度",
+      "url": "https://ost.51cto.com/posts/66440",
+      "hot": "HarmonyOS7.0AEAD一次调用做完：AeadParamsSpec的附加数据与标签长度一条支付凭证要落库，也要在同步到另一台设备时防篡改。记录正文（金额..."
     },
     {
       "rank": 2,
-      "title": "交付页切到后台后，HarmonyOS 7 怎样写完凭条并释放短时任务",
-      "url": "https://ost.51cto.com/posts/66379",
-      "hot": "源码与README&middot;​​后台交付凭条完整工程​​我把平板上的交付窗口隐藏了，过了七秒才打开回来。此时A凭条已经写完八段，应用能读回65,536..."
+      "title": "HarmonyOS 7.0 地图叠加层清理：removeLineText 不带句柄时清掉几条",
+      "url": "https://ost.51cto.com/posts/66439",
+      "hot": "HarmonyOS7.0地图叠加层清理：removeLineText不带句柄时清掉几条「一条折线上挂了四段文字标注，我只想撤掉第三段，removeLineText该怎么传..."
     },
     {
       "rank": 3,
