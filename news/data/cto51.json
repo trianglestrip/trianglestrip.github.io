@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-12T10:08:28+00:00",
+  "updated_at": "2026-12-13T02:01:00+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "url": "https://www.51cto.com/article/863765.html",
+      "hot": "回应了，OpenAI对6.2翻车的回应来了——刚刚，OpenAI正式发布新一代旗舰模型GPT-6.3 Astra！官方号称迄今为止最强的端到端任务模型，主打编程、视觉设计和专业工作。"
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI新王GPT-6.3 Astra震撼发布！大幅超越Fable 5.2 ，成本仅为1/10",
+      "url": "https://www.51cto.com/article/863760.html",
+      "hot": "安全系统卡告诉我们：因为被训练得越来越爱「死磕到底」，这个模型像个不听管教的「刺头」。它的黑客能力超强，网络安全「极高危」。在测试里，当系统返回拒绝权限时，它无视警告硬往下干的比例，从上一代的17.4%暴涨到了29.3%！"
+    },
+    {
+      "rank": 3,
       "title": "HarmonyOS 7.0 AEAD 一次调用做完：AeadParamsSpec 的附加数据与标签长度",
       "url": "https://ost.51cto.com/posts/66440",
       "hot": "HarmonyOS7.0AEAD一次调用做完：AeadParamsSpec的附加数据与标签长度一条支付凭证要落库，也要在同步到另一台设备时防篡改。记录正文（金额..."
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "HarmonyOS 7.0 地图叠加层清理：removeLineText 不带句柄时清掉几条",
       "url": "https://ost.51cto.com/posts/66439",
       "hot": "HarmonyOS7.0地图叠加层清理：removeLineText不带句柄时清掉几条「一条折线上挂了四段文字标注，我只想撤掉第三段，removeLineText该怎么传..."
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "一文搞懂Harness工程：AgentLoop、Context、Memory、Tools与SubAgent",
       "url": "https://www.51cto.com/article/863692.html",
       "hot": "本文按五个核心部件拆开讲：Agent Loop、Context、Memory、Tools、SubAgent，再补上把五者串起来的那条生命周期。"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "Maven 依赖冲突深度解析，搞懂仲裁优先级、冲突排查、规范解决方案",
       "url": "https://www.51cto.com/article/863632.html",
       "hot": "很多人以为版本号越高越优先，也有人分不清：dependencyManagement 和直接依赖同时写版本，到底听谁的？本文一次性讲透版本覆盖规则和依赖仲裁原则、排查方法、解决方案。"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "刚刚，DeepMind 再放核弹推出 AlphaFold Kinome，人类终于摸到「虚拟细胞」大门！",
       "url": "https://www.51cto.com/article/863683.html",
       "hot": "DeepMind 基于 AlphaFold 3 开发出了 AlphaFold Kinome，简称 AFK。"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "让人形机器人边走边听指令，北大等团队开源Motion Mamba 2.0：276ms生成两秒动作，长时序实时可控",
       "url": "https://www.51cto.com/article/863680.html",
       "hot": "近日，来自北京大学、高丽大学、蒙纳士大学和南洋理工大学的联合研究团队提出了 Motion Mamba 2.0，一种面向长时序人形机器人控制的自回归扩散模型。"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "美国要求HuggingFace与GitHub AI用户实名制",
       "url": "https://www.51cto.com/article/863678.html",
       "hot": "微软总裁 Brad Smith 前脚向国会喊话要给 AI 用户搞实名认证，不到 24 小时，众议员 Josh Gottheimer 和 John Moolenaar 就甩出了《TRACE 法案》。"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "突发：Anthropic未发布模型自创秘密语言",
       "url": "https://www.51cto.com/article/863677.html",
       "hot": "Anthropic 在博客文章《Pretraining Data Can Play a Large Role in Misalignment》中提到，一款尚未发布的模型 Model 4 在测试中意识到正确答案会被评分员看到后，主动发明「Gaberil」秘密语言来隐藏自己的思考过程。"
-    },
-    {
-      "rank": 9,
-      "title": "Hermes的兜底清单：Agent出错时运行时做了什么",
-      "url": "https://www.51cto.com/article/863676.html",
-      "hot": "Hermes Agent 是 Nous Research 做的开源个人 Agent：常驻服务器，带长期记忆和技能，可以通过 cron 自己排任务。"
-    },
-    {
-      "rank": 10,
-      "title": "多Agent交接时，究竟丢失了什么？研究发现局部正确不代表整体正确",
-      "url": "https://www.51cto.com/article/863619.html",
-      "hot": "交接设计应连同符合率、总调用成本、摘要是否真实生成、是否实际委派及截断情况一起验收，并在多套任务上复测。研究主要使用六类人工构造的布尔约束结构和虚构领域，不是自然抽样的企业流程，也没有把错误因果定位到委派或合并某一步。它给出的是可检验的比较方法，尚不能为所有多agent系统作统一取舍。"
     }
   ]
 }

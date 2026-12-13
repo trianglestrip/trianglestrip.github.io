@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-12T10:08:29+00:00",
+  "updated_at": "2026-12-13T02:01:02+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "hot": "1442"
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "hot": "300"
     },
     {
       "rank": 2,
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "hot": "113"
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "hot": "152"
     },
     {
       "rank": 3,
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "hot": "94"
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "hot": "486"
     },
     {
       "rank": 4,
-      "title": "Cosmopolitan v5.0",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "hot": "284"
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "hot": "46"
     },
     {
       "rank": 5,
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "hot": "252"
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "hot": "91"
     },
     {
       "rank": 6,
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "hot": "240"
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "hot": "275"
     },
     {
       "rank": 7,
-      "title": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
-      "hot": "403"
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "hot": "276"
     },
     {
       "rank": 8,
-      "title": "Detecting unreported random number generation in scientific papers",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "hot": "323"
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "hot": "110"
     },
     {
       "rank": 9,
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "hot": "378"
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "hot": "160"
     },
     {
       "rank": 10,
-      "title": "Managing Ubuntu Desktops \"As Code\"",
-      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-      "hot": "31"
+      "title": "BMDS – Bare Metal Do Stuff",
+      "url": "https://github.com/jthwho/bmds",
+      "hot": "37"
     }
   ]
 }
