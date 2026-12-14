@@ -1,20 +1,20 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-14T05:49:51+00:00",
+  "updated_at": "2026-12-14T23:33:01+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "HarmonyOS 7 调试标签实战：给组件贴上名字，重复节点终于不再靠猜",
-      "url": "https://ost.51cto.com/posts/66609",
-      "hot": "前言：Inspector里全是Text和Button，你管谁叫「那个按钮」？一个真实的排查现场。QA提了个单子：「结算按钮偶尔点不动」。你打开DevEcoStu..."
+      "title": "HarmonyOS 7 空间音频「声屿」：闭上眼，声音有方向",
+      "url": "https://ost.51cto.com/posts/66635",
+      "hot": "四个程序化声源，一条​​writeData​​​回调，0.63毫秒的耳间时间差。真机：HUAWEIMate60Pro（ALNAL80）&middot;HarmonyOS7.0.0.111&middot;API260.先..."
     },
     {
       "rank": 2,
-      "title": "HarmonyOS 7 卡片交互路由：落位可复现，点击为什么没有派发",
-      "url": "https://ost.51cto.com/posts/66607",
-      "hot": "前言服务卡片静态落位的价值已经验证：落位桌面、数据推送、首帧渲染全部闭环。这一篇补上卡片的另一半能力&mdash;&mdash;交互路由：用户点击卡片，应..."
+      "title": "HarmonyOS 7 碰一碰：碰一下，交换一张名片",
+      "url": "https://ost.51cto.com/posts/66634",
+      "hot": "适用版本：HarmonyOS7.0.0（API26）及以上&middot;Stage模型&middot;ArkTS核心能力：​​​kit.ServiceCollaborationKit​​​→​​serviceInteraction..."
     },
     {
       "rank": 3,
