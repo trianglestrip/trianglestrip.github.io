@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-13T15:28:48+00:00",
+  "updated_at": "2026-12-14T05:49:56+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "Termexo 0.22.0 发布，新增无界面服务和远程安装编程助手功能",
+      "url": "https://www.oschina.net/news/504278",
+      "hot": "Mon, 14 Dec 2026 10:47:46 +0800"
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI 发布全新旗舰模型 GPT‑6.3 Astra，支持原生理解音视频",
+      "url": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra",
+      "hot": "Mon, 14 Dec 2026 10:42:57 +0800"
+    },
+    {
+      "rank": 3,
+      "title": "XXL-AI v2.0.0 发布｜AI应用开发平台（新Bot助理、知识库强化、会话模型重构）",
+      "url": "https://www.oschina.net/news/504264",
+      "hot": "Mon, 14 Dec 2026 00:44:52 +0800"
+    },
+    {
+      "rank": 4,
+      "title": "covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验",
+      "url": "https://www.oschina.net/news/504262",
+      "hot": "Sun, 13 Dec 2026 21:38:44 +0800"
+    },
+    {
+      "rank": 5,
+      "title": "Orin v1.8.0 全新文件夹视图 千首本地音乐终于好整理了",
+      "url": "https://www.oschina.net/news/504261",
+      "hot": "Sun, 13 Dec 2026 19:53:38 +0800"
+    },
+    {
+      "rank": 6,
+      "title": "Jync v2.7.3 · AI 运维摘要、钉钉机器人与同步修复",
+      "url": "https://www.oschina.net/news/504259",
+      "hot": "Sun, 13 Dec 2026 17:17:50 +0800"
+    },
+    {
+      "rank": 7,
       "title": "Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染",
       "url": "https://www.oschina.net/news/504242",
       "hot": "Sun, 13 Dec 2026 07:40:23 +0800"
     },
     {
-      "rank": 2,
+      "rank": 8,
       "title": "星甘 StarGantt V5.0 来了：从轻量甘特图，迈出全方位项目管理的第一步",
       "url": "https://www.oschina.net/news/504241",
       "hot": "Sat, 12 Dec 2026 23:06:17 +0800"
     },
     {
-      "rank": 3,
+      "rank": 9,
       "title": "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办",
       "url": "https://www.oschina.net/news/504237",
       "hot": "Sat, 12 Dec 2026 20:19:37 +0800"
     },
     {
-      "rank": 4,
+      "rank": 10,
       "title": "qData 数据中台开源版 v1.6.11 发布：升级数据安全防护，强化数据质量管控",
       "url": "https://www.oschina.net/news/504228",
       "hot": "Fri, 11 Dec 2026 17:14:02 +0800"
-    },
-    {
-      "rank": 5,
-      "title": "mybatis之🔥 xbatis 1.10.16发版，最好用最简单最方便的ORM !",
-      "url": "https://www.oschina.net/news/504225",
-      "hot": "Fri, 11 Dec 2026 16:05:32 +0800"
-    },
-    {
-      "rank": 6,
-      "title": "【AI 智能运维平台】本周更新：AI 编辑仪表盘支持组合图、筛选分组和数据变量",
-      "url": "https://www.oschina.net/news/504222",
-      "hot": "Fri, 11 Dec 2026 15:30:38 +0800"
-    },
-    {
-      "rank": 7,
-      "title": "模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务",
-      "url": "https://www.oschina.net/news/504219",
-      "hot": "Fri, 11 Dec 2026 14:29:30 +0800"
-    },
-    {
-      "rank": 8,
-      "title": "13 台量子计算机联网，21 秒破解一个比特币私钥",
-      "url": "https://www.oschina.net/news/504218",
-      "hot": "Fri, 11 Dec 2026 14:00:00 +0800"
-    },
-    {
-      "rank": 9,
-      "title": "qData 主数据平台（qData-mdm）开源版 v1.0.4 发布：新增文档直达入口，升级任务日志与模型管理",
-      "url": "https://www.oschina.net/news/504217",
-      "hot": "Fri, 11 Dec 2026 13:57:52 +0800"
-    },
-    {
-      "rank": 10,
-      "title": "QuotaPanel v0.5.0 额度快满时自动提醒，详情能看额度历史曲线",
-      "url": "https://www.oschina.net/news/504213",
-      "hot": "Fri, 11 Dec 2026 13:17:58 +0800"
     }
   ]
 }

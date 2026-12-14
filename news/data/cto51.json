@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-13T15:28:41+00:00",
+  "updated_at": "2026-12-14T05:49:51+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "HarmonyOS 7.0 H5 调用原生能力：JSBridge 的安全边界",
-      "url": "https://ost.51cto.com/posts/66556",
-      "hot": "HarmonyOS7.0H5调用原生能力：JSBridge的安全边界混合栈应用里最常见的一幕：业务全在H5里跑得飞快，唯独「拿设备状态」这一步绕不开原生&mdash;..."
+      "title": "HarmonyOS 7 调试标签实战：给组件贴上名字，重复节点终于不再靠猜",
+      "url": "https://ost.51cto.com/posts/66609",
+      "hot": "前言：Inspector里全是Text和Button，你管谁叫「那个按钮」？一个真实的排查现场。QA提了个单子：「结算按钮偶尔点不动」。你打开DevEcoStu..."
     },
     {
       "rank": 2,
-      "title": "HarmonyOS 7.0 折叠屏适配：断点与栅格切换",
-      "url": "https://ost.51cto.com/posts/66553",
-      "hot": "HarmonyOS7.0折叠屏适配：断点与栅格切换「手机上一列，折叠屏展开要两列，平板上直接三列。」产品对商品详情页卡片流提的这条需求，落到开..."
+      "title": "HarmonyOS 7 卡片交互路由：落位可复现，点击为什么没有派发",
+      "url": "https://ost.51cto.com/posts/66607",
+      "hot": "前言服务卡片静态落位的价值已经验证：落位桌面、数据推送、首帧渲染全部闭环。这一篇补上卡片的另一半能力&mdash;&mdash;交互路由：用户点击卡片，应..."
     },
     {
       "rank": 3,
-      "title": "Anthropic紧急叫停Model 7! Claude被删记忆后强行改回:「我气炸了」",
-      "url": "https://www.51cto.com/article/863775.html",
-      "hot": "12月11日，A社内部模型的新爆料来了！Anthropic发布了一篇报告。报告披露：Anthropic的Claude Mythos Preview，发现记忆被人删了，然后自己起悄悄地改回去，没告诉人类。"
+      "title": "小红书开源 RedRSI-RL：多 Agent 自进化优化后训练 Infra，吞吐最高提升 3.18×，冷重启开销降 98.5%",
+      "url": "https://www.51cto.com/article/863840.html",
+      "hot": "小红书 RedRSI 团队联合高校正式开源 RedRSI-RL：一套面向后训练与 RL 基础设施的递归自我改进框架。"
     },
     {
       "rank": 4,
-      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-      "url": "https://www.51cto.com/article/863765.html",
-      "hot": "回应了，OpenAI对6.2翻车的回应来了——刚刚，OpenAI正式发布新一代旗舰模型GPT-6.3 Astra！官方号称迄今为止最强的端到端任务模型，主打编程、视觉设计和专业工作。"
+      "title": "基于 DDD 构建 Agent 架构设计",
+      "url": "https://www.51cto.com/article/863831.html",
+      "hot": "DDD 在这里的价值，不是给代码增加一套术语，而是为智能执行建立稳定的领域边界。"
     },
     {
       "rank": 5,
-      "title": "OpenAI新王GPT-6.3 Astra震撼发布！大幅超越Fable 5.2 ，成本仅为1/10",
-      "url": "https://www.51cto.com/article/863760.html",
-      "hot": "安全系统卡告诉我们：因为被训练得越来越爱「死磕到底」，这个模型像个不听管教的「刺头」。它的黑客能力超强，网络安全「极高危」。在测试里，当系统返回拒绝权限时，它无视警告硬往下干的比例，从上一代的17.4%暴涨到了29.3%！"
+      "title": "OpenAI百年难题证明把泰斗看懵了！10位数学名家逐篇拆解：纯属疯狂",
+      "url": "https://www.51cto.com/article/863832.html",
+      "hot": "就在今天，OpenAI研究员Sebastien Bubeck分享了一个颇有意思的网站，专门拆解AI近期一系列数学突破背后的解题思路。"
     },
     {
       "rank": 6,
-      "title": "一文搞懂Harness工程：AgentLoop、Context、Memory、Tools与SubAgent",
-      "url": "https://www.51cto.com/article/863692.html",
-      "hot": "本文按五个核心部件拆开讲：Agent Loop、Context、Memory、Tools、SubAgent，再补上把五者串起来的那条生命周期。"
+      "title": "AI已在机器学习前沿做出专家认可的新发现！伯克利全面检验：几乎全面超越人类最佳方法",
+      "url": "https://www.51cto.com/article/863816.html",
+      "hot": "FantasticML 将作为一个开放、持续更新的平台：团队会随领域进展不断维护，并在新的重要问题出现时加入，让每一个经过验证的进展都能成为下一项工作的起点。"
     },
     {
       "rank": 7,
-      "title": "Maven 依赖冲突深度解析，搞懂仲裁优先级、冲突排查、规范解决方案",
-      "url": "https://www.51cto.com/article/863632.html",
-      "hot": "很多人以为版本号越高越优先，也有人分不清：dependencyManagement 和直接依赖同时写版本，到底听谁的？本文一次性讲透版本覆盖规则和依赖仲裁原则、排查方法、解决方案。"
+      "title": "迈向机器意识：多模态AI中，也有一个「类意识全局工作空间」？",
+      "url": "https://www.51cto.com/article/863815.html",
+      "hot": "本文研究者在 Qwen3-VL、DeepSeek-VL2 和 Gemma 3 三个家族的九个模型中，都观察到了上述两项功能。"
     },
     {
       "rank": 8,
-      "title": "刚刚，DeepMind 再放核弹推出 AlphaFold Kinome，人类终于摸到「虚拟细胞」大门！",
-      "url": "https://www.51cto.com/article/863683.html",
-      "hot": "DeepMind 基于 AlphaFold 3 开发出了 AlphaFold Kinome，简称 AFK。"
+      "title": "硅谷新贵备战AI末日！A/幕僚长靶场练枪，避难庄园预算高达1.4亿",
+      "url": "https://www.51cto.com/article/863814.html",
+      "hot": "AI疯狂造富，400多名Anthropic员工身家有望突破1亿美金。不曾想，这批AI新贵已开始物色自己的「末日避难庄园」了。"
     },
     {
       "rank": 9,
-      "title": "让人形机器人边走边听指令，北大等团队开源Motion Mamba 2.0：276ms生成两秒动作，长时序实时可控",
-      "url": "https://www.51cto.com/article/863680.html",
-      "hot": "近日，来自北京大学、高丽大学、蒙纳士大学和南洋理工大学的联合研究团队提出了 Motion Mamba 2.0，一种面向长时序人形机器人控制的自回归扩散模型。"
+      "title": "哈佛权威认证！Claude审稿完胜人类，高薪专家被虐惨了",
+      "url": "https://www.51cto.com/article/863813.html",
+      "hot": "最近，哈佛大学的两位大佬，甩出了一篇极具颠覆性的重磅论文。他们把顶尖模型Opus 4.8，拉进学术审稿的「最高殿堂」，和一群人类专家来了场盲审大对决。"
     },
     {
       "rank": 10,
-      "title": "美国要求HuggingFace与GitHub AI用户实名制",
-      "url": "https://www.51cto.com/article/863678.html",
-      "hot": "微软总裁 Brad Smith 前脚向国会喊话要给 AI 用户搞实名认证，不到 24 小时，众议员 Josh Gottheimer 和 John Moolenaar 就甩出了《TRACE 法案》。"
+      "title": "200多名密码学者发联名信！要求OpenAI与Anthropic放开密码研究",
+      "url": "https://www.51cto.com/article/863812.html",
+      "hot": "一封矛头直指 Anthropic 和 OpenAI 的公开信发布。截至发稿，联署人数已增至 227 人。"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-13T15:28:59+00:00",
+  "updated_at": "2026-12-14T05:50:12+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "url": "https://huggingface.co/papers/2612.15631",
-      "hot": "67"
+      "hot": "72"
     },
     {
       "rank": 2,
@@ -42,9 +42,9 @@
     },
     {
       "rank": 7,
-      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-      "url": "https://huggingface.co/papers/2612.02332",
-      "hot": "15"
+      "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+      "url": "https://huggingface.co/papers/2610.22732",
+      "hot": "21"
     },
     {
       "rank": 8,
@@ -54,15 +54,15 @@
     },
     {
       "rank": 9,
-      "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
-      "url": "https://huggingface.co/papers/2610.22732",
-      "hot": "21"
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://huggingface.co/papers/2612.02332",
+      "hot": "15"
     },
     {
       "rank": 10,
-      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "url": "https://huggingface.co/papers/2612.01618",
-      "hot": "61"
+      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "url": "https://huggingface.co/papers/2508.02739",
+      "hot": "66"
     }
   ]
 }
