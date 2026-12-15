@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-14T23:33:06+00:00",
+  "updated_at": "2026-12-15T17:01:38+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Gravity Linux 已支持 M4 Macbook，还能打“艾尔登法环”",
-      "url": "https://www.oschina.net/news/504290/gravity-linux-m4-release",
-      "hot": "Mon, 14 Dec 2026 18:19:54 +0800"
+      "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+      "url": "https://www.oschina.net/news/504313/openai-skydive",
+      "hot": "Tue, 15 Dec 2026 17:44:20 +0800"
     },
     {
       "rank": 2,
-      "title": "从性能优化到内核调试：我的 PostgreSQL 19 六项开源贡献",
-      "url": "https://my.oschina.net/u/5729420/blog/19835617",
-      "hot": "Mon, 14 Dec 2026 16:55:48 +0800"
+      "title": "Ubuntu 文档团队负责人宣布离职，未来投身非洲开源运动",
+      "url": "https://www.oschina.net/news/504312",
+      "hot": "Tue, 15 Dec 2026 15:13:09 +0800"
     },
     {
       "rank": 3,
-      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.17.0 发布：没装 Python 也能跑代码、工具面按场景选、上下文轮转自动化",
-      "url": "https://www.oschina.net/news/504286",
-      "hot": "Mon, 14 Dec 2026 14:47:08 +0800"
+      "title": "Rust 需要“去中心化”治理",
+      "url": "https://www.oschina.net/news/504311/rust-needs-to-decentralize",
+      "hot": "Tue, 15 Dec 2026 14:43:28 +0800"
     },
     {
       "rank": 4,
-      "title": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
-      "url": "https://www.oschina.net/news/504285",
-      "hot": "Mon, 14 Dec 2026 14:37:58 +0800"
+      "title": "国行“Apple 智能”正式上线",
+      "url": "https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
+      "hot": "Tue, 15 Dec 2026 11:55:33 +0800"
     },
     {
       "rank": 5,
-      "title": "虚幻引擎 5.9 发布，将 AI Agent 接进编辑器的工具层",
-      "url": "https://www.oschina.net/news/504284/unreal-engine-5-9-is-now-available",
-      "hot": "Mon, 14 Dec 2026 14:20:01 +0800"
+      "title": "「豆包手机」系统级智能体服务已下线",
+      "url": "https://www.oschina.net/news/504303",
+      "hot": "Tue, 15 Dec 2026 11:30:48 +0800"
     },
     {
       "rank": 6,
-      "title": "Termexo 0.22.0 发布，新增无界面服务和远程安装编程助手功能",
-      "url": "https://www.oschina.net/news/504278",
-      "hot": "Mon, 14 Dec 2026 10:47:46 +0800"
+      "title": "DeepSeek V4.1-Flash-1214 发布，强化模型执行长程复杂任务的 CUA 能力",
+      "url": "https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214",
+      "hot": "Tue, 15 Dec 2026 10:34:03 +0800"
     },
     {
       "rank": 7,
-      "title": "OpenAI 发布全新旗舰模型 GPT‑6.3 Astra，支持原生理解音视频",
-      "url": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra",
-      "hot": "Mon, 14 Dec 2026 10:42:57 +0800"
+      "title": "qOntology 本体工程平台开源版 V1.1.6 发布：新增场景化模型调用配置，优化数据留存与任务管理体验",
+      "url": "https://www.oschina.net/news/504300",
+      "hot": "Tue, 15 Dec 2026 10:27:16 +0800"
     },
     {
       "rank": 8,
-      "title": "XXL-AI v2.0.0 发布｜AI应用开发平台（新Bot助理、知识库强化、会话模型重构）",
-      "url": "https://www.oschina.net/news/504264",
-      "hot": "Mon, 14 Dec 2026 00:44:52 +0800"
+      "title": "Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes",
+      "url": "https://www.oschina.net/news/504295",
+      "hot": "Mon, 14 Dec 2026 22:45:36 +0800"
     },
     {
       "rank": 9,
-      "title": "covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验",
-      "url": "https://www.oschina.net/news/504262",
-      "hot": "Sun, 13 Dec 2026 21:38:44 +0800"
+      "title": "SmartCall v2.1.1发布 智能IVR升级，AI通话支持流程编排与按键收号",
+      "url": "https://www.oschina.net/news/504294",
+      "hot": "Mon, 14 Dec 2026 20:46:57 +0800"
     },
     {
       "rank": 10,
-      "title": "Orin v1.8.0 全新文件夹视图 千首本地音乐终于好整理了",
-      "url": "https://www.oschina.net/news/504261",
-      "hot": "Sun, 13 Dec 2026 19:53:38 +0800"
+      "title": "Gravity Linux 已支持 M4 Macbook，还能打“艾尔登法环”",
+      "url": "https://www.oschina.net/news/504290/gravity-linux-m4-release",
+      "hot": "Mon, 14 Dec 2026 18:19:54 +0800"
     }
   ]
 }
