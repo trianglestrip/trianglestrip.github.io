@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-16T07:52:23+00:00",
+  "updated_at": "2026-12-16T18:27:57+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
+      "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
+      "hot": "Wed, 16 Dec 2026 17:56:32 +0800"
+    },
+    {
+      "rank": 2,
+      "title": "这篇帖子只说三件事：板子、点子和金子！",
+      "url": "https://www.oschina.net/news/504348",
+      "hot": "Fri, 27 Nov 2026 16:54:00 +0800"
+    },
+    {
+      "rank": 3,
+      "title": "造物大赏第 3 期：别让脑洞掉线！用 UniKnect Gen1 Pro 造点真的",
+      "url": "https://www.oschina.net/news/504346",
+      "hot": "Fri, 20 Nov 2026 16:43:00 +0800"
+    },
+    {
+      "rank": 4,
+      "title": "别盲目信任你的 Agent，它会不经意“泄露”大模型 API key",
+      "url": "https://www.oschina.net/news/504345",
+      "hot": "Wed, 16 Dec 2026 16:28:02 +0800"
+    },
+    {
+      "rank": 5,
+      "title": "JS 网页全自动翻译 v4.2 发布配套翻译模型",
+      "url": "https://www.oschina.net/news/504342",
+      "hot": "Wed, 16 Dec 2026 15:45:50 +0800"
+    },
+    {
+      "rank": 6,
       "title": "DBPanel 1.1.8 发布：面板也能备份，登录可开两步验证",
       "url": "https://www.oschina.net/news/504337",
       "hot": "Wed, 16 Dec 2026 14:53:38 +0800"
     },
     {
-      "rank": 2,
+      "rank": 7,
       "title": "开源版23.0发布，禅道正式迈向“智能研发工厂”，AI对话和智能体支持编码，工时和需求规模增加按人天记录，表单支持自动保存，看板样式升级",
       "url": "https://www.oschina.net/news/504324",
       "hot": "Wed, 16 Dec 2026 13:27:13 +0800"
     },
     {
-      "rank": 3,
+      "rank": 8,
       "title": "财报CT 发布 Python 零依赖 SDK 与远程免 Key MCP 服务：支持 5,580+ 家 A 股法定财报硬红线核查",
       "url": "https://www.oschina.net/news/504322",
       "hot": "Wed, 16 Dec 2026 12:18:01 +0800"
     },
     {
-      "rank": 4,
+      "rank": 9,
       "title": "甲骨文似乎已停止开发 VirtualBox 项目",
       "url": "https://www.oschina.net/news/504321/oracle-virtualbox-apparent-end",
       "hot": "Wed, 16 Dec 2026 12:02:30 +0800"
     },
     {
-      "rank": 5,
+      "rank": 10,
       "title": "MyPanel集成面板，Windows最新AI面板更新至2.0.0",
       "url": "https://www.oschina.net/news/504320",
       "hot": "Wed, 16 Dec 2026 11:59:54 +0800"
-    },
-    {
-      "rank": 6,
-      "title": "keytremor：利用 MacBook 内置运动传感器识别“击键”，并还原输入内容‌",
-      "url": "https://www.oschina.net/news/504318",
-      "hot": "Wed, 16 Dec 2026 11:22:28 +0800"
-    },
-    {
-      "rank": 7,
-      "title": "字体设计工具字玩v0.5.0发布，整体重构工程",
-      "url": "https://www.oschina.net/news/504317",
-      "hot": "Wed, 16 Dec 2026 11:21:32 +0800"
-    },
-    {
-      "rank": 8,
-      "title": "Kition 正式亮相！16 个专业编辑器，Film, Photo, Doc, Sheet, Slide, Motion, CAD 等全部开源",
-      "url": "https://my.oschina.net/u/4545365/blog/19839724",
-      "hot": "Wed, 16 Dec 2026 10:24:21 +0800"
-    },
-    {
-      "rank": 9,
-      "title": "🔥Jync v2.7.4 · 全量与 CDC 提速、金仓逻辑解码与可靠性加固",
-      "url": "https://www.oschina.net/news/504314",
-      "hot": "Tue, 15 Dec 2026 22:54:40 +0800"
-    },
-    {
-      "rank": 10,
-      "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
-      "url": "https://www.oschina.net/news/504313/openai-skydive",
-      "hot": "Tue, 15 Dec 2026 17:44:20 +0800"
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-16T07:52:19+00:00",
+  "updated_at": "2026-12-16T18:27:53+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "HarmonyOS7的CoreVisionKit与CoreSpeechKit视听说工作台：观澜",
-      "url": "https://ost.51cto.com/posts/66769",
-      "hot": "设备：HUAWEIMate60Pro（ALNAL80），HarmonyOS7.0.0.111（API26）；DevEcoStudio26.0.0.865，SDK26.0.0.105。&ldquo;观澜&rdquo;是一个只做四件事的应..."
+      "title": "【三方库】IBest-ORM 关联查询优化与双键游标分页｜HarmonyOS 7 账本工程（二）",
+      "url": "https://ost.51cto.com/posts/66775",
+      "hot": "在上一篇里我把账本记录和钱包的关系放进了持久化模型。这一篇真正开始读数据。一个常见的现象是，开发时数据库只有十几行，主页的列表秒开..."
     },
     {
       "rank": 2,
-      "title": "HarmonyOS7 一多开发实战：一套代码适配手机，折叠屏和平板，从断点感知到双栏导航",
-      "url": "https://ost.51cto.com/posts/66763",
-      "hot": "一个应用要同时跑在手机、折叠屏和平板上，最偷懒的做法是把手机页面等比放大&mdash;&mdash;列表一行占满1000多vp，字还是那么大，空白大到能停车。用..."
+      "title": "两个进程共用一条换算规则，HarmonyOS 7 怎样带回服务端回执",
+      "url": "https://ost.51cto.com/posts/66774",
+      "hot": "源码与README&middot;​​周转换算和定额服务的完整工程​​仓库人员在电脑上核库存，手头单据只写了四箱。旁边的定额服务规定一箱十二件，换算窗..."
     },
     {
       "rank": 3,
