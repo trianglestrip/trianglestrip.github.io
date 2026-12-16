@@ -1,69 +1,68 @@
 {
   "source": "kuaishou",
   "title": "快手热榜",
-  "updated_at": "2026-12-15T17:01:00+00:00",
-  "fetch_ok": false,
-  "error": "Command '['hotboard', 'kuaishou', '--format', 'json']' timed out after 60 seconds",
+  "updated_at": "2026-12-16T07:51:50+00:00",
+  "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "习近平会见德国总理默茨",
-      "url": "https://www.kuaishou.com/short-video/3xb5fduua64pfcm",
+      "title": "习近平同美国总统特朗普举行会晤",
+      "url": "https://www.kuaishou.com/short-video/3xbqmyfamxruu7m",
       "hot": ""
     },
     {
       "rank": 2,
-      "title": "习近平出席G20峰会",
-      "url": "https://www.kuaishou.com/short-video/3xe47h82ziyja4e",
-      "hot": "1248.2万"
+      "title": "哈尔滨冰雪大世界今日开园",
+      "url": "https://www.kuaishou.com/short-video/3xw6zzg86cpn4t2",
+      "hot": "1128.6万"
     },
     {
       "rank": 3,
-      "title": "我国2027年起调整部分消费税",
-      "url": "https://www.kuaishou.com/short-video/3xchuquu75wnqhu",
-      "hot": "1247.7万"
+      "title": "吉林省统战部部长邱江被查",
+      "url": "https://www.kuaishou.com/short-video/3x49iyhs77a587g",
+      "hot": "1128.1万"
     },
     {
       "rank": 4,
-      "title": "迈阿密静待G20峰会时刻",
-      "url": "https://www.kuaishou.com/short-video/3xg6ekupik9g3yk",
-      "hot": "1247.5万"
+      "title": "我国贺岁档票房突破8亿元",
+      "url": "https://www.kuaishou.com/short-video/3xad8gkjxpja5u6",
+      "hot": "1127.9万"
     },
     {
       "rank": 5,
-      "title": "武汉降雪最强时段路面结冰",
-      "url": "https://www.kuaishou.com/short-video/3xb4ip66wyku99q",
-      "hot": "1247.2万"
+      "title": "车船税政策迎15年来首次重大调整",
+      "url": "https://www.kuaishou.com/short-video/3x8cub7cwitmbjy",
+      "hot": "1127.6万"
     },
     {
       "rank": 6,
-      "title": "甘肃会宁震区最低温零下15℃",
-      "url": "https://www.kuaishou.com/short-video/3xrirnuu2wz7hcy",
-      "hot": "1134.7万"
+      "title": "哈尔滨小姐姐身高咋都是176",
+      "url": "https://www.kuaishou.com/short-video/3xkh7ur996vwtme",
+      "hot": "1105.7万"
     },
     {
       "rank": 7,
-      "title": "会宁5.8级地震已造成62人遇难",
-      "url": "https://www.kuaishou.com/short-video/3x8at3u55yz2z54",
-      "hot": "1123.6万"
+      "title": "原神女皇牺牲",
+      "url": "https://www.kuaishou.com/short-video/3xhcd4u6h2v9k54",
+      "hot": "1095.6万"
     },
     {
       "rank": 8,
-      "title": "特朗普称要和莫迪竞选",
-      "url": "https://www.kuaishou.com/short-video/3xt8yr7cskhnsby",
-      "hot": "1112.4万"
+      "title": "柬埔寨抓获17名中国籍电诈嫌犯",
+      "url": "https://www.kuaishou.com/short-video/3xistwts86y8dqe",
+      "hot": "1085.6万"
     },
     {
       "rank": 9,
-      "title": "禁毒父子两代牺牲",
-      "url": "https://www.kuaishou.com/short-video/3xknyjqz9mjixwc",
-      "hot": "1091.6万"
+      "title": "特朗普打破G20传统惯例",
+      "url": "https://www.kuaishou.com/short-video/3xx8ua9ra5x96w9",
+      "hot": "1063.5万"
     },
     {
       "rank": 10,
-      "title": "各路救援力量驰援甘肃会宁",
-      "url": "https://www.kuaishou.com/short-video/3xx773zemdnqwia",
-      "hot": "1081.1万"
+      "title": "甘肃会宁震区中小学有序复课",
+      "url": "https://www.kuaishou.com/short-video/3xnfe2tyqbeez29",
+      "hot": "1053.3万"
     }
   ]
 }

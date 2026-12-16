@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-15T17:01:33+00:00",
+  "updated_at": "2026-12-16T07:52:19+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Redis 为了省内存，到底干了多少操作？",
-      "url": "https://www.51cto.com/article/863994.html",
-      "hot": "MySQL：“码哥，人家都说 Redis 省内存，你看看这笔账。”我拿 Redis 6.2.14 的压缩列表 ziplist 做了两次实验。每次都先放好三个字符串，每串 250 个字母 x，再往最前面插入一个新字符串。"
+      "title": "HarmonyOS7的CoreVisionKit与CoreSpeechKit视听说工作台：观澜",
+      "url": "https://ost.51cto.com/posts/66769",
+      "hot": "设备：HUAWEIMate60Pro（ALNAL80），HarmonyOS7.0.0.111（API26）；DevEcoStudio26.0.0.865，SDK26.0.0.105。&ldquo;观澜&rdquo;是一个只做四件事的应..."
     },
     {
       "rank": 2,
-      "title": "“灰度判断”正在拉开程序员的差距！HashiCorp创始人：粗糙代码可能不是坏事",
-      "url": "https://www.51cto.com/article/864002.html",
-      "hot": "米切尔：AI生成的粗糙代码，不一定没有价值。如果只是验证一个想法、做出一个演示，它可以帮助我们更快知道这件事值不值得做。但到了面向真实用户的阶段，就应该投入更多时间，不能继续沿用做原型时的标准。"
+      "title": "HarmonyOS7 一多开发实战：一套代码适配手机，折叠屏和平板，从断点感知到双栏导航",
+      "url": "https://ost.51cto.com/posts/66763",
+      "hot": "一个应用要同时跑在手机、折叠屏和平板上，最偷懒的做法是把手机页面等比放大&mdash;&mdash;列表一行占满1000多vp，字还是那么大，空白大到能停车。用..."
     },
     {
       "rank": 3,
-      "title": "HarmonyOS 7 动态桌面图标-薪动：把工资装进桌面图标",
-      "url": "https://ost.51cto.com/posts/66720",
-      "hot": "天气图标会随天气变化，时钟图标上的指针会自己走&mdash;&mdash;第三方应用能不能也让自己的桌面图标「活」起来？在HarmonyOS7（API26）上，答案是：..."
+      "title": "刚刚，Anthropic扔出重磅报告：5300员工养了4.3万AI分身，一下午干完一个月活",
+      "url": "https://www.51cto.com/article/864069.html",
+      "hot": "在Anthropic，一个研发岗位的普通员工在10月份的高峰期平均要同时指挥10个Agent，排名前10%的高级研究员一个人手里要同时跑50多个Agent。"
     },
     {
       "rank": 4,
-      "title": "连续换四份 3DGS 资产，在 HarmonyOS 7 上怎样查关闭后的模型内存",
-      "url": "https://ost.51cto.com/posts/66707",
-      "hot": "源码与README&middot;​​场景内存观测完整工程​​两次空视口，各要读三个独立的数先查活动Scene是否归零、释放次数是否增加、进程及图形读数在..."
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "url": "https://www.51cto.com/article/864068.html",
+      "hot": "OpenAI发布全新电脑操作Agent Skydive刚爆火不到24小之际，复制忍者们就火速到达现场了：有老哥直接用Skydive自己逆向了Skydive，花了30分钟就搓出一个完全开源的平替。"
     },
     {
       "rank": 5,
-      "title": "炸场！VS Code 换芯 Rust+GPUI：启动快六倍，内存只剩 1/6，低配机丝滑起飞",
-      "url": "https://www.51cto.com/article/863946.html",
-      "hot": "RSCode 证明了一件具体的事：VS Code 慢的那部分，不在编辑器，而在 Electron + DOM + 多进程那一套外壳。"
+      "title": "七个已经在跑的AI运维场景，有人靠它把重复工单砍了一半",
+      "url": "https://www.51cto.com/article/864067.html",
+      "hot": "不是因为「AI 要取代运维」这种喊了三年的口号，而是因为这句话里没有任何新概念：巡检、填表、查台账、翻历史工单，全是我们每天在做的事。它只是把这些事从「人做」改成了「机器做，人复核」。"
     },
     {
       "rank": 6,
-      "title": "又一个 iOS 沙箱逃逸 0day 公开：改区、满血 Apple Intelligence、境外 eSIM，国行用户直接起飞",
-      "url": "https://www.51cto.com/article/863943.html",
-      "hot": "这类漏洞最值得玩味的地方，是它的根因形态：不是内存破坏，不是逻辑条件写错，而是一条检查接错了线。"
+      "title": "数字对上≠真复现！Google提出ReproBridge重塑论文复现评测",
+      "url": "https://www.51cto.com/article/864064.html",
+      "hot": "近期，Google 的研究团队提出了复现基准 ReproBridge-Bench 与 artifact 构建工作流 ReproBridge。这里的 research artifacts 指一项研究对外发布、支撑其结论的代码、数据集、模型 checkpoint、环境配置与文档等产物。"
     },
     {
       "rank": 7,
-      "title": "GPT-6.3 Astra 来了，我们还需要 Workflow 吗？",
-      "url": "https://www.51cto.com/article/863935.html",
-      "hot": "当模型越来越强，哪些 Workflow 应该逐步消失？哪些工程能力反而值得长期投入？结合 Nexum 的工程实践，聊聊我的思考。"
+      "title": "当五个AI在没有人类的互联网中醒来...",
+      "url": "https://www.51cto.com/article/864062.html",
+      "hot": "这是开发者 vechen 最近设计的一场 AI 模拟实验。他在虚拟环境中构建了一个人类活动突然停止的 2027 年，并将 Gemini 4 Neon、Claude Opus 5.5、GPT-6.3 Astra、MiniMax M4 和 DeepSeek V4.1 Flash 分别放进这个世界。"
     },
     {
       "rank": 8,
-      "title": "Agent 的正常历史对话，也能成为攻击武器",
-      "url": "https://www.51cto.com/article/863934.html",
-      "hot": "ContextLure 并不是一种完全脱离传统间接提示注入体系的新型攻击。它真正有价值的地方，在于揭示了 Agent 长期记忆和个性化能力所带来的另一类安全风险。"
+      "title": "AI 加速推动的后量子密码时代：一场等不到「枪响」的赛跑",
+      "url": "https://www.51cto.com/article/864059.html",
+      "hot": "后量子密码学迁移是区块链行业成立以来，面对的规模最大的一次密码学基础设施升级。CertiK 能够为这场赛跑提供一套记分板和安全检查清单。"
     },
     {
       "rank": 9,
-      "title": "EMNLP 2026 | ACTOR：让Agent按放射科医师的操作方式进行 CT 推理",
-      "url": "https://www.51cto.com/article/863933.html",
-      "hot": "中国人民大学、香港中文大学（深圳）、上海交通大学医学院与阿里巴巴达摩院等机构在 EMNLP 2026 发表了 ACTOR。团队搭建了一套胸部 CT 阅片模拟器，训练了一个能自行选层、调窗、调取旧片和测量的 70 亿参数模型。"
+      "title": "Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」",
+      "url": "https://www.51cto.com/article/864058.html",
+      "hot": "图灵把这道关于机器创造力极限的问题留给了未来。今天，由多个大语言模型协同对话与共创的多语言模型智能体系统（Multi-LLM Systems）正在成为科研假设生成、创意写作与 “全自动 AI 科学家” 的新引擎，也被寄望于突破单模型局限、逼近 “超临界” 创造力。"
     },
     {
       "rank": 10,
-      "title": "海康威视 HikCentral Professional 连爆四漏洞：两个无需登录即可拿下管理员权限",
-      "url": "https://www.51cto.com/article/863932.html",
-      "hot": "对安防行业来说，这类平台的攻击价值从来不取决于单个漏洞的分数高低，而在于它是整个物理安防体系的控制面。"
+      "title": "AI编程工具怎么选？Codex、OpenCode、Claude Code、Cursor 一次讲清",
+      "url": "https://www.51cto.com/article/864057.html",
+      "hot": "这篇不排榜，也不说谁最强。我把形态、安装、优缺点摊开，最后给一条新手能照着走的安全路径，和运维选型的四个问题。"
     }
   ]
 }
