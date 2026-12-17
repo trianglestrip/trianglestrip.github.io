@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-17T13:15:56+00:00",
+  "updated_at": "2026-12-17T18:27:02+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "hot": "1882"
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "hot": "772"
     },
     {
       "rank": 2,
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "hot": "3452"
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "hot": "490"
     },
     {
       "rank": 3,
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "hot": "275"
+      "title": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "hot": "277"
     },
     {
       "rank": 4,
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "hot": "1402"
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "hot": "168"
     },
     {
       "rank": 5,
-      "title": "2027 is prime year",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "hot": "179"
+      "title": "1Password incident fake interview to production in 21 minutes",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "hot": "66"
     },
     {
       "rank": 6,
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "hot": "556"
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "hot": "139"
     },
     {
       "rank": 7,
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "hot": "500"
+      "title": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "hot": "44"
     },
     {
       "rank": 8,
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "hot": "122"
+      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+      "hot": "206"
     },
     {
       "rank": 9,
-      "title": "FreeBSD 15.2",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "hot": "153"
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "hot": "2361"
     },
     {
       "rank": 10,
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "hot": "226"
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "hot": "409"
     }
   ]
 }

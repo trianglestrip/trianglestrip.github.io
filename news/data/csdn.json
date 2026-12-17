@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-17T13:15:48+00:00",
+  "updated_at": "2026-12-17T18:26:55+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "2027年远程跑AI Agent不用开桌面：ToDesk终端多会话+AI CLI+端口映射",
       "url": "https://blog.csdn.net/2302_79376097/article/details/172624475",
-      "hot": "11223"
+      "hot": "11295"
     },
     {
       "rank": 2,
-      "title": "第二季收官：Agent 生产运维成熟度模型与 SLA 保障体系",
-      "url": "https://blog.csdn.net/sinat_41617212/article/details/172439905",
-      "hot": "10114"
+      "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+      "url": "https://blog.csdn.net/2401_86112610/article/details/172609720",
+      "hot": "10010"
     },
     {
       "rank": 3,
-      "title": "Hive - Hive 与 HBase 的集成：数据读写实操",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157659944",
-      "hot": "10075"
+      "title": "AI Agent 的 10 种架构模式：从哲学思想到马尔可夫决策过程",
+      "url": "https://blog.csdn.net/philosophyatmath/article/details/172473977",
+      "hot": "9944"
     },
     {
       "rank": 4,
-      "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
-      "url": "https://blog.csdn.net/2401_86112610/article/details/172609720",
-      "hot": "9339"
+      "title": "Hive - Hive 与 HBase 的集成：数据读写实操",
+      "url": "https://blog.csdn.net/qq_41187124/article/details/157659944",
+      "hot": "9247"
     },
     {
       "rank": 5,
-      "title": "AI Agent 的 10 种架构模式：从哲学思想到马尔可夫决策过程",
-      "url": "https://blog.csdn.net/philosophyatmath/article/details/172473977",
-      "hot": "8564"
+      "title": "两个容器同时报错怎么判断先后？Dozzle把Docker日志放进同一页面进行比较",
+      "url": "https://blog.csdn.net/LT15171009269/article/details/172444457",
+      "hot": "8412"
     },
     {
       "rank": 6,
-      "title": "Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等",
-      "url": "https://blog.csdn.net/zhouzhongyan/article/details/172435623",
-      "hot": "7663"
+      "title": "开源工程评测｜databrickslabs/dbldatagen：Spark 可控合成数据生成工具",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172438839",
+      "hot": "8402"
     },
     {
       "rank": 7,
-      "title": "FCA53｜五列生产全链路贯通：共享卷积加权节点与算术层完整闭包（Lean形式化证明实录 · Subset Sum 家族138）",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172566073",
-      "hot": "7130"
+      "title": "Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/172435623",
+      "hot": "8272"
     },
     {
       "rank": 8,
-      "title": "Spring Batch 进阶：Skip/Retry、分区与大规模数据处理",
-      "url": "https://blog.csdn.net/vipxieliang/article/details/172475997",
-      "hot": "5497"
+      "title": "Agent 落地制造业排程：多约束智能排产与动态重调度实战",
+      "url": "https://blog.csdn.net/sinat_41617212/article/details/172625020",
+      "hot": "7947"
     },
     {
       "rank": 9,
-      "title": "Azure HorizonDB 正式发布：内置向量检索与 AI 能力的新一代托管 PostgreSQL",
-      "url": "https://blog.csdn.net/yiyiyi0322/article/details/172440331",
-      "hot": "4747"
+      "title": "Spring Batch 进阶：Skip/Retry、分区与大规模数据处理",
+      "url": "https://blog.csdn.net/vipxieliang/article/details/172475997",
+      "hot": "6634"
     },
     {
       "rank": 10,
       "title": "时序数据库选型别只看 Benchmark：Apache IoTDB 2.0 实测与落地指南",
       "url": "https://blog.csdn.net/weixin_37800531/article/details/172506901",
-      "hot": "4638"
+      "hot": "6447"
     }
   ]
 }
