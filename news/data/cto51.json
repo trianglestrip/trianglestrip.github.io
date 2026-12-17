@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-17T00:27:19+00:00",
+  "updated_at": "2026-12-17T06:19:26+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "【三方库】IBest-ORM 关联查询优化与双键游标分页｜HarmonyOS 7 账本工程（二）",
-      "url": "https://ost.51cto.com/posts/66775",
-      "hot": "在上一篇里我把账本记录和钱包的关系放进了持久化模型。这一篇真正开始读数据。一个常见的现象是，开发时数据库只有十几行，主页的列表秒开..."
+      "title": "RAG 检索如何兼顾精度、实时性与成本？拆解 MongoDB Atlas 四项上下文检索新能力",
+      "url": "https://www.51cto.com/article/864197.html",
+      "hot": "MongoDB Atlas 此次发布的上下文检索能力，主要围绕四条路径展开：通过自动嵌入保持业务数据与向量索引同步，通过统一 API 提供嵌入与重排模型，通过 voyage-code-4 改善代码检索，并将向量搜索扩展至流式数据。"
     },
     {
       "rank": 2,
-      "title": "两个进程共用一条换算规则，HarmonyOS 7 怎样带回服务端回执",
-      "url": "https://ost.51cto.com/posts/66774",
-      "hot": "源码与README&middot;​​周转换算和定额服务的完整工程​​仓库人员在电脑上核库存，手头单据只写了四箱。旁边的定额服务规定一箱十二件，换算窗..."
+      "title": "两个原生库争同一个名字，怎样在 HarmonyOS 7 安装包里证明两项功能都还在",
+      "url": "https://ost.51cto.com/posts/66843",
+      "hot": "源码与README&middot;​​货标双库工程与HAP归档校验代码​​构建卡在ProcessLibs时，错误列了四条路径。每个架构下，一份liblabelarea.so从CMake..."
     },
     {
       "rank": 3,
-      "title": "刚刚，Anthropic扔出重磅报告：5300员工养了4.3万AI分身，一下午干完一个月活",
-      "url": "https://www.51cto.com/article/864069.html",
-      "hot": "在Anthropic，一个研发岗位的普通员工在10月份的高峰期平均要同时指挥10个Agent，排名前10%的高级研究员一个人手里要同时跑50多个Agent。"
+      "title": "【三方库】IBest-ORM 查询缓存失效与连接生命周期管理｜HarmonyOS 7 账本工程（五）",
+      "url": "https://ost.51cto.com/posts/66841",
+      "hot": "这个系列写到第五篇，我想把前面几个独立环节放到一起看。实体映射能否正确运行是一件事，关联查询有没有读太多是另一件事，事务和迁移解决..."
     },
     {
       "rank": 4,
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-      "url": "https://www.51cto.com/article/864068.html",
-      "hot": "OpenAI发布全新电脑操作Agent Skydive刚爆火不到24小之际，复制忍者们就火速到达现场了：有老哥直接用Skydive自己逆向了Skydive，花了30分钟就搓出一个完全开源的平替。"
+      "title": "前端开发者有福了！这个开源 Skill，专治 AI 生成的丑网页！",
+      "url": "https://www.51cto.com/article/864170.html",
+      "hot": "Together AI 开源了 Hallmark，一个给 AI 编程 Agent 用的设计技能（skill），支持 Claude Code、Codex、Cursor 和 OpenCode，官网标语直接写着：终结 AI slop（AI 生成的粗糙内容）。"
     },
     {
       "rank": 5,
-      "title": "七个已经在跑的AI运维场景，有人靠它把重复工单砍了一半",
-      "url": "https://www.51cto.com/article/864067.html",
-      "hot": "不是因为「AI 要取代运维」这种喊了三年的口号，而是因为这句话里没有任何新概念：巡检、填表、查台账、翻历史工单，全是我们每天在做的事。它只是把这些事从「人做」改成了「机器做，人复核」。"
+      "title": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍",
+      "url": "https://www.51cto.com/article/864168.html",
+      "hot": "Anthropic 放出了一个内部研究报告，详细展示了过去 8 个月里，公司内部的 Agent 使用情况：至 2026 年 10 月，其最常用的 Agent 平台同时运行着约 43000 个 Agent，而公司员工只有约 5300 人。自 2025 年底以来，Agent 工作时长增长了约 500 倍。"
     },
     {
       "rank": 6,
-      "title": "数字对上≠真复现！Google提出ReproBridge重塑论文复现评测",
-      "url": "https://www.51cto.com/article/864064.html",
-      "hot": "近期，Google 的研究团队提出了复现基准 ReproBridge-Bench 与 artifact 构建工作流 ReproBridge。这里的 research artifacts 指一项研究对外发布、支撑其结论的代码、数据集、模型 checkpoint、环境配置与文档等产物。"
+      "title": "AI助手也有30天试用期？它能「转正」吗？",
+      "url": "https://www.51cto.com/article/864164.html",
+      "hot": "近日，Humanlaya Data Lab 联合清华大学、北京大学等 20 家高校及科研机构，发布个人 AI 助理长程评测基准 30-day Eval，并公布首批产品评测榜单。"
     },
     {
       "rank": 7,
-      "title": "当五个AI在没有人类的互联网中醒来...",
-      "url": "https://www.51cto.com/article/864062.html",
-      "hot": "这是开发者 vechen 最近设计的一场 AI 模拟实验。他在虚拟环境中构建了一个人类活动突然停止的 2027 年，并将 Gemini 4 Neon、Claude Opus 5.5、GPT-6.3 Astra、MiniMax M4 和 DeepSeek V4.1 Flash 分别放进这个世界。"
+      "title": "最近爆火的 DeepSeek Harness 是什么？一句话生成插件",
+      "url": "https://www.51cto.com/article/864163.html",
+      "hot": "DeepSeek Harness 是 DeepSeek 开源的一款桌面 Agent 工具，主打「一切皆插件」——界面、工具、技能都能自己换。"
     },
     {
       "rank": 8,
-      "title": "AI 加速推动的后量子密码时代：一场等不到「枪响」的赛跑",
-      "url": "https://www.51cto.com/article/864059.html",
-      "hot": "后量子密码学迁移是区块链行业成立以来，面对的规模最大的一次密码学基础设施升级。CertiK 能够为这场赛跑提供一套记分板和安全检查清单。"
+      "title": "SQL 优化怎么做：EXPLAIN 看执行计划、索引列选择与六个优化案例",
+      "url": "https://www.51cto.com/article/864162.html",
+      "hot": "这一篇讲了 SQL 优化里面比较容易遇到的三个点，也就是 EXPLAIN 命令、选择索引列和大表表结构变更，并提供了覆盖索引、优化 ORDER BY、优化 COUNT、索引提示、用 WHERE 替换 HAVING、优化分页中的偏移量这六个案例。关键词就是 EXPLAIN、覆盖索引、回表和偏移量，你把这几个词和自己的真实案例对上，面试的时候就有得聊了。"
     },
     {
       "rank": 9,
-      "title": "Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」",
-      "url": "https://www.51cto.com/article/864058.html",
-      "hot": "图灵把这道关于机器创造力极限的问题留给了未来。今天，由多个大语言模型协同对话与共创的多语言模型智能体系统（Multi-LLM Systems）正在成为科研假设生成、创意写作与 “全自动 AI 科学家” 的新引擎，也被寄望于突破单模型局限、逼近 “超临界” 创造力。"
+      "title": "AI证得出，人读得懂：UCLA把七万行黎曼猜想Lean证明压缩成「人的数学」",
+      "url": "https://www.51cto.com/article/864161.html",
+      "hot": "来自 UCLA 的研究团队给出了一种方法：把 \"理解\" 看成为特定读者做的压缩，把这份证明压缩两次 —— 一次是逐步可查、不丢信息的 Proof Breakdown（证明拆解）。"
     },
     {
       "rank": 10,
-      "title": "AI编程工具怎么选？Codex、OpenCode、Claude Code、Cursor 一次讲清",
-      "url": "https://www.51cto.com/article/864057.html",
-      "hot": "这篇不排榜，也不说谁最强。我把形态、安装、优缺点摊开，最后给一条新手能照着走的安全路径，和运维选型的四个问题。"
+      "title": "为什么 Agent 之间也需要安全护栏？",
+      "url": "https://www.51cto.com/article/864160.html",
+      "hot": "当 Agent 开始代表不同的利益主体进行交互，AI 安全的边界也需要随之改变。\n我们不仅需要保护每一个 Agent，还需要保护它们之间的交互关系，以及支撑这些交互的共同规则。"
     }
   ]
 }

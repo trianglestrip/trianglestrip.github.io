@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-17T00:27:13+00:00",
+  "updated_at": "2026-12-17T06:19:16+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "开源工程评测｜databrickslabs/dbldatagen：Spark 可控合成数据生成工具",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172438839",
-      "hot": "14827"
+      "title": "Hive - Hive 与 HBase 的集成：数据读写实操",
+      "url": "https://blog.csdn.net/qq_41187124/article/details/157659944",
+      "hot": "17032"
     },
     {
       "rank": 2,
-      "title": "Hive - Hive 与 HBase 的集成：数据读写实操",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157659944",
-      "hot": "13790"
+      "title": "开源工程评测｜databrickslabs/dbldatagen：Spark 可控合成数据生成工具",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172438839",
+      "hot": "10009"
     },
     {
       "rank": 3,
-      "title": "PHP 中的协程与 Fiber：从概念到异步任务调度实践",
-      "url": "https://blog.csdn.net/vipxieliang/article/details/172412791",
-      "hot": "9002"
+      "title": "Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/172435623",
+      "hot": "8322"
     },
     {
       "rank": 4,
-      "title": "C++项目 从0实现基于LLM的微服务智能数据处理平台（五）：项目整体设计——微服务划分、系统架构与技术选型",
-      "url": "https://blog.csdn.net/Face_FeaR/article/details/172559404",
-      "hot": "8948"
+      "title": "实时数据同步实战：用 KFS 把 Oracle 的变更搬进金仓数据库，上线三个月我踩过的坑",
+      "url": "https://blog.csdn.net/beautifulmemory/article/details/172420635",
+      "hot": "8295"
     },
     {
       "rank": 5,
-      "title": "【C++——内存管理】new 的时候有多爽，忘了 delete 的时候就有多痛",
-      "url": "https://blog.csdn.net/2602_95684935/article/details/171156623",
-      "hot": "8786"
+      "title": "深入 MongoDB 数据同步内核：从 oplog 日志流、三大物理死结到异构信创平替的架构破局",
+      "url": "https://blog.csdn.net/2401_87629362/article/details/172504360",
+      "hot": "7295"
     },
     {
       "rank": 6,
-      "title": "深入 MongoDB 数据同步内核：从 oplog 日志流、三大物理死结到异构信创平替的架构破局",
-      "url": "https://blog.csdn.net/2401_87629362/article/details/172504360",
-      "hot": "8758"
+      "title": "【实时数字人】Vidu S3单卡部署实战：低成本24小时数字人直播（附部署代码gpu-avatar-live）",
+      "url": "https://blog.csdn.net/weixin_48007632/article/details/172436502",
+      "hot": "6888"
     },
     {
       "rank": 7,
-      "title": "实时数据同步实战：用 KFS 把 Oracle 的变更搬进金仓数据库，上线三个月我踩过的坑",
-      "url": "https://blog.csdn.net/beautifulmemory/article/details/172420635",
-      "hot": "8348"
+      "title": "C++项目 从0实现基于LLM的微服务智能数据处理平台（五）：项目整体设计——微服务划分、系统架构与技术选型",
+      "url": "https://blog.csdn.net/Face_FeaR/article/details/172559404",
+      "hot": "6795"
     },
     {
       "rank": 8,
-      "title": "Agent 落地制造业质检：DolphinDB + AI Agent 智能质检系统实战",
-      "url": "https://blog.csdn.net/sinat_41617212/article/details/172567220",
-      "hot": "6534"
+      "title": "第二季收官：Agent 生产运维成熟度模型与 SLA 保障体系",
+      "url": "https://blog.csdn.net/sinat_41617212/article/details/172439905",
+      "hot": "6747"
     },
     {
       "rank": 9,
-      "title": "从试点到规模化，AI 工作流在多平台比价中的落地路径",
-      "url": "https://blog.csdn.net/weixin_43970743/article/details/172477389",
-      "hot": "6154"
+      "title": "「华为云码道」故事成真｜把状态机画出来，三轮对话后它真的能跑了",
+      "url": "https://blog.csdn.net/2401_86326742/article/details/172440979",
+      "hot": "6444"
     },
     {
       "rank": 10,
-      "title": "Linux网络——NAT、代理服务、内网穿透",
-      "url": "https://blog.csdn.net/2501_93697341/article/details/172504513",
-      "hot": "6090"
+      "title": "从单机干到集群：一次集中式数据库落地的完整实操，顺带聊聊集中式与分布式之间那条线",
+      "url": "https://blog.csdn.net/qq_32682301/article/details/172449363",
+      "hot": "6425"
     }
   ]
 }
