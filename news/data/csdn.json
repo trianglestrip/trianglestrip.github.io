@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-17T06:19:16+00:00",
+  "updated_at": "2026-12-17T13:15:48+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Hive - Hive 与 HBase 的集成：数据读写实操",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157659944",
-      "hot": "17032"
+      "title": "2027年远程跑AI Agent不用开桌面：ToDesk终端多会话+AI CLI+端口映射",
+      "url": "https://blog.csdn.net/2302_79376097/article/details/172624475",
+      "hot": "11223"
     },
     {
       "rank": 2,
-      "title": "开源工程评测｜databrickslabs/dbldatagen：Spark 可控合成数据生成工具",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172438839",
-      "hot": "10009"
+      "title": "第二季收官：Agent 生产运维成熟度模型与 SLA 保障体系",
+      "url": "https://blog.csdn.net/sinat_41617212/article/details/172439905",
+      "hot": "10114"
     },
     {
       "rank": 3,
-      "title": "Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等",
-      "url": "https://blog.csdn.net/zhouzhongyan/article/details/172435623",
-      "hot": "8322"
+      "title": "Hive - Hive 与 HBase 的集成：数据读写实操",
+      "url": "https://blog.csdn.net/qq_41187124/article/details/157659944",
+      "hot": "10075"
     },
     {
       "rank": 4,
-      "title": "实时数据同步实战：用 KFS 把 Oracle 的变更搬进金仓数据库，上线三个月我踩过的坑",
-      "url": "https://blog.csdn.net/beautifulmemory/article/details/172420635",
-      "hot": "8295"
+      "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+      "url": "https://blog.csdn.net/2401_86112610/article/details/172609720",
+      "hot": "9339"
     },
     {
       "rank": 5,
-      "title": "深入 MongoDB 数据同步内核：从 oplog 日志流、三大物理死结到异构信创平替的架构破局",
-      "url": "https://blog.csdn.net/2401_87629362/article/details/172504360",
-      "hot": "7295"
+      "title": "AI Agent 的 10 种架构模式：从哲学思想到马尔可夫决策过程",
+      "url": "https://blog.csdn.net/philosophyatmath/article/details/172473977",
+      "hot": "8564"
     },
     {
       "rank": 6,
-      "title": "【实时数字人】Vidu S3单卡部署实战：低成本24小时数字人直播（附部署代码gpu-avatar-live）",
-      "url": "https://blog.csdn.net/weixin_48007632/article/details/172436502",
-      "hot": "6888"
+      "title": "Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/172435623",
+      "hot": "7663"
     },
     {
       "rank": 7,
-      "title": "C++项目 从0实现基于LLM的微服务智能数据处理平台（五）：项目整体设计——微服务划分、系统架构与技术选型",
-      "url": "https://blog.csdn.net/Face_FeaR/article/details/172559404",
-      "hot": "6795"
+      "title": "FCA53｜五列生产全链路贯通：共享卷积加权节点与算术层完整闭包（Lean形式化证明实录 · Subset Sum 家族138）",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172566073",
+      "hot": "7130"
     },
     {
       "rank": 8,
-      "title": "第二季收官：Agent 生产运维成熟度模型与 SLA 保障体系",
-      "url": "https://blog.csdn.net/sinat_41617212/article/details/172439905",
-      "hot": "6747"
+      "title": "Spring Batch 进阶：Skip/Retry、分区与大规模数据处理",
+      "url": "https://blog.csdn.net/vipxieliang/article/details/172475997",
+      "hot": "5497"
     },
     {
       "rank": 9,
-      "title": "「华为云码道」故事成真｜把状态机画出来，三轮对话后它真的能跑了",
-      "url": "https://blog.csdn.net/2401_86326742/article/details/172440979",
-      "hot": "6444"
+      "title": "Azure HorizonDB 正式发布：内置向量检索与 AI 能力的新一代托管 PostgreSQL",
+      "url": "https://blog.csdn.net/yiyiyi0322/article/details/172440331",
+      "hot": "4747"
     },
     {
       "rank": 10,
-      "title": "从单机干到集群：一次集中式数据库落地的完整实操，顺带聊聊集中式与分布式之间那条线",
-      "url": "https://blog.csdn.net/qq_32682301/article/details/172449363",
-      "hot": "6425"
+      "title": "时序数据库选型别只看 Benchmark：Apache IoTDB 2.0 实测与落地指南",
+      "url": "https://blog.csdn.net/weixin_37800531/article/details/172506901",
+      "hot": "4638"
     }
   ]
 }

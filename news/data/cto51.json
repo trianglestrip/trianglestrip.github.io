@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-17T06:19:26+00:00",
+  "updated_at": "2026-12-17T13:15:55+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,57 +12,57 @@
     },
     {
       "rank": 2,
-      "title": "两个原生库争同一个名字，怎样在 HarmonyOS 7 安装包里证明两项功能都还在",
-      "url": "https://ost.51cto.com/posts/66843",
-      "hot": "源码与README&middot;​​货标双库工程与HAP归档校验代码​​构建卡在ProcessLibs时，错误列了四条路径。每个架构下，一份liblabelarea.so从CMake..."
+      "title": "OpenAI工程师：2027年仍是入行软件开发的好机会，AI时代，工程师的职责不是变少，而是覆盖面变宽",
+      "url": "https://www.51cto.com/article/864240.html",
+      "hot": "回到视频标题，2027年还要不要当软件工程师？VB的回答显然是乐观的。但整场对话里，更有用的部分，是他没有把“AI很强”简单等同于“开发者不必再懂软件”。"
     },
     {
       "rank": 3,
-      "title": "【三方库】IBest-ORM 查询缓存失效与连接生命周期管理｜HarmonyOS 7 账本工程（五）",
-      "url": "https://ost.51cto.com/posts/66841",
-      "hot": "这个系列写到第五篇，我想把前面几个独立环节放到一起看。实体映射能否正确运行是一件事，关联查询有没有读太多是另一件事，事务和迁移解决..."
+      "title": "解析出的函数和行号都像是对的，HarmonyOS 7 原生栈还要先核对哪个 ID",
+      "url": "https://ost.51cto.com/posts/66867",
+      "hot": "源码与README&middot;​​原生栈帧检查完整源码与离线符号工具​​把偏移0x955f交给两份同名libstackcheck.so，两边都给出CheckReceiver和同一个..."
     },
     {
       "rank": 4,
+      "title": "【三方库】HarmonyOS 7 媒体工程（一）｜MP4Parser 视频导入与 MP4 顶层 Box 边界校验",
+      "url": "https://ost.51cto.com/posts/66855",
+      "hot": "我选这个方向时，首先考虑的不是做个能播放视频的页面。播放功能已经有成熟的系统能力，真正让我感兴趣的是手机本地视频背后那套数据结构。..."
+    },
+    {
+      "rank": 5,
+      "title": "App Store 和 Google Play 商店要凉了？Claude 推出了 Explore！",
+      "url": "https://www.51cto.com/article/864215.html",
+      "hot": "Explore 仍在测试阶段，创作者甚至还没法在上面卖应用。不过，公开页面已经开了。以后那些平时为了办一件小事、得去 App Store 或 Play Store 专门下载的应用，没准会慢慢聚到这里。"
+    },
+    {
+      "rank": 6,
+      "title": "数学家联名谴责！A社故意混淆证明代码，但41个猜想全部通过验证",
+      "url": "https://www.51cto.com/article/864214.html",
+      "hot": "MIT数学家Andrew Sutherland刚刚更新了独立验证结果，拉出来的表格一路往下滑，全是Pass。"
+    },
+    {
+      "rank": 7,
       "title": "前端开发者有福了！这个开源 Skill，专治 AI 生成的丑网页！",
       "url": "https://www.51cto.com/article/864170.html",
       "hot": "Together AI 开源了 Hallmark，一个给 AI 编程 Agent 用的设计技能（skill），支持 Claude Code、Codex、Cursor 和 OpenCode，官网标语直接写着：终结 AI slop（AI 生成的粗糙内容）。"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍",
       "url": "https://www.51cto.com/article/864168.html",
       "hot": "Anthropic 放出了一个内部研究报告，详细展示了过去 8 个月里，公司内部的 Agent 使用情况：至 2026 年 10 月，其最常用的 Agent 平台同时运行着约 43000 个 Agent，而公司员工只有约 5300 人。自 2025 年底以来，Agent 工作时长增长了约 500 倍。"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "AI助手也有30天试用期？它能「转正」吗？",
       "url": "https://www.51cto.com/article/864164.html",
       "hot": "近日，Humanlaya Data Lab 联合清华大学、北京大学等 20 家高校及科研机构，发布个人 AI 助理长程评测基准 30-day Eval，并公布首批产品评测榜单。"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "最近爆火的 DeepSeek Harness 是什么？一句话生成插件",
       "url": "https://www.51cto.com/article/864163.html",
       "hot": "DeepSeek Harness 是 DeepSeek 开源的一款桌面 Agent 工具，主打「一切皆插件」——界面、工具、技能都能自己换。"
-    },
-    {
-      "rank": 8,
-      "title": "SQL 优化怎么做：EXPLAIN 看执行计划、索引列选择与六个优化案例",
-      "url": "https://www.51cto.com/article/864162.html",
-      "hot": "这一篇讲了 SQL 优化里面比较容易遇到的三个点，也就是 EXPLAIN 命令、选择索引列和大表表结构变更，并提供了覆盖索引、优化 ORDER BY、优化 COUNT、索引提示、用 WHERE 替换 HAVING、优化分页中的偏移量这六个案例。关键词就是 EXPLAIN、覆盖索引、回表和偏移量，你把这几个词和自己的真实案例对上，面试的时候就有得聊了。"
-    },
-    {
-      "rank": 9,
-      "title": "AI证得出，人读得懂：UCLA把七万行黎曼猜想Lean证明压缩成「人的数学」",
-      "url": "https://www.51cto.com/article/864161.html",
-      "hot": "来自 UCLA 的研究团队给出了一种方法：把 \"理解\" 看成为特定读者做的压缩，把这份证明压缩两次 —— 一次是逐步可查、不丢信息的 Proof Breakdown（证明拆解）。"
-    },
-    {
-      "rank": 10,
-      "title": "为什么 Agent 之间也需要安全护栏？",
-      "url": "https://www.51cto.com/article/864160.html",
-      "hot": "当 Agent 开始代表不同的利益主体进行交互，AI 安全的边界也需要随之改变。\n我们不仅需要保护每一个 Agent，还需要保护它们之间的交互关系，以及支撑这些交互的共同规则。"
     }
   ]
 }

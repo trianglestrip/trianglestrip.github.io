@@ -1,68 +1,68 @@
 {
   "source": "github",
   "title": "GitHub Trending",
-  "updated_at": "2026-12-17T06:19:04+00:00",
+  "updated_at": "2026-12-17T13:15:43+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "[JavaScript] openai/plugins",
       "url": "https://github.com/openai/plugins",
-      "hot": "10,410"
+      "hot": "10,768"
     },
     {
       "rank": 2,
-      "title": "[Rust] danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "hot": "2,731"
+      "title": "[Shell] mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "hot": "350,338"
     },
     {
       "rank": 3,
-      "title": "[TypeScript] heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "hot": "108,978"
+      "title": "[HTML] shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "hot": "71,994"
     },
     {
       "rank": 4,
-      "title": "[HTML] shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "hot": "71,613"
+      "title": "[Python] google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "hot": "5,688"
     },
     {
       "rank": 5,
-      "title": "[Shell] mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "hot": "349,939"
+      "title": "[Rust] danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "hot": "2,909"
     },
     {
       "rank": 6,
-      "title": "[Python] BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "hot": "18,254"
+      "title": "[Go] gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "hot": "40,858"
     },
     {
       "rank": 7,
-      "title": "[C#] Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "hot": "1,966"
+      "title": "[Python] commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "hot": "64,968"
     },
     {
       "rank": 8,
-      "title": "[Rust] horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "hot": "14,947"
+      "title": "[Go] aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "hot": "40,682"
     },
     {
       "rank": 9,
-      "title": "[Python] jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "hot": "11,025"
+      "title": "[C#] Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "hot": "2,055"
     },
     {
       "rank": 10,
-      "title": "[Python] vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "hot": "3,410"
+      "title": "[Python] BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "hot": "18,642"
     }
   ]
 }

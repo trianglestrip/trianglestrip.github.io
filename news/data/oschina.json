@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-17T06:19:35+00:00",
+  "updated_at": "2026-12-17T13:15:59+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "全双工实时交互系统 MOSS-Live 1.1 上线",
+      "url": "https://www.oschina.net/news/504373",
+      "hot": "Thu, 17 Dec 2026 16:58:50 +0800"
+    },
+    {
+      "rank": 2,
+      "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
+      "url": "https://www.oschina.net/news/504371",
+      "hot": "Thu, 17 Dec 2026 16:20:21 +0800"
+    },
+    {
+      "rank": 3,
+      "title": "Replit 收购开源 AI 编程工具 Cline，斥资近亿美元买下 17 人团队",
+      "url": "https://www.oschina.net/news/504370/cline-joining-replit",
+      "hot": "Thu, 17 Dec 2026 15:55:29 +0800"
+    },
+    {
+      "rank": 4,
+      "title": "Meta 正在用最原始的方式追赶 AI 训练数据",
+      "url": "https://www.oschina.net/news/504369/meta-is-ripping-books-apart-to-scan-them",
+      "hot": "Thu, 17 Dec 2026 14:59:27 +0800"
+    },
+    {
+      "rank": 5,
+      "title": "🔥ApiGo接口发布平台 v5.6.2 发布",
+      "url": "https://www.oschina.net/news/504368",
+      "hot": "Thu, 17 Dec 2026 14:45:27 +0800"
+    },
+    {
+      "rank": 6,
+      "title": "FolderDiff v1.8.0 发布：增强扫描可靠性，新增变更包与 rclone 清单",
+      "url": "https://www.oschina.net/news/504367",
+      "hot": "Thu, 17 Dec 2026 14:36:18 +0800"
+    },
+    {
+      "rank": 7,
+      "title": "qData 开源版2.0.0 正式发布，迎来开源以来最大规模的版本升级，成为项目发展的重要里程碑！",
+      "url": "https://www.oschina.net/news/504366",
+      "hot": "Thu, 17 Dec 2026 14:18:57 +0800"
+    },
+    {
+      "rank": 8,
       "title": "微信拒绝与 OpenAI Skydive 共存，若观测到就强制退出登录",
       "url": "https://www.oschina.net/news/504363",
       "hot": "Thu, 17 Dec 2026 11:35:37 +0800"
     },
     {
-      "rank": 2,
+      "rank": 9,
       "title": "Herebase AI原生应用后端BaaS平台上线",
       "url": "https://www.oschina.net/news/504361",
       "hot": "Thu, 17 Dec 2026 11:21:06 +0800"
     },
     {
-      "rank": 3,
+      "rank": 10,
       "title": "95 后男子搭建“AI 一键脱衣”网站非法获利被判刑",
       "url": "https://www.oschina.net/news/504360",
       "hot": "Thu, 17 Dec 2026 10:59:39 +0800"
-    },
-    {
-      "rank": 4,
-      "title": "Go Port Forward 全新v2.0.0发布",
-      "url": "https://www.oschina.net/news/504357",
-      "hot": "Wed, 16 Dec 2026 21:41:42 +0800"
-    },
-    {
-      "rank": 5,
-      "title": "Verre 0.7.3 发布，新增原生会话管理、GPU 语音识别与弱网远程压缩分页",
-      "url": "https://www.oschina.net/news/504356",
-      "hot": "Wed, 16 Dec 2026 21:40:46 +0800"
-    },
-    {
-      "rank": 6,
-      "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
-      "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
-      "hot": "Wed, 16 Dec 2026 17:56:32 +0800"
-    },
-    {
-      "rank": 7,
-      "title": "这篇帖子只说三件事：板子、点子和金子！",
-      "url": "https://www.oschina.net/news/504348",
-      "hot": "Fri, 27 Nov 2026 16:54:00 +0800"
-    },
-    {
-      "rank": 8,
-      "title": "造物大赏第 3 期：别让脑洞掉线！用 UniKnect Gen1 Pro 造点真的",
-      "url": "https://www.oschina.net/news/504346",
-      "hot": "Fri, 20 Nov 2026 16:43:00 +0800"
-    },
-    {
-      "rank": 9,
-      "title": "别盲目信任你的 Agent，它会不经意“泄露”大模型 API key",
-      "url": "https://www.oschina.net/news/504345",
-      "hot": "Wed, 16 Dec 2026 16:28:02 +0800"
-    },
-    {
-      "rank": 10,
-      "title": "JS 网页全自动翻译 v4.2 发布配套翻译模型",
-      "url": "https://www.oschina.net/news/504342",
-      "hot": "Wed, 16 Dec 2026 15:45:50 +0800"
     }
   ]
 }
