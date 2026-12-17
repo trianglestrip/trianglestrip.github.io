@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-17T18:27:02+00:00",
+  "updated_at": "2026-12-17T22:23:51+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "hot": "772"
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "hot": "677"
     },
     {
       "rank": 2,
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "hot": "490"
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "hot": "148"
     },
     {
       "rank": 3,
-      "title": "Mistral 5 Flash and Nano",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "hot": "277"
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "hot": "1109"
     },
     {
       "rank": 4,
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "hot": "168"
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "hot": "228"
     },
     {
       "rank": 5,
-      "title": "1Password incident fake interview to production in 21 minutes",
-      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-      "hot": "66"
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "hot": "729"
     },
     {
       "rank": 6,
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "hot": "139"
+      "hot": "397"
     },
     {
       "rank": 7,
-      "title": "Mistral 5 Flash",
-      "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "hot": "44"
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "hot": "209"
     },
     {
       "rank": 8,
-      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
-      "hot": "206"
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "hot": "65"
     },
     {
       "rank": 9,
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "hot": "2361"
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "hot": "71"
     },
     {
       "rank": 10,
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "hot": "409"
+      "title": "Mojo v1.3.0",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "hot": "74"
     }
   ]
 }

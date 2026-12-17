@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-17T13:16:10+00:00",
+  "updated_at": "2026-12-17T22:24:06+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -14,7 +14,7 @@
       "rank": 2,
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "url": "https://huggingface.co/papers/2612.15631",
-      "hot": "93"
+      "hot": "95"
     },
     {
       "rank": 3,
@@ -42,15 +42,15 @@
     },
     {
       "rank": 7,
-      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-      "url": "https://huggingface.co/papers/2612.05429",
-      "hot": "189"
-    },
-    {
-      "rank": 8,
       "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
       "url": "https://huggingface.co/papers/2612.24780",
       "hot": "8"
+    },
+    {
+      "rank": 8,
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "url": "https://huggingface.co/papers/2612.05429",
+      "hot": "190"
     },
     {
       "rank": 9,
@@ -60,9 +60,9 @@
     },
     {
       "rank": 10,
-      "title": "REMORY: Learning Residual Memory for Context Compaction",
-      "url": "https://huggingface.co/papers/2610.11287",
-      "hot": "35"
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "hot": "98"
     }
   ]
 }

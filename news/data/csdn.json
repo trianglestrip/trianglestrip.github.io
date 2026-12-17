@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-17T18:26:55+00:00",
+  "updated_at": "2026-12-17T22:23:44+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "2027年远程跑AI Agent不用开桌面：ToDesk终端多会话+AI CLI+端口映射",
       "url": "https://blog.csdn.net/2302_79376097/article/details/172624475",
-      "hot": "11295"
+      "hot": "11524"
     },
     {
       "rank": 2,
       "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
       "url": "https://blog.csdn.net/2401_86112610/article/details/172609720",
-      "hot": "10010"
+      "hot": "9970"
     },
     {
       "rank": 3,
-      "title": "AI Agent 的 10 种架构模式：从哲学思想到马尔可夫决策过程",
-      "url": "https://blog.csdn.net/philosophyatmath/article/details/172473977",
-      "hot": "9944"
+      "title": "别再一台台找设备了：ToDesk屏幕墙+安卓被控，多设备管理实测",
+      "url": "https://blog.csdn.net/weixin_50171134/article/details/172561809",
+      "hot": "9249"
     },
     {
       "rank": 4,
-      "title": "Hive - Hive 与 HBase 的集成：数据读写实操",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157659944",
-      "hot": "9247"
+      "title": "FCA53｜五列生产全链路贯通：共享卷积加权节点与算术层完整闭包（Lean形式化证明实录 · Subset Sum 家族138）",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172566073",
+      "hot": "8525"
     },
     {
       "rank": 5,
-      "title": "两个容器同时报错怎么判断先后？Dozzle把Docker日志放进同一页面进行比较",
-      "url": "https://blog.csdn.net/LT15171009269/article/details/172444457",
-      "hot": "8412"
+      "title": "Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/172435623",
+      "hot": "8201"
     },
     {
       "rank": 6,
-      "title": "开源工程评测｜databrickslabs/dbldatagen：Spark 可控合成数据生成工具",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172438839",
-      "hot": "8402"
+      "title": "Agent 落地制造业排程：多约束智能排产与动态重调度实战",
+      "url": "https://blog.csdn.net/sinat_41617212/article/details/172625020",
+      "hot": "7908"
     },
     {
       "rank": 7,
-      "title": "Spring Boot + ERP 业财一体化设计：采购入库、固定资产建卡与跨系统幂等",
-      "url": "https://blog.csdn.net/zhouzhongyan/article/details/172435623",
-      "hot": "8272"
+      "title": "时序数据库选型别只看 Benchmark：Apache IoTDB 2.0 实测与落地指南",
+      "url": "https://blog.csdn.net/weixin_37800531/article/details/172506901",
+      "hot": "7435"
     },
     {
       "rank": 8,
-      "title": "Agent 落地制造业排程：多约束智能排产与动态重调度实战",
-      "url": "https://blog.csdn.net/sinat_41617212/article/details/172625020",
-      "hot": "7947"
+      "title": "深入 MongoDB 数据同步内核：从 oplog 日志流、三大物理死结到异构信创平替的架构破局",
+      "url": "https://blog.csdn.net/2401_87629362/article/details/172504360",
+      "hot": "7070"
     },
     {
       "rank": 9,
-      "title": "Spring Batch 进阶：Skip/Retry、分区与大规模数据处理",
-      "url": "https://blog.csdn.net/vipxieliang/article/details/172475997",
-      "hot": "6634"
+      "title": "AI 电商作图怎么落地？自己研究的馒头AI：从商品素材到主图、详情页的一次工作流拆解",
+      "url": "https://blog.csdn.net/weixin_44976692/article/details/172497736",
+      "hot": "6818"
     },
     {
       "rank": 10,
-      "title": "时序数据库选型别只看 Benchmark：Apache IoTDB 2.0 实测与落地指南",
-      "url": "https://blog.csdn.net/weixin_37800531/article/details/172506901",
-      "hot": "6447"
+      "title": "Spring Batch 进阶：Skip/Retry、分区与大规模数据处理",
+      "url": "https://blog.csdn.net/vipxieliang/article/details/172475997",
+      "hot": "6549"
     }
   ]
 }

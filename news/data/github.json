@@ -1,68 +1,68 @@
 {
   "source": "github",
   "title": "GitHub Trending",
-  "updated_at": "2026-12-17T13:15:43+00:00",
+  "updated_at": "2026-12-17T22:23:37+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "[JavaScript] openai/plugins",
       "url": "https://github.com/openai/plugins",
-      "hot": "10,768"
+      "hot": "11,175"
     },
     {
       "rank": 2,
       "title": "[Shell] mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "hot": "350,338"
+      "hot": "350,774"
     },
     {
       "rank": 3,
       "title": "[HTML] shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "hot": "71,994"
+      "hot": "72,422"
     },
     {
       "rank": 4,
       "title": "[Python] google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
-      "hot": "5,688"
+      "hot": "5,906"
     },
     {
       "rank": 5,
       "title": "[Rust] danieldaeschle/rusty-teams",
       "url": "https://github.com/danieldaeschle/rusty-teams",
-      "hot": "2,909"
+      "hot": "3,035"
     },
     {
       "rank": 6,
       "title": "[Go] gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
-      "hot": "40,858"
+      "hot": "40,947"
     },
     {
       "rank": 7,
       "title": "[Python] commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
-      "hot": "64,968"
+      "hot": "65,263"
     },
     {
       "rank": 8,
       "title": "[Go] aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
-      "hot": "40,682"
+      "hot": "40,789"
     },
     {
       "rank": 9,
       "title": "[C#] Zaneris/passenger",
       "url": "https://github.com/Zaneris/passenger",
-      "hot": "2,055"
+      "hot": "2,144"
     },
     {
       "rank": 10,
       "title": "[Python] BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "hot": "18,642"
+      "hot": "19,085"
     }
   ]
 }
