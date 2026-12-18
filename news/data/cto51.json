@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-18T07:06:39+00:00",
+  "updated_at": "2026-12-18T13:47:02+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,15 +12,15 @@
     },
     {
       "rank": 2,
-      "title": "Worklets Core 在鸿蒙 7 上每批要传几窗？把计算和往返拆开测",
-      "url": "https://ost.51cto.com/posts/66938",
-      "hot": "源码与README&middot;​​采样批次分析完整工程​​把固定的128个窗口送进Worklet，逐窗发要调用128次，十六窗一批只发8次。新版MatePadEdge的宽..."
+      "title": "从EMUI平行视界到 HarmonyOS 7 EasyGo：一屏之内，两个世界",
+      "url": "https://ost.51cto.com/posts/66943",
+      "hot": "引子：一块屏，为什么容得下两个页面二零一九年秋天，华为在平板MatePadPro上发布了一项不起眼却很长寿的功能&mdash;&mdash;平行视界。它要解决的问题..."
     },
     {
       "rank": 3,
-      "title": "【三方库】HarmonyOS 7 媒体工程（五）｜MP4Parser 视频裁剪、重封装与输出校验",
-      "url": "https://ost.51cto.com/posts/66920",
-      "hot": "把视频切成两段总让人感觉像一个简单的文件操作，只要规定开始位置、结束位置和一个输出路径就可以交给第三方库处理了。可在真正设计媒体素..."
+      "title": "Worklets Core 在鸿蒙 7 上每批要传几窗？把计算和往返拆开测",
+      "url": "https://ost.51cto.com/posts/66938",
+      "hot": "源码与README&middot;​​采样批次分析完整工程​​把固定的128个窗口送进Worklet，逐窗发要调用128次，十六窗一批只发8次。新版MatePadEdge的宽..."
     },
     {
       "rank": 4,

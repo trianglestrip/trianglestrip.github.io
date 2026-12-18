@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-18T07:06:40+00:00",
+  "updated_at": "2026-12-18T13:47:03+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
-      "hot": "156"
+      "title": "Show HN: Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "hot": "283"
     },
     {
       "rank": 2,
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "hot": "1227"
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "hot": "223"
     },
     {
       "rank": 3,
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "hot": "1434"
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "hot": "193"
     },
     {
       "rank": 4,
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "hot": "38"
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "hot": "567"
     },
     {
       "rank": 5,
       "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "hot": "30"
+      "hot": "378"
     },
     {
       "rank": 6,
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "hot": "227"
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "hot": "1487"
     },
     {
       "rank": 7,
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "hot": "899"
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "hot": "1556"
     },
     {
       "rank": 8,
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "hot": "343"
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "hot": "46"
     },
     {
       "rank": 9,
-      "title": "Internet Friends",
-      "url": "https://xkcd.com/3338/",
-      "hot": "2491"
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "hot": "172"
     },
     {
       "rank": 10,
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "url": "https://arxiv.org/abs/2612.26424",
-      "hot": "60"
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "hot": "371"
     }
   ]
 }
