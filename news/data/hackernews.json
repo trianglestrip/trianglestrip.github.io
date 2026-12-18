@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-18T18:25:19+00:00",
+  "updated_at": "2026-12-18T22:15:31+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "hot": "75"
+      "hot": "672"
     },
     {
       "rank": 2,
-      "title": "Long Live Anna's Archive",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "hot": "827"
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "hot": "75"
     },
     {
       "rank": 3,
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "hot": "217"
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "hot": "117"
     },
     {
       "rank": 4,
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "hot": "275"
+      "title": "Muse Glimmer 30B",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "hot": "51"
     },
     {
       "rank": 5,
-      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
-      "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
-      "hot": "47"
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "hot": "145"
     },
     {
       "rank": 6,
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "url": "https://chalmovsky.com/posts/contabo",
-      "hot": "217"
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "hot": "81"
     },
     {
       "rank": 7,
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "hot": "251"
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "hot": "349"
     },
     {
       "rank": 8,
-      "title": "The Future of Libjpeg-Turbo",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "hot": "108"
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "hot": "515"
     },
     {
       "rank": 9,
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "hot": "49"
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "hot": "92"
     },
     {
       "rank": 10,
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "hot": "366"
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "hot": "141"
     }
   ]
 }
