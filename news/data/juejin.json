@@ -1,68 +1,68 @@
 {
   "source": "juejin",
   "title": "稀土掘金",
-  "updated_at": "2026-12-19T06:18:57+00:00",
+  "updated_at": "2026-12-19T12:27:06+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "LangGraph 动态扇出与扇入：从并行拆分到结果汇合",
-      "url": "https://juejin.cn/post/7719517009505009674",
-      "hot": "1611"
+      "title": "同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕",
+      "url": "https://juejin.cn/post/7720206215184007206",
+      "hot": "990"
     },
     {
       "rank": 2,
-      "title": "同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕",
-      "url": "https://juejin.cn/post/7720206215184007206",
-      "hot": "936"
+      "title": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？",
+      "url": "https://juejin.cn/post/7719813835267784755",
+      "hot": "882"
     },
     {
       "rank": 3,
-      "title": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？",
-      "url": "https://juejin.cn/post/7719813835267784755",
-      "hot": "819"
+      "title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
+      "url": "https://juejin.cn/post/7720228514255011859",
+      "hot": "477"
     },
     {
       "rank": 4,
-      "title": "从零写一个 RAG Demo：用 Node.js + Ollama + Vectra 搭建本地知识库",
-      "url": "https://juejin.cn/post/7719467001668223011",
-      "hot": "756"
+      "title": "2027：AI 迎来十倍加速",
+      "url": "https://juejin.cn/post/7720244161286897679",
+      "hot": "288"
     },
     {
       "rank": 5,
-      "title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
-      "url": "https://juejin.cn/post/7720228514255011859",
-      "hot": "423"
+      "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体",
+      "url": "https://juejin.cn/post/7719736821845704745",
+      "hot": "279"
     },
     {
       "rank": 6,
-      "title": "重写 vue-sell：24 个组件，又一次拷打ew-solid-ui",
-      "url": "https://juejin.cn/post/7719695666502991935",
-      "hot": "387"
-    },
-    {
-      "rank": 7,
-      "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体",
-      "url": "https://juejin.cn/post/7719736821845704745",
-      "hot": "252"
-    },
-    {
-      "rank": 8,
-      "title": "万字详解企业级 RAG 系统架构",
-      "url": "https://juejin.cn/post/7719715292876636194",
-      "hot": "252"
-    },
-    {
-      "rank": 9,
-      "title": "Node.js手搓本地RAG，看懂检索增强生成完整链路",
-      "url": "https://juejin.cn/post/7719762375968112667",
+      "title": "Flutter 重构 iOS PlatformView： UIKit 合成逻辑重新拆分",
+      "url": "https://juejin.cn/post/7719787604895793179",
       "hot": "234"
     },
     {
+      "rank": 7,
+      "title": "终于有国产 Flash 模型能直接生成 3D 和视频了",
+      "url": "https://juejin.cn/post/7719770507373150248",
+      "hot": "207"
+    },
+    {
+      "rank": 8,
+      "title": "港大开源 Game-Anything，把想学的知识做成小游戏",
+      "url": "https://juejin.cn/post/7720093764676911104",
+      "hot": "198"
+    },
+    {
+      "rank": 9,
+      "title": "我给刚装好的家，做了个能捧在手心里的 3D 版",
+      "url": "https://juejin.cn/post/7720133947695792168",
+      "hot": "180"
+    },
+    {
       "rank": 10,
-      "title": "2027：AI 迎来十倍加速",
-      "url": "https://juejin.cn/post/7720244161286897679",
-      "hot": "225"
+      "title": "估值 75 亿美元的 Jev，才 3 个月就不火了？",
+      "url": "https://juejin.cn/post/7720318537223340032",
+      "hot": "180"
     }
   ]
 }

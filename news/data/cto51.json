@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-19T06:19:06+00:00",
+  "updated_at": "2026-12-19T12:27:16+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,15 +12,15 @@
     },
     {
       "rank": 2,
-      "title": "HarmonyOS 7 targetSdkVersion 26.0.0：升级后的行为变更自查清单",
-      "url": "https://ost.51cto.com/posts/66984",
-      "hot": "我手上的应用在API26真机上跑主流程时，同一个系统接口的返回结构和API24不一样了&mdash;&mdash;升级DevEcoStudio时显式配置的targetSdkVersion不会自..."
+      "title": "HarmonyOS 7 Localization Kit 真机实录：把世界的语言，装进一只邮局",
+      "url": "https://ost.51cto.com/posts/66988",
+      "hot": "真机：ALNAL80（OpenHarmony7.0.0.111，API26，1260×2720，系统时区AsiaShanghai）；应用：万国邮局WORLDPOST（​​com.onefan.guanlan​..."
     },
     {
       "rank": 3,
-      "title": "HarmonyOS7 元服务若城口算的 mulberry32 种子随机与约束采样",
-      "url": "https://ost.51cto.com/posts/66973",
-      "hot": "前言若城口算的题目能用(topicId,seed)两个数字精确复现，前提是随机数发生器是确定性的&mdash;&mdash;同一个种子，不管在哪台设备、哪个进程、哪个时..."
+      "title": "HarmonyOS 7 targetSdkVersion 26.0.0：升级后的行为变更自查清单",
+      "url": "https://ost.51cto.com/posts/66984",
+      "hot": "我手上的应用在API26真机上跑主流程时，同一个系统接口的返回结构和API24不一样了&mdash;&mdash;升级DevEcoStudio时显式配置的targetSdkVersion不会自..."
     },
     {
       "rank": 4,
