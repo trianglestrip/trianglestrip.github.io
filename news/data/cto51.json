@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-19T01:17:41+00:00",
+  "updated_at": "2026-12-19T06:19:06+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,57 +12,57 @@
     },
     {
       "rank": 2,
-      "title": "从EMUI平行视界到 HarmonyOS 7 EasyGo：一屏之内，两个世界",
-      "url": "https://ost.51cto.com/posts/66943",
-      "hot": "引子：一块屏，为什么容得下两个页面二零一九年秋天，华为在平板MatePadPro上发布了一项不起眼却很长寿的功能&mdash;&mdash;平行视界。它要解决的问题..."
+      "title": "HarmonyOS 7 targetSdkVersion 26.0.0：升级后的行为变更自查清单",
+      "url": "https://ost.51cto.com/posts/66984",
+      "hot": "我手上的应用在API26真机上跑主流程时，同一个系统接口的返回结构和API24不一样了&mdash;&mdash;升级DevEcoStudio时显式配置的targetSdkVersion不会自..."
     },
     {
       "rank": 3,
-      "title": "Worklets Core 在鸿蒙 7 上每批要传几窗？把计算和往返拆开测",
-      "url": "https://ost.51cto.com/posts/66938",
-      "hot": "源码与README&middot;​​采样批次分析完整工程​​把固定的128个窗口送进Worklet，逐窗发要调用128次，十六窗一批只发8次。新版MatePadEdge的宽..."
+      "title": "HarmonyOS7 元服务若城口算的 mulberry32 种子随机与约束采样",
+      "url": "https://ost.51cto.com/posts/66973",
+      "hot": "前言若城口算的题目能用(topicId,seed)两个数字精确复现，前提是随机数发生器是确定性的&mdash;&mdash;同一个种子，不管在哪台设备、哪个进程、哪个时..."
     },
     {
       "rank": 4,
+      "title": "手工编程已死！Stack OverflowCEO：新软件越来越好做，程序员却没那么容易甩掉旧系统",
+      "url": "https://www.51cto.com/article/864348.html",
+      "hot": "AI越来越多地接过这部分工作。用户可以直接描述需求，让Agent，也就是能调用工具、连续执行任务的AI助手，生成代码并继续修改。曾经要由人搜索、理解、敲出来的实现，越来越容易直接获得。"
+    },
+    {
+      "rank": 5,
       "title": "网站性能优化实战：从前端到架构的十个硬核手段",
       "url": "https://www.51cto.com/article/864310.html",
       "hot": "下面这 10 个手段，我按一次请求走过的链路排——从浏览器里的一张图，到网络传输、CDN 边缘、接入层、服务端、数据库，最后是持续治理。每个都写清「解决什么问题、怎么做、什么时候别做、优化完看哪个指标」。"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "MICCAI 2026｜EPI-GUIDE：以临床指南为依据，构建面向癫痫综合管理的混合多智能体框架",
       "url": "https://www.51cto.com/article/864309.html",
       "hot": "莫纳什大学、皇家墨尔本理工大学和斯威本科技大学的研究团队在 MICCAI 2026 上提出了 EPI-GUIDE。它让专科智能体解读病历、磁共振和脑电图，同时把监督分类器给出的类别概率交给同一个协调器。"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "小红书数据开发 AI 化实践：借助知识工程与本体语义层，让 AI 读懂数据开发",
       "url": "https://www.51cto.com/article/864306.html",
       "hot": "开发过程中，Agent 通过需求理解与改写、多路检索与口径核对，将知识应用于数据需求开发的整个流程，提升用户的开发效率。迭代过程中，Agent 随着业务演进，结合开发反馈与生产变更持续完善知识，全流程通过评测机制，验证知识库质量及其对数据开发的实际价值。"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Agent 工程白皮书 · （架构篇）",
       "url": "https://www.51cto.com/article/864303.html",
       "hot": "生成式应用交付回答。Agent 执行任务时可能改变文件、数据或系统状态，验收要同时检查做过什么、环境发生了什么变化、结果是否满足目标。这是架构设计从一次模型调用扩展到完整任务过程的原因。"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "后端听不懂的「抽屉、面包屑」，一张图讲清",
       "url": "https://www.51cto.com/article/864302.html",
       "hot": "这篇我把后台系统里最常见的 UI 名词按场景整理了一遍，每个词给一句人话解释，再顺手类比一个后端概念。另外按常见管理后台的样子画了张标注图，把名词直接标在位置上。看完再去对需求，至少不会再把「弹窗」和「抽屉」搞混。"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "生物学大地震?刚刚，Anthropic推出「Claude 猜想」：试图重建生命之树",
       "url": "https://www.51cto.com/article/864301.html",
       "hot": "Anthropic让成千上万个Claude智能体从公开数据里挖出了数万个重大生物学新线索，甚至找到了按8个字母读取的全新生命密码"
-    },
-    {
-      "rank": 10,
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "url": "https://www.51cto.com/article/864297.html",
-      "hot": "《金融时报》揭开了谷歌首席科学家Jeff Dean离职的真正内幕。"
     }
   ]
 }
