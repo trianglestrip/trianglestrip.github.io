@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-19T12:27:34+00:00",
+  "updated_at": "2026-12-19T20:16:37+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "hot": "3940"
+      "hot": "4015"
     },
     {
       "rank": 2,
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "hot": "1592"
+      "hot": "1699"
     },
     {
       "rank": 3,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "10650"
+      "hot": "10697"
     },
     {
       "rank": 4,
-      "title": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "hot": "1172"
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "hot": "711"
     },
     {
       "rank": 5,
-      "title": "unsloth/Qwen4-35B-A3B-GGUF",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "hot": "4358"
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "hot": "1193"
     },
     {
       "rank": 6,
-      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "hot": "4312"
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "hot": "618"
     },
     {
       "rank": 7,
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "hot": "593"
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "hot": "4366"
     },
     {
       "rank": 8,
-      "title": "meta-models/Muse-Glimmer-1.5-30B",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "528"
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "hot": "4322"
     },
     {
       "rank": 9,
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "hot": "2498"
+      "hot": "2490"
     },
     {
       "rank": 10,
-      "title": "LoyalAI/loyal-6gb",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "hot": "519"
+      "title": "apple/FLiTo",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "hot": "509"
     }
   ]
 }
