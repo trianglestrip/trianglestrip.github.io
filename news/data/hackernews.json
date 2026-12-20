@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-20T17:44:59+00:00",
+  "updated_at": "2026-12-20T20:46:09+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "It's already too late",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "hot": "259"
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "hot": "159"
     },
     {
       "rank": 2,
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "hot": "273"
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "hot": "194"
     },
     {
       "rank": 3,
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "hot": "1027"
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "hot": "78"
     },
     {
       "rank": 4,
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "hot": "416"
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "hot": "176"
     },
     {
       "rank": 5,
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "hot": "26"
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "hot": "40"
     },
     {
       "rank": 6,
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "hot": "108"
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "hot": "366"
     },
     {
       "rank": 7,
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "hot": "206"
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "hot": "12"
     },
     {
       "rank": 8,
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "hot": "68"
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "hot": "479"
     },
     {
       "rank": 9,
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro",
-      "hot": "136"
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "hot": "43"
     },
     {
       "rank": 10,
-      "title": "40C3 – Schedule Calendar",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "hot": "136"
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "hot": "1248"
     }
   ]
 }

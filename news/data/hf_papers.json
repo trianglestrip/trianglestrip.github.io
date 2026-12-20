@@ -1,14 +1,14 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-20T13:14:16+00:00",
+  "updated_at": "2026-12-20T20:46:23+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "360°-JEPA: Latent Prediction Is All You Need",
       "url": "https://huggingface.co/papers/2612.22573",
-      "hot": "276"
+      "hot": "278"
     },
     {
       "rank": 2,
@@ -20,7 +20,7 @@
       "rank": 3,
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "url": "https://huggingface.co/papers/2612.02442",
-      "hot": "115"
+      "hot": "116"
     },
     {
       "rank": 4,
@@ -36,15 +36,15 @@
     },
     {
       "rank": 6,
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "url": "https://huggingface.co/papers/2612.15631",
-      "hot": "97"
-    },
-    {
-      "rank": 7,
       "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
       "url": "https://huggingface.co/papers/2612.27220",
       "hot": "17"
+    },
+    {
+      "rank": 7,
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://huggingface.co/papers/2612.15631",
+      "hot": "97"
     },
     {
       "rank": 8,
