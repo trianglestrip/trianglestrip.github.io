@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-20T20:46:09+00:00",
+  "updated_at": "2026-12-20T23:53:38+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "hot": "159"
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "hot": "307"
     },
     {
       "rank": 2,
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "hot": "194"
+      "hot": "297"
     },
     {
       "rank": 3,
-      "title": "A 17 year old macOS bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "hot": "78"
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "hot": "327"
     },
     {
       "rank": 4,
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "hot": "176"
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "hot": "103"
     },
     {
       "rank": 5,
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "hot": "40"
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "hot": "38"
     },
     {
       "rank": 6,
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "hot": "366"
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "hot": "122"
     },
     {
       "rank": 7,
-      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "hot": "12"
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "hot": "394"
     },
     {
       "rank": 8,
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "hot": "479"
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "hot": "233"
     },
     {
       "rank": 9,
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
       "url": "https://luxir.org/",
-      "hot": "43"
+      "hot": "93"
     },
     {
       "rank": 10,
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "hot": "1248"
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "hot": "529"
     }
   ]
 }

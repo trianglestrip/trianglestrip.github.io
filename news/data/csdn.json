@@ -1,69 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-20T20:46:02+00:00",
-  "fetch_ok": false,
-  "error": "\u001b[31m╭─\u001b[0m\u001b[31m────────────────────\u001b[0m\u001b[31m \u001b[0m\u001b[1;31mTraceback \u001b[0m\u001b[1;2;31m(most recent call last)\u001b[0m\u001b[31m \u001b[0m\u001b[31m─────────────────────\u001b[0m\u001b[31m─╮\u001b[0m \u001b[31m│\u001b[0m \u001b[2;33m/home/runner/.local/...",
+  "updated_at": "2026-12-20T23:53:32+00:00",
+  "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "持续学习：新任务学会了，旧任务还剩多少",
-      "url": "https://blog.csdn.net/weixin_74809706/article/details/172375895",
-      "hot": "16876"
+      "title": "鸿蒙 PC 适配实录：用 ArkTS 实现 LobeHub 风格的开源本地 AI 对话客户端（HAP + SSE 流式 + 真机验证）",
+      "url": "https://blog.csdn.net/weixin_52258054/article/details/172794283",
+      "hot": "25878"
     },
     {
       "rank": 2,
-      "title": "SpringBoot3 财务产品架构：业务单据层、核算层与凭证层如何分层",
-      "url": "https://blog.csdn.net/zhouzhongyan/article/details/171994264",
-      "hot": "12856"
+      "title": "鸿蒙 PC 开源软件移植实录：CPU Burner 的 HAP 构建与 ArkWeb + Web Worker 适配",
+      "url": "https://blog.csdn.net/mrdeam/article/details/172794077",
+      "hot": "20570"
     },
     {
       "rank": 3,
-      "title": "Hindsight 静态取证评测｜hindsightai/hindsight：面向 Agent 的可学习长期记忆系统 L3 开源综述",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172619536",
-      "hot": "12396"
+      "title": "持续学习：新任务学会了，旧任务还剩多少",
+      "url": "https://blog.csdn.net/weixin_74809706/article/details/172375895",
+      "hot": "18759"
     },
     {
       "rank": 4,
-      "title": "鸿蒙 PC × ArkUI｜microprofile（C/C++ 内核）迁移（一）：需求分析、单文件剖析内核与 NAPI 桥构建",
-      "url": "https://blog.csdn.net/2601_96464376/article/details/172633528",
-      "hot": "12165"
+      "title": "AI Agent 远程开发实战：SSH 断线任务不丢，用 tmux + 端口转发跑通 CLI 与网页调试",
+      "url": "https://blog.csdn.net/2403_86779341/article/details/172696969",
+      "hot": "14424"
     },
     {
       "rank": 5,
-      "title": "AI Agent 远程开发实战：SSH 断线任务不丢，用 tmux + 端口转发跑通 CLI 与网页调试",
-      "url": "https://blog.csdn.net/2403_86779341/article/details/172696969",
-      "hot": "11670"
+      "title": "SpringBoot3 财务产品架构：业务单据层、核算层与凭证层如何分层",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/171994264",
+      "hot": "12034"
     },
     {
       "rank": 6,
-      "title": "云原生成本优化：FinOps 在工程团队的落地",
-      "url": "https://blog.csdn.net/vipxieliang/article/details/172670325",
-      "hot": "11578"
+      "title": "【C++ 大模型接入 SDK 07】ChatSDK 会话内核：模型注册、并发边界和 SQLite 持久化",
+      "url": "https://blog.csdn.net/weixin_64304261/article/details/172677497",
+      "hot": "9819"
     },
     {
       "rank": 7,
-      "title": "三套协议，一个接口：DBeaver 鸿蒙 PC 版的 NAPI 桥",
-      "url": "https://blog.csdn.net/2601_96191042/article/details/172633426",
-      "hot": "11176"
+      "title": "云原生成本优化：FinOps 在工程团队的落地",
+      "url": "https://blog.csdn.net/vipxieliang/article/details/172670325",
+      "hot": "9697"
     },
     {
       "rank": 8,
-      "title": "AI 48小时挖出百个0-day：模型Pickle投毒与防御实战",
-      "url": "https://blog.csdn.net/qq_46987323/article/details/172747799",
-      "hot": "10923"
+      "title": "Linux网络——五种IO模型与非阻塞IO",
+      "url": "https://blog.csdn.net/2501_93697341/article/details/172569679",
+      "hot": "9612"
     },
     {
       "rank": 9,
       "title": "AI数据库到底新在哪，我把“库内“这两个字拆开看了看",
       "url": "https://blog.csdn.net/qq_32682301/article/details/172752771",
-      "hot": "10382"
+      "hot": "9552"
     },
     {
       "rank": 10,
-      "title": "【ScPP】规范精讲[1]：连接建立后，手机先写的那4个字节——扫描参数托管全流程",
-      "url": "https://blog.csdn.net/weixin_37800531/article/details/172747420",
-      "hot": "9841"
+      "title": "Math.random 生成密码Electron有多危险：鸿蒙PC 密码工坊的密码学实现拆解",
+      "url": "https://blog.csdn.net/2302_79499487/article/details/172670232",
+      "hot": "9491"
     }
   ]
 }
