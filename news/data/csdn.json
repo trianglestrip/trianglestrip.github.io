@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-20T23:53:32+00:00",
+  "updated_at": "2026-12-21T02:46:10+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "鸿蒙 PC 适配实录：用 ArkTS 实现 LobeHub 风格的开源本地 AI 对话客户端（HAP + SSE 流式 + 真机验证）",
       "url": "https://blog.csdn.net/weixin_52258054/article/details/172794283",
-      "hot": "25878"
+      "hot": "26975"
     },
     {
       "rank": 2,
       "title": "鸿蒙 PC 开源软件移植实录：CPU Burner 的 HAP 构建与 ArkWeb + Web Worker 适配",
       "url": "https://blog.csdn.net/mrdeam/article/details/172794077",
-      "hot": "20570"
+      "hot": "20434"
     },
     {
       "rank": 3,
       "title": "持续学习：新任务学会了，旧任务还剩多少",
       "url": "https://blog.csdn.net/weixin_74809706/article/details/172375895",
-      "hot": "18759"
+      "hot": "16590"
     },
     {
       "rank": 4,
-      "title": "AI Agent 远程开发实战：SSH 断线任务不丢，用 tmux + 端口转发跑通 CLI 与网页调试",
-      "url": "https://blog.csdn.net/2403_86779341/article/details/172696969",
-      "hot": "14424"
+      "title": "UU远程收费后远控软件哪个好？ToDesk、RustDesk等四条路线成本一次算清",
+      "url": "https://blog.csdn.net/weixin_43151418/article/details/172632616",
+      "hot": "15144"
     },
     {
       "rank": 5,
-      "title": "SpringBoot3 财务产品架构：业务单据层、核算层与凭证层如何分层",
-      "url": "https://blog.csdn.net/zhouzhongyan/article/details/171994264",
-      "hot": "12034"
+      "title": "AI Agent 远程开发实战：SSH 断线任务不丢，用 tmux + 端口转发跑通 CLI 与网页调试",
+      "url": "https://blog.csdn.net/2403_86779341/article/details/172696969",
+      "hot": "14923"
     },
     {
       "rank": 6,
-      "title": "【C++ 大模型接入 SDK 07】ChatSDK 会话内核：模型注册、并发边界和 SQLite 持久化",
-      "url": "https://blog.csdn.net/weixin_64304261/article/details/172677497",
-      "hot": "9819"
+      "title": "【ScPP】规范精讲[1]：连接建立后，手机先写的那4个字节——扫描参数托管全流程",
+      "url": "https://blog.csdn.net/weixin_37800531/article/details/172747420",
+      "hot": "11466"
     },
     {
       "rank": 7,
-      "title": "云原生成本优化：FinOps 在工程团队的落地",
-      "url": "https://blog.csdn.net/vipxieliang/article/details/172670325",
-      "hot": "9697"
+      "title": "SpringBoot3 财务产品架构：业务单据层、核算层与凭证层如何分层",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/171994264",
+      "hot": "11320"
     },
     {
       "rank": 8,
       "title": "Linux网络——五种IO模型与非阻塞IO",
       "url": "https://blog.csdn.net/2501_93697341/article/details/172569679",
-      "hot": "9612"
+      "hot": "11261"
     },
     {
       "rank": 9,
-      "title": "AI数据库到底新在哪，我把“库内“这两个字拆开看了看",
-      "url": "https://blog.csdn.net/qq_32682301/article/details/172752771",
-      "hot": "9552"
+      "title": "Skydive 登陆 Windows：ChatGPT 把「看截图」换成「看直播」，17 倍提速到底改了什么",
+      "url": "https://blog.csdn.net/mss359681091/article/details/172789074",
+      "hot": "11072"
     },
     {
       "rank": 10,
-      "title": "Math.random 生成密码Electron有多危险：鸿蒙PC 密码工坊的密码学实现拆解",
-      "url": "https://blog.csdn.net/2302_79499487/article/details/172670232",
-      "hot": "9491"
+      "title": "AI数据库到底新在哪，我把“库内“这两个字拆开看了看",
+      "url": "https://blog.csdn.net/qq_32682301/article/details/172752771",
+      "hot": "10913"
     }
   ]
 }

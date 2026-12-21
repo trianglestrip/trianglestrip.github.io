@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-20T23:53:37+00:00",
+  "updated_at": "2026-12-21T02:46:17+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,57 +12,57 @@
     },
     {
       "rank": 2,
-      "title": "鸿蒙7.0 碰一碰：从传文字、传图片到传 HTML，把古建详情页递给同行",
-      "url": "https://ost.51cto.com/posts/67089",
-      "hot": "一、想通过碰一碰的方式，将【古建小百科】详情页「完整」传给对方手机想到如果对方没有下载APP，想看某一个恐龙的知识，想着可以通过截图..."
+      "title": "应用与系统的双向契约：HarmonyOS 7 媒体会话与播控中心接入全链路",
+      "url": "https://ost.51cto.com/posts/67150",
+      "hot": "应用与系统的双向契约：HarmonyOS7媒体会话与播控中心接入全链路播控中心背后的那只手先想一个场景。用户戴着蓝牙耳机在通勤路上听歌，手机..."
     },
     {
       "rank": 3,
-      "title": "鸿蒙7.0 智感握姿 · 古建百科底栏跟手，单手翻构件更顺",
-      "url": "https://ost.51cto.com/posts/67080",
-      "hot": "一、先说结论古建小百科（com.zjw.guJianXiaoBaiKe）是ArkTS壳+ArkWeb业务页：屋顶、结构五层、收藏、测验都在rawfileindex.html。底栏也是..."
+      "title": "HarmonyOS 7 TreeViewV2 实战：侧边导航树，控制器建树与监听器释放的完整纪律",
+      "url": "https://ost.51cto.com/posts/67149",
+      "hot": "前言：侧边导航树一个很常见的页面：文件管理器的侧边导航&mdash;&mdash;「我的手机→文档图片下载，文档下再分工作个人」。在26之前，这个树你要自己..."
     },
     {
       "rank": 4,
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将十倍加速",
-      "url": "https://www.51cto.com/article/864372.html",
-      "hot": "AI领域的一切都在持续加速。我们正处于科技界剧烈动荡期的周期，一切都充满不确定性。每周都有巨变发生，一年恍若正常周期的两三年。"
+      "title": "无人在环：让AI智能体自己为机器人搭建Harness，最难精细操作任务登顶，真机零样本部署",
+      "url": "https://www.51cto.com/article/864437.html",
+      "hot": "清华、北大、北航、上交、南开与银河通用提出的 Harness²，把这段开发过程交给了编码智能体。"
     },
     {
       "rank": 5,
-      "title": "突发！Anthropic全面禁止下一代Claude大模型预训练研发",
-      "url": "https://www.51cto.com/article/864367.html",
-      "hot": "以后他们对外出售的，只是砍掉了造模型能力的「限速版」；真正能自我进化的满血模型，只留给自己内部用。在Sam McCandlish原帖底下，不少原本拿Claude训模型的付费开发者已经开始换工具：「太让人失望了，我用AI唯一的用途就是训模型——从今天起，我改用Gemini了。」​"
+      "title": "Zig 特性详解：安全、性能、简洁，如何装进一门语言",
+      "url": "https://www.51cto.com/article/864448.html",
+      "hot": "把Zig 的几块特性连起来看：显式的安全检查、手动内存管理、comptime、无隐藏控制流、C 互操作、内置构建——Zig 的方向很一致，就是把行为的控制权交回给写代码的人。"
     },
     {
       "rank": 6,
-      "title": "终于，Anthropic对编程语言下手了：Rattle，为AI Coding而生",
-      "url": "https://www.51cto.com/article/864357.html",
-      "hot": "Rattle在官方Demo中展示了其在性能和正确性验证上的双重实力。首先是一个经过形式化验证的zlib压缩库。Anthropic用Rattle编写了三种不同的实现，并通过数学证明验证了它们均符合一份约500行的规范，连内联的AVX-512汇编代码也被纳入了验证范围。"
+      "title": "马斯克600亿美元买下Cursor，程序员却转身投奔Claude",
+      "url": "https://www.51cto.com/article/864434.html",
+      "hot": "就在今天，一组来自工程数据分析公司Jellyfish的最新数据曝光。今年8月，Grok在Cursor中的使用份额一度冲到了39%，到了11月只剩下19%。"
     },
     {
       "rank": 7,
-      "title": "刚刚，谷歌最新Gemini突袭上线！反重力还能用中文了",
-      "url": "https://www.51cto.com/article/864353.html",
-      "hot": "就在刚刚，谷歌发布了全新模型Gemini Helium！上一代Hydrogen上线才36天就被换下，这次谷歌连名字后面的版本号「4」也省掉了。"
+      "title": "刚刚,「大睡理论」火到硅谷！CC之父提出技术通缩: 别卷了, 都去睡觉吧",
+      "url": "https://www.51cto.com/article/864415.html",
+      "hot": "Claude Code之父Boris Cherny和「义父」Tibo，都不约而同被「大睡理论」这股风刮到了。"
     },
     {
       "rank": 8,
-      "title": "手工编程已死！Stack OverflowCEO：新软件越来越好做，程序员却没那么容易甩掉旧系统",
-      "url": "https://www.51cto.com/article/864348.html",
-      "hot": "AI越来越多地接过这部分工作。用户可以直接描述需求，让Agent，也就是能调用工具、连续执行任务的AI助手，生成代码并继续修改。曾经要由人搜索、理解、敲出来的实现，越来越容易直接获得。"
+      "title": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
+      "url": "https://www.51cto.com/article/864414.html",
+      "hot": "Anthropic 联合创始人 Sam McCandlish 发文宣布，下一代 Opus 模型上线后，将开始拦截用户利用该模型开展大语言模型预训练研究的请求。"
     },
     {
       "rank": 9,
-      "title": "网站性能优化实战：从前端到架构的十个硬核手段",
-      "url": "https://www.51cto.com/article/864310.html",
-      "hot": "下面这 10 个手段，我按一次请求走过的链路排——从浏览器里的一张图，到网络传输、CDN 边缘、接入层、服务端、数据库，最后是持续治理。每个都写清「解决什么问题、怎么做、什么时候别做、优化完看哪个指标」。"
+      "title": "答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境",
+      "url": "https://www.51cto.com/article/864413.html",
+      "hot": "来自香港大学、京东探索研究院等机构的研究人员提出了 ROAM-Bench：让智能体在室内环境中自主探索，并通过独立的证据核验，同时检查它的回答、观察和行动。"
     },
     {
       "rank": 10,
-      "title": "MICCAI 2026｜EPI-GUIDE：以临床指南为依据，构建面向癫痫综合管理的混合多智能体框架",
-      "url": "https://www.51cto.com/article/864309.html",
-      "hot": "莫纳什大学、皇家墨尔本理工大学和斯威本科技大学的研究团队在 MICCAI 2026 上提出了 EPI-GUIDE。它让专科智能体解读病历、磁共振和脑电图，同时把监督分类器给出的类别概率交给同一个协调器。"
+      "title": "NeurIPS 2026｜不再一刀切压缩思维链：用熵定位思维转折点，AES让DeepSeek-R1蒸馏模型输出减半且更准",
+      "url": "https://www.51cto.com/article/864412.html",
+      "hot": "在 NeurIPS 2026 录用论文中，哈尔滨工业大学（深圳）SMULL 实验室提出了 Adaptive Entropy-Sparing（AES）。"
     }
   ]
 }
