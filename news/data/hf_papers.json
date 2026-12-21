@@ -1,32 +1,32 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-21T09:44:12+00:00",
+  "updated_at": "2026-12-21T19:28:33+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "GNM Head: A Generative aNthropometric Model of the human head",
       "url": "https://huggingface.co/papers/2607.23687",
-      "hot": "8"
+      "hot": "9"
     },
     {
       "rank": 2,
       "title": "Harness^2: Recursive Agent Harnessing for an Open World",
       "url": "https://huggingface.co/papers/2610.14224",
-      "hot": "83"
+      "hot": "84"
     },
     {
       "rank": 3,
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "hot": "282"
-    },
-    {
-      "rank": 4,
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "url": "https://huggingface.co/papers/2612.02442",
       "hot": "117"
+    },
+    {
+      "rank": 4,
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "hot": "284"
     },
     {
       "rank": 5,
@@ -36,9 +36,9 @@
     },
     {
       "rank": 6,
-      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "url": "https://huggingface.co/papers/2508.02739",
-      "hot": "67"
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "url": "https://huggingface.co/papers/2612.05429",
+      "hot": "185"
     },
     {
       "rank": 7,
@@ -48,21 +48,21 @@
     },
     {
       "rank": 8,
+      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "url": "https://huggingface.co/papers/2508.02739",
+      "hot": "67"
+    },
+    {
+      "rank": 9,
       "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
       "url": "https://huggingface.co/papers/2612.24780",
       "hot": "10"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
       "url": "https://huggingface.co/papers/2412.20138",
       "hot": "177"
-    },
-    {
-      "rank": 10,
-      "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
-      "url": "https://huggingface.co/papers/2607.26056",
-      "hot": "17"
     }
   ]
 }

@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-21T09:44:02+00:00",
+  "updated_at": "2026-12-21T19:28:16+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Formal Methods Theater",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "hot": "56"
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "hot": "185"
     },
     {
       "rank": 2,
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "hot": "200"
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "hot": "367"
     },
     {
       "rank": 3,
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "hot": "574"
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "hot": "95"
     },
     {
       "rank": 4,
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "hot": "462"
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "hot": "20"
     },
     {
       "rank": 5,
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "hot": "295"
+      "title": "Claude sabotaged latest Strata 0.2.35 release",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "hot": "117"
     },
     {
       "rank": 6,
-      "title": "It took me 13 years to build a successor to Excel VBA",
-      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-      "hot": "100"
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hot": "176"
     },
     {
       "rank": 7,
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "hot": "72"
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "hot": "161"
     },
     {
       "rank": 8,
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "hot": "113"
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "hot": "260"
     },
     {
       "rank": 9,
-      "title": "Rocq4All: A certified kernel for Lean and Rocq",
-      "url": "https://galilei.com/research/who-specs-the-provers/",
-      "hot": "33"
+      "title": "The Anti-Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "hot": "169"
     },
     {
       "rank": 10,
-      "title": "The rise and fall of hallucinated citations",
-      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
-      "hot": "64"
+      "title": "Darktable 5.8.0",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "hot": "183"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "source": "douban_movie",
   "title": "豆瓣电影",
-  "updated_at": "2026-12-21T09:43:42+00:00",
+  "updated_at": "2026-12-21T19:27:52+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -30,15 +30,15 @@
     },
     {
       "rank": 5,
-      "title": "泥面人",
-      "url": "https://movie.douban.com/subject/37154591/",
-      "hot": "评分 7.5"
-    },
-    {
-      "rank": 6,
       "title": "以他人之名",
       "url": "https://movie.douban.com/subject/37854570/",
       "hot": "评分 8.5"
+    },
+    {
+      "rank": 6,
+      "title": "泥面人",
+      "url": "https://movie.douban.com/subject/37154591/",
+      "hot": "评分 7.5"
     },
     {
       "rank": 7,
