@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-21T19:28:15+00:00",
+  "updated_at": "2026-12-22T01:43:45+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -12,57 +12,57 @@
     },
     {
       "rank": 2,
-      "title": "HarmonyOS 7 Core File Kit 透明沉浸光感实验台：把文件放进一片光里",
-      "url": "https://ost.51cto.com/posts/67290",
-      "hot": "光栈LUMEN&middot;包名​​com.onefan.castlight​​​&middot;HarmonyOS7（API26）&middot;HUAWEIMate60Pro（ALNAL80，​​OpenHarmony7.0.0.130​​）实测Co..."
+      "title": "揭秘！验证黎曼猜想Lean4证明排名第一，他只靠228K文档",
+      "url": "https://www.51cto.com/article/864515.html",
+      "hot": "Github上ID名为alkor2000的北京大学人工智能应用与创新实验室技术带头人刘晋实，目前已在由Anthropic数学家Levent Alpöge提出的黎曼猜想Lean 4证明的验证和整理中拿到了贡献者排名世界第一的成绩，其目标依然是要得到一个人类可读版。"
     },
     {
       "rank": 3,
-      "title": "把右边的釉色调亮，左边还原样吗？鸿蒙 7 的 3DGS 双窗曝光对照",
-      "url": "https://ost.51cto.com/posts/67262",
-      "hot": "源码与README&middot;​​釉色曝光对照完整工程​​验收便签同一块蓝釉浮雕同时打开两份。先把右边抬亮，左边给我做参照。再压暗左边，右边保留刚..."
+      "title": "康奈尔博士亲测Claude「拖后腿」：代码比原版快几倍，改到超时还没交",
+      "url": "https://www.51cto.com/article/864512.html",
+      "hot": "当AI开始参与研发下一代AI，结果「做没做对」只是第一道验收，另一个要盯住的是过程。"
     },
     {
       "rank": 4,
-      "title": "无人在环：让AI智能体自己为机器人搭建Harness，最难精细操作任务登顶，真机零样本部署",
-      "url": "https://www.51cto.com/article/864437.html",
-      "hot": "清华、北大、北航、上交、南开与银河通用提出的 Harness²，把这段开发过程交给了编码智能体。"
+      "title": "同一个订单接口，老板看全部、经理看部门、员工看自己，Springboot 怎么实现？",
+      "url": "https://www.51cto.com/article/864510.html",
+      "hot": "如果业务要求跟随人员转移，应当走明确的订单归属变更流程，同时重新检查可见范围。部门负责人被调走时，也要及时撤销旧的部门授权。把这些业务规则问清楚，后面的接口才不用各自猜谁能够看到什么。"
     },
     {
       "rank": 5,
-      "title": "Zig 特性详解：安全、性能、简洁，如何装进一门语言",
-      "url": "https://www.51cto.com/article/864448.html",
-      "hot": "把Zig 的几块特性连起来看：显式的安全检查、手动内存管理、comptime、无隐藏控制流、C 互操作、内置构建——Zig 的方向很一致，就是把行为的控制权交回给写代码的人。"
+      "title": "MySQL 数据库锁怎么加：行锁与表锁、记录锁、间隙锁、临键锁与死锁案例",
+      "url": "https://www.51cto.com/article/864509.html",
+      "hot": "这一篇讲的是面试中的重难点问题，也就是锁。锁与索引的关系十分密切，锁是借助索引来实现的。锁的种类很多，乐观锁和悲观锁、行锁和表锁、共享锁和排他锁、意向锁，再加上记录锁、间隙锁和临键锁。你要能分辨每一种锁的适用场景，分析一条 SQL 到底会加什么锁。"
     },
     {
       "rank": 6,
-      "title": "马斯克600亿美元买下Cursor，程序员却转身投奔Claude",
-      "url": "https://www.51cto.com/article/864434.html",
-      "hot": "就在今天，一组来自工程数据分析公司Jellyfish的最新数据曝光。今年8月，Grok在Cursor中的使用份额一度冲到了39%，到了11月只剩下19%。"
+      "title": "别再在 Controller 里写 try-catch 了！ASP.NET Core 全局异常处理终极指南",
+      "url": "https://www.51cto.com/article/864508.html",
+      "hot": "处理器返回 ​​true​​ 就必须把响应写完。只返回 ​​true​​ 不写状态码和响应体，实测客户端收到 500 加空响应体，没有任何错误结构。这不是\"意外的 404\"，而是一个更难排查的空 500：服务端日志显示异常已被处理，客户端却拿不到 ​​title​​、​​detail​​、​​traceId​​ 中的任何一个。"
     },
     {
       "rank": 7,
-      "title": "刚刚,「大睡理论」火到硅谷！CC之父提出技术通缩: 别卷了, 都去睡觉吧",
-      "url": "https://www.51cto.com/article/864415.html",
-      "hot": "Claude Code之父Boris Cherny和「义父」Tibo，都不约而同被「大睡理论」这股风刮到了。"
+      "title": "突发！新王 Claude Opus 5.6 登场，八比零横扫 GPT-6.3 Astra",
+      "url": "https://www.51cto.com/article/864507.html",
+      "hot": "两款新模型均对生物学、网络安全、大语言模型预训练和密码学领域的特定请求设置了严格限制，部分请求会被转交给较早版本的模型处理。"
     },
     {
       "rank": 8,
-      "title": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
-      "url": "https://www.51cto.com/article/864414.html",
-      "hot": "Anthropic 联合创始人 Sam McCandlish 发文宣布，下一代 Opus 模型上线后，将开始拦截用户利用该模型开展大语言模型预训练研究的请求。"
+      "title": "突发，OpenAI绝密新模型GPT-Ada曝光！奥特曼：强大到可怕",
+      "url": "https://www.51cto.com/article/864506.html",
+      "hot": "刚刚，OpenAI未公开新模型GPT-Ada曝光！OpenAI宣布，全新前沿模型计划「OpenAI Voyager」正式公布，而该计划的首个王牌模型，就是GPT-Ada。"
     },
     {
       "rank": 9,
-      "title": "答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境",
-      "url": "https://www.51cto.com/article/864413.html",
-      "hot": "来自香港大学、京东探索研究院等机构的研究人员提出了 ROAM-Bench：让智能体在室内环境中自主探索，并通过独立的证据核验，同时检查它的回答、观察和行动。"
+      "title": "家用电脑部署大模型，4060显卡选7B还是14B？别选错了！",
+      "url": "https://www.51cto.com/article/864505.html",
+      "hot": "对于普通开发者而言，一个响应迅速、回答准确、能够稳定完成任务的8B模型，可能比一个运行缓慢的32B模型更加实用。​"
     },
     {
       "rank": 10,
-      "title": "NeurIPS 2026｜不再一刀切压缩思维链：用熵定位思维转折点，AES让DeepSeek-R1蒸馏模型输出减半且更准",
-      "url": "https://www.51cto.com/article/864412.html",
-      "hot": "在 NeurIPS 2026 录用论文中，哈尔滨工业大学（深圳）SMULL 实验室提出了 Adaptive Entropy-Sparing（AES）。"
+      "title": "AI成本失控倒逼FinOps升级，CIO迎来新考验",
+      "url": "https://www.51cto.com/article/864504.html",
+      "hot": "AI应用越普及，企业账单越惊人！从Token消耗、GPU算力到AI智能体自主运行，成本失控正倒逼FinOps加速升级。"
     }
   ]
 }
