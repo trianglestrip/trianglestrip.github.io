@@ -1,7 +1,7 @@
 {
   "source": "douban_movie",
   "title": "豆瓣电影",
-  "updated_at": "2026-12-22T15:29:57+00:00",
+  "updated_at": "2026-12-22T20:58:43+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -32,7 +32,7 @@
       "rank": 5,
       "title": "以他人之名",
       "url": "https://movie.douban.com/subject/37854570/",
-      "hot": "评分 8.5"
+      "hot": "评分 8.4"
     },
     {
       "rank": 6,
@@ -60,9 +60,9 @@
     },
     {
       "rank": 10,
-      "title": "疾风劲草",
-      "url": "https://movie.douban.com/subject/37463990/",
-      "hot": "评分 6.6"
+      "title": "可能的爱",
+      "url": "https://movie.douban.com/subject/36847425/",
+      "hot": "评分 8.6"
     }
   ]
 }
