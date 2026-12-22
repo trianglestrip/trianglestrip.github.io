@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-22T01:44:00+00:00",
+  "updated_at": "2026-12-22T07:58:30+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -18,27 +18,27 @@
     },
     {
       "rank": 3,
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "hot": "284"
-    },
-    {
-      "rank": 4,
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "url": "https://huggingface.co/papers/2612.02442",
       "hot": "117"
     },
     {
+      "rank": 4,
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "hot": "286"
+    },
+    {
       "rank": 5,
       "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "url": "https://huggingface.co/papers/2612.29558",
-      "hot": "6"
+      "hot": "7"
     },
     {
       "rank": 6,
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "url": "https://huggingface.co/papers/2612.15631",
-      "hot": "97"
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://huggingface.co/papers/2612.27220",
+      "hot": "18"
     },
     {
       "rank": 7,
@@ -48,9 +48,9 @@
     },
     {
       "rank": 8,
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "hot": "18"
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://huggingface.co/papers/2612.15631",
+      "hot": "97"
     },
     {
       "rank": 9,

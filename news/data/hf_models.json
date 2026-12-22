@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-22T01:44:00+00:00",
+  "updated_at": "2026-12-22T07:58:30+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "hot": "2228"
+      "hot": "2273"
     },
     {
       "rank": 2,
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "hot": "4544"
+      "hot": "4586"
     },
     {
       "rank": 3,
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "1327"
+      "hot": "1370"
     },
     {
       "rank": 4,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "11115"
+      "hot": "11150"
     },
     {
       "rank": 5,
       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "hot": "820"
+      "hot": "829"
     },
     {
       "rank": 6,
       "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "hot": "736"
+      "hot": "765"
     },
     {
       "rank": 7,
       "title": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
-      "hot": "772"
+      "hot": "790"
     },
     {
       "rank": 8,
       "title": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "hot": "741"
+      "hot": "760"
     },
     {
       "rank": 9,
       "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "hot": "638"
+      "hot": "667"
     },
     {
       "rank": 10,
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "hot": "4625"
+      "hot": "4650"
     }
   ]
 }

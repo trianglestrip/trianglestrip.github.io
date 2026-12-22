@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-22T01:43:45+00:00",
+  "updated_at": "2026-12-22T07:58:14+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "大模型之外，AI Agent 如何靠检索落地？从向量搜索、重排序到实时数据",
+      "url": "https://www.51cto.com/article/864594.html",
+      "hot": "从向量搜索、自动嵌入到重排序，再到智能体与实时运营数据的连接，检索贯穿了 AI 应用的完整执行链路。让每一次检索尽可能命中相关信息，让智能体基于正确的数据运行，才能帮助企业在真实关键业务场景中构建更加稳定的 AI 应用。"
+    },
+    {
+      "rank": 2,
       "title": "RAG 检索如何兼顾精度、实时性与成本？拆解 MongoDB Atlas 四项上下文检索新能力",
       "url": "https://www.51cto.com/article/864197.html",
       "hot": "MongoDB Atlas 此次发布的上下文检索能力，主要围绕四条路径展开：通过自动嵌入保持业务数据与向量索引同步，通过统一 API 提供嵌入与重排模型，通过 voyage-code-4 改善代码检索，并将向量搜索扩展至流式数据。"
     },
     {
-      "rank": 2,
-      "title": "揭秘！验证黎曼猜想Lean4证明排名第一，他只靠228K文档",
-      "url": "https://www.51cto.com/article/864515.html",
-      "hot": "Github上ID名为alkor2000的北京大学人工智能应用与创新实验室技术带头人刘晋实，目前已在由Anthropic数学家Levent Alpöge提出的黎曼猜想Lean 4证明的验证和整理中拿到了贡献者排名世界第一的成绩，其目标依然是要得到一个人类可读版。"
-    },
-    {
       "rank": 3,
-      "title": "康奈尔博士亲测Claude「拖后腿」：代码比原版快几倍，改到超时还没交",
-      "url": "https://www.51cto.com/article/864512.html",
-      "hot": "当AI开始参与研发下一代AI，结果「做没做对」只是第一道验收，另一个要盯住的是过程。"
+      "title": "空间渲染前已经限幅，为什么鸿蒙 7 平板交出的右声道还会越界",
+      "url": "https://ost.51cto.com/posts/67411",
+      "hot": "源码与README&middot;​​峰值监视器完整工程​​给这个小工具写验收条件时，我最先写下的是一句很容易签字的话。交给下一步的单个十六位采样，绝..."
     },
     {
       "rank": 4,
-      "title": "同一个订单接口，老板看全部、经理看部门、员工看自己，Springboot 怎么实现？",
-      "url": "https://www.51cto.com/article/864510.html",
-      "hot": "如果业务要求跟随人员转移，应当走明确的订单归属变更流程，同时重新检查可见范围。部门负责人被调走时，也要及时撤销旧的部门授权。把这些业务规则问清楚，后面的接口才不用各自猜谁能够看到什么。"
+      "title": "【HarmonyOS 7】元素拖拽交换偶发bug：嵌套滚动里的手势仲裁账",
+      "url": "https://ost.51cto.com/posts/67251",
+      "hot": "元素拖拽交换偶发bug：嵌套滚动里的手势仲裁账版本基线：LongPressGesture、PanGesture、GestureGroup自API7起支持；onGestureRecognizerJu..."
     },
     {
       "rank": 5,
-      "title": "MySQL 数据库锁怎么加：行锁与表锁、记录锁、间隙锁、临键锁与死锁案例",
-      "url": "https://www.51cto.com/article/864509.html",
-      "hot": "这一篇讲的是面试中的重难点问题，也就是锁。锁与索引的关系十分密切，锁是借助索引来实现的。锁的种类很多，乐观锁和悲观锁、行锁和表锁、共享锁和排他锁、意向锁，再加上记录锁、间隙锁和临键锁。你要能分辨每一种锁的适用场景，分析一条 SQL 到底会加什么锁。"
+      "title": "登顶WorldOracle双榜！EtherWM跑通33B分钟级世界模型",
+      "url": "https://www.51cto.com/article/864565.html",
+      "hot": "团队从 DROID 和 AgiBot 各选出 100 条测试轨迹，让模型从一张初始画面出发，按给定的动作轨迹连续推演 110 秒，中途不再用真实画面纠偏。"
     },
     {
       "rank": 6,
-      "title": "别再在 Controller 里写 try-catch 了！ASP.NET Core 全局异常处理终极指南",
-      "url": "https://www.51cto.com/article/864508.html",
-      "hot": "处理器返回 ​​true​​ 就必须把响应写完。只返回 ​​true​​ 不写状态码和响应体，实测客户端收到 500 加空响应体，没有任何错误结构。这不是\"意外的 404\"，而是一个更难排查的空 500：服务端日志显示异常已被处理，客户端却拿不到 ​​title​​、​​detail​​、​​traceId​​ 中的任何一个。"
+      "title": "前沿交汇｜AI Agent 迎战量子真机！惨败",
+      "url": "https://www.51cto.com/article/864557.html",
+      "hot": "由 Theseus Lab 进化纪元、TAIYI Quantum 太一量生、Quspect 量观知元、上海交通大学、清华大学联合推出，用真实量子硬件的原始测量数据出题（360,700 次 shots）、以物理与代数关系判分，零大模型阅卷。"
     },
     {
       "rank": 7,
-      "title": "突发！新王 Claude Opus 5.6 登场，八比零横扫 GPT-6.3 Astra",
-      "url": "https://www.51cto.com/article/864507.html",
-      "hot": "两款新模型均对生物学、网络安全、大语言模型预训练和密码学领域的特定请求设置了严格限制，部分请求会被转交给较早版本的模型处理。"
+      "title": "2026年 AI Coding最佳实践",
+      "url": "https://www.51cto.com/article/864556.html",
+      "hot": "从最开始的 GitHub Copilot 代码补全，到 Cursor、Claude Code，再到 Codex 这类能够自主执行任务的 Coding Agent，AI 已经不只是帮我们写几行代码了。"
     },
     {
       "rank": 8,
-      "title": "突发，OpenAI绝密新模型GPT-Ada曝光！奥特曼：强大到可怕",
-      "url": "https://www.51cto.com/article/864506.html",
-      "hot": "刚刚，OpenAI未公开新模型GPT-Ada曝光！OpenAI宣布，全新前沿模型计划「OpenAI Voyager」正式公布，而该计划的首个王牌模型，就是GPT-Ada。"
+      "title": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
+      "url": "https://www.51cto.com/article/864554.html",
+      "hot": "近日，香港大学 MMLab 与 Meta 的研究团队发布了统一多模态模型 Fuxi。"
     },
     {
       "rank": 9,
-      "title": "家用电脑部署大模型，4060显卡选7B还是14B？别选错了！",
-      "url": "https://www.51cto.com/article/864505.html",
-      "hot": "对于普通开发者而言，一个响应迅速、回答准确、能够稳定完成任务的8B模型，可能比一个运行缓慢的32B模型更加实用。​"
+      "title": "日处理超100万亿Token！DeepSeek揭秘为何用6000块SSD做缓存",
+      "url": "https://www.51cto.com/article/864553.html",
+      "hot": "作为一个专门为应对 AI 训练和推理工作负载挑战而设计的高性能分布式文件系统，面向 AI Infra 领域，3FS 充分利用现代固态硬盘（SSD）和远程直接内存访问（RDMA）网络，提供共享存储层，简化分布式应用的开发。"
     },
     {
       "rank": 10,
-      "title": "AI成本失控倒逼FinOps升级，CIO迎来新考验",
-      "url": "https://www.51cto.com/article/864504.html",
-      "hot": "AI应用越普及，企业账单越惊人！从Token消耗、GPU算力到AI智能体自主运行，成本失控正倒逼FinOps加速升级。"
+      "title": "T-RO | Haptic SLAM：让机器人在操作中感知世界，统一触觉感知、规划与控制",
+      "url": "https://www.51cto.com/article/864551.html",
+      "hot": "来自南洋理工大学和帝国理工学院的研究团队提出了一个以 Haptic SLAM 为核心的自主操作框架。"
     }
   ]
 }
