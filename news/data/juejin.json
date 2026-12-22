@@ -1,68 +1,68 @@
 {
   "source": "juejin",
   "title": "稀土掘金",
-  "updated_at": "2026-12-22T07:57:59+00:00",
+  "updated_at": "2026-12-22T15:30:15+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
-      "url": "https://juejin.cn/post/7720563847578861606",
-      "hot": "2016"
+      "title": "2027 年，AI 将加速十倍",
+      "url": "https://juejin.cn/post/7721267154368282664",
+      "hot": "621"
     },
     {
       "rank": 2,
-      "title": "为什么越来越多人用Orca？",
-      "url": "https://juejin.cn/post/7720915913462366218",
-      "hot": "1305"
+      "title": "Flutter 官方要把 Android 和 iOS 也做成可插拔平台了，这对鸿蒙意味着什么？",
+      "url": "https://juejin.cn/post/7721175831317970995",
+      "hot": "612"
     },
     {
       "rank": 3,
-      "title": "Flutter 官方要把 Android 和 iOS 也做成可插拔平台了，这对鸿蒙意味着什么？",
-      "url": "https://juejin.cn/post/7721175831317970995",
-      "hot": "522"
+      "title": "设计师发来的 5MB 大图，前端 30 秒压到 159KB",
+      "url": "https://juejin.cn/post/7721386713448972330",
+      "hot": "477"
     },
     {
       "rank": 4,
-      "title": "2026俊劫年总：跳槽、买房、养孩子、转全栈",
-      "url": "https://juejin.cn/post/7721649524662304831",
-      "hot": "513"
-    },
-    {
-      "rank": 5,
-      "title": "2027 年，AI 将加速十倍",
-      "url": "https://juejin.cn/post/7721267154368282664",
-      "hot": "450"
-    },
-    {
-      "rank": 6,
-      "title": "设计师发来的 5MB 大图，前端 30 秒压到 159KB",
-      "url": "https://juejin.cn/post/7721386713448972330",
-      "hot": "405"
-    },
-    {
-      "rank": 7,
-      "title": "三年同事，一场离别，以及一份小小的礼物",
-      "url": "https://juejin.cn/post/7721565747106316323",
+      "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
+      "url": "https://juejin.cn/post/7720948298132504614",
       "hot": "378"
     },
     {
-      "rank": 8,
-      "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
-      "url": "https://juejin.cn/post/7720948298132504614",
-      "hot": "324"
-    },
-    {
-      "rank": 9,
-      "title": "Bun 1.5 发布：TypeScript 能编译成原生程序，启动快 4.7 倍",
-      "url": "https://juejin.cn/post/7720607429013454886",
+      "rank": 5,
+      "title": "流式 Hash 与普通 Hash：有什么区别，前端如何处理？",
+      "url": "https://juejin.cn/post/7720699515728412706",
       "hot": "297"
     },
     {
+      "rank": 6,
+      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
+      "url": "https://juejin.cn/post/7721301601008992266",
+      "hot": "243"
+    },
+    {
+      "rank": 7,
+      "title": "Dart 4 破坏性变更清单与迁移指南",
+      "url": "https://juejin.cn/post/7721019134922653711",
+      "hot": "243"
+    },
+    {
+      "rank": 8,
+      "title": "Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token",
+      "url": "https://juejin.cn/post/7721649901454000164",
+      "hot": "234"
+    },
+    {
+      "rank": 9,
+      "title": "AI 工程师面试的 30 个核心概念：一条从 token 到生产的链路",
+      "url": "https://juejin.cn/post/7720858163885424703",
+      "hot": "216"
+    },
+    {
       "rank": 10,
-      "title": "Gemini agent 免费了，值得用吗？四个国家能用、15 个任务同时跑，我把免费档的边界翻了一遍",
-      "url": "https://juejin.cn/post/7720594378990141466",
-      "hot": "279"
+      "title": "AI 时代，前端怎么转型大前端？聊聊我上手 iOS 和 Android 的经历",
+      "url": "https://juejin.cn/post/7720699515729133602",
+      "hot": "207"
     }
   ]
 }
