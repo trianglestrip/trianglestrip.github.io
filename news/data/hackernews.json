@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-23T14:32:37+00:00",
+  "updated_at": "2026-12-23T20:07:24+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Undocumented Hacker News Features",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "hot": "104"
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "hot": "516"
     },
     {
       "rank": 2,
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "hot": "895"
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hot": "148"
     },
     {
       "rank": 3,
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "hot": "34"
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "hot": "191"
     },
     {
       "rank": 4,
-      "title": "The Great AI Freakout Is Coming",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "hot": "35"
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "hot": "17"
     },
     {
       "rank": 5,
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "hot": "280"
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "hot": "264"
     },
     {
       "rank": 6,
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "hot": "25"
+      "title": "What happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "hot": "52"
     },
     {
       "rank": 7,
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "hot": "274"
+      "title": "Inference Engineering for Decision Models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "hot": "58"
     },
     {
       "rank": 8,
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "hot": "279"
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "hot": "69"
     },
     {
       "rank": 9,
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "hot": "30"
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "url": "https://github.com/manurueda/dardo",
+      "hot": "23"
     },
     {
       "rank": 10,
-      "title": "Baldur's Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "hot": "191"
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "hot": "423"
     }
   ]
 }
