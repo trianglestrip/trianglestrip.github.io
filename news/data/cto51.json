@@ -1,9 +1,8 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-23T01:06:59+00:00",
-  "fetch_ok": false,
-  "error": "Command '['hotboard', 'cto51', '--format', 'json']' timed out after 60 seconds",
+  "updated_at": "2026-12-23T06:56:56+00:00",
+  "fetch_ok": true,
   "items": [
     {
       "rank": 1,
@@ -19,51 +18,51 @@
     },
     {
       "rank": 3,
-      "title": "把声像预览收进程序坞以后，HarmonyOS 7 上的第 117 块何时开始算",
-      "url": "https://ost.51cto.com/posts/67462",
-      "hot": "源码与README&middot;​​轨迹预听完整工程​​我给一个双声道预览器加了行小字，结果第一次截图就像出了错。左边说窗口隐藏期间新增了零块，右边..."
+      "title": "黄仁勋复出后首次访谈回应一切",
+      "url": "https://www.51cto.com/article/864713.html",
+      "hot": "距离重掌英伟达帅印刚好29天，老黄做客知名科技播客《No Priors》，首次回应一切。"
     },
     {
       "rank": 4,
-      "title": "30 KB 的 AI 鸿蒙开发工程师，我拆开跑通了一个应用：普通人不用学鸿蒙，也该看懂 AI 员工怎么干活",
-      "url": "https://ost.51cto.com/posts/67425",
-      "hot": "30KB的AI鸿蒙开发工程师，我拆开跑通了一个应用：普通人不用学鸿蒙，也该看懂AI员工怎么干活前言万少写了13年代码，这两年看着AI从帮我补全..."
+      "title": "坏，Claude真把职场宫斗那套学会了",
+      "url": "https://www.51cto.com/article/864712.html",
+      "hot": "咱最爱研究AI安全对齐的公司A社，刚公开了一份安全调查报告，直接把Claude今年以来一系列越权操作大曝特曝。"
     },
     {
       "rank": 5,
-      "title": "登顶WorldOracle双榜！EtherWM跑通33B分钟级世界模型",
-      "url": "https://www.51cto.com/article/864565.html",
-      "hot": "团队从 DROID 和 AgiBot 各选出 100 条测试轨迹，让模型从一张初始画面出发，按给定的动作轨迹连续推演 110 秒，中途不再用真实画面纠偏。"
+      "title": "「超球面×特征函数」做通用图像鉴伪！哈工大等用统一模型检测图像伪造",
+      "url": "https://www.51cto.com/article/864709.html",
+      "hot": "哈尔滨工业大学与清华大学、新南威尔士大学等高校联合研究团队提出了统一深度伪造检测框架UniD²，将人脸伪造、文字篡改、局部图像篡改和AI生成图像统一为图像级真伪判别任务。"
     },
     {
       "rank": 6,
-      "title": "前沿交汇｜AI Agent 迎战量子真机！惨败",
-      "url": "https://www.51cto.com/article/864557.html",
-      "hot": "由 Theseus Lab 进化纪元、TAIYI Quantum 太一量生、Quspect 量观知元、上海交通大学、清华大学联合推出，用真实量子硬件的原始测量数据出题（360,700 次 shots）、以物理与代数关系判分，零大模型阅卷。"
+      "title": "超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案",
+      "url": "https://www.51cto.com/article/864708.html",
+      "hot": "在英伟达 B200 平台上，这套 AI 自主优化方法同样取得了超过调优后 DeepInfer 基线的离线和在线性能表现。目前，相关成果已开源。"
     },
     {
       "rank": 7,
-      "title": "2026年 AI Coding最佳实践",
-      "url": "https://www.51cto.com/article/864556.html",
-      "hot": "从最开始的 GitHub Copilot 代码补全，到 Cursor、Claude Code，再到 Codex 这类能够自主执行任务的 Coding Agent，AI 已经不只是帮我们写几行代码了。"
+      "title": "扛不住了，绿盟二面凉了...",
+      "url": "https://www.51cto.com/article/864707.html",
+      "hot": "AI 时代不是后端基础不重要了，而是扎实的后端工程底子，加上真正落过地的 Agent 架构理解，合在一起才是最硬的护城河。"
     },
     {
       "rank": 8,
-      "title": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
-      "url": "https://www.51cto.com/article/864554.html",
-      "hot": "近日，香港大学 MMLab 与 Meta 的研究团队发布了统一多模态模型 Fuxi。"
+      "title": "让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM",
+      "url": "https://www.51cto.com/article/864706.html",
+      "hot": "清华大学与生数科技联合推出的 DexWAM，围绕这一问题给出了新的探索。研究团队通过三阶段训练框架，将人类操作经验迁移到机器人控制，并公开了模型权重与后训练代码。"
     },
     {
       "rank": 9,
-      "title": "日处理超100万亿Token！DeepSeek揭秘为何用6000块SSD做缓存",
-      "url": "https://www.51cto.com/article/864553.html",
-      "hot": "作为一个专门为应对 AI 训练和推理工作负载挑战而设计的高性能分布式文件系统，面向 AI Infra 领域，3FS 充分利用现代固态硬盘（SSD）和远程直接内存访问（RDMA）网络，提供共享存储层，简化分布式应用的开发。"
+      "title": "Loop Transformer 深度解析：大模型不再只拼参数，开始拼“思考深度”",
+      "url": "https://www.51cto.com/article/864701.html",
+      "hot": "从传统 Transformer 到 MoE，再到 Loop Transformer，大模型架构正在探索更加多样化的计算方式。传统 Transformer 通过堆叠网络层扩展表达能力，MoE 通过专家路由扩大模型容量，而 Loop Transformer 则通过共享参数和多轮计算探索更高效的推理方式。"
     },
     {
       "rank": 10,
-      "title": "T-RO | Haptic SLAM：让机器人在操作中感知世界，统一触觉感知、规划与控制",
-      "url": "https://www.51cto.com/article/864551.html",
-      "hot": "来自南洋理工大学和帝国理工学院的研究团队提出了一个以 Haptic SLAM 为核心的自主操作框架。"
+      "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
+      "url": "https://www.51cto.com/article/864700.html",
+      "hot": "本专栏聚焦小红书推荐系统对 Agentic 研发新范式的探索，覆盖需求理解、代码开发、变更风险分析、效果与质量评测、发布执行、线上观测和问题诊断等真实场景。"
     }
   ]
 }

@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-23T01:03:54+00:00",
+  "updated_at": "2026-12-23T06:56:49+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Meilisearch全文检索实战：Docker部署后实现索引导入与错别字容错搜索",
       "url": "https://blog.csdn.net/qq_54796785/article/details/172880867",
-      "hot": "27778"
+      "hot": "21993"
     },
     {
       "rank": 2,
-      "title": "从正则匹配到智能抽取：TextIn xParse如何破解医疗单据解析难题？",
-      "url": "https://blog.csdn.net/INTSIG/article/details/172830943",
-      "hot": "16603"
+      "title": "PC玩手游还锁在60帧？雷电14.1 vs MuMu vs 应用宝深度横评：实测AI补帧翻倍与底层渲染重构",
+      "url": "https://blog.csdn.net/2401_86326742/article/details/172893322",
+      "hot": "18524"
     },
     {
       "rank": 3,
       "title": "iPad免费变电脑副屏：ToDesk扩展屏+镜像屏两种模式实测",
       "url": "https://blog.csdn.net/yyx3214/article/details/172893485",
-      "hot": "14013"
+      "hot": "17261"
     },
     {
       "rank": 4,
-      "title": "HBase - HBase 的四大核心特性：面向列、可伸缩、高可用等",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157683735",
-      "hot": "12985"
+      "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
+      "url": "https://blog.csdn.net/2401_86112610/article/details/172847853",
+      "hot": "12717"
     },
     {
       "rank": 5,
-      "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
-      "url": "https://blog.csdn.net/2401_86112610/article/details/172847853",
-      "hot": "12241"
+      "title": "从0实现基于LLM的微服务智能数据处理平台（8）RPC 远程过程调用与 bRPC 框架的使用及封装",
+      "url": "https://blog.csdn.net/Face_FeaR/article/details/172839963",
+      "hot": "12646"
     },
     {
       "rank": 6,
-      "title": "手握 7 万 Star 却每天只睡 4 小时：LlamaFactory 作者为何另起炉灶创业，押注 Agent 自进化？| 万有引力",
-      "url": "https://blog.csdn.net/tangxiaoyin/article/details/172837328",
-      "hot": "12015"
+      "title": "【AI智能体】Codex 基于SDD规范实现企业多模态知识库搭建实战操作详解",
+      "url": "https://blog.csdn.net/zhangcongyi420/article/details/170809407",
+      "hot": "12535"
     },
     {
       "rank": 7,
       "title": "数据库这生意还能不能干了？聊聊我眼里的AI数据库，顺便给套能跑的 SQL",
       "url": "https://blog.csdn.net/beautifulmemory/article/details/172883896",
-      "hot": "11319"
+      "hot": "12125"
     },
     {
       "rank": 8,
-      "title": "PC玩手游还锁在60帧？雷电14.1 vs MuMu vs 应用宝深度横评：实测AI补帧翻倍与底层渲染重构",
-      "url": "https://blog.csdn.net/2401_86326742/article/details/172893322",
-      "hot": "9659"
+      "title": "手握 7 万 Star 却每天只睡 4 小时：LlamaFactory 作者为何另起炉灶创业，押注 Agent 自进化？| 万有引力",
+      "url": "https://blog.csdn.net/tangxiaoyin/article/details/172837328",
+      "hot": "12095"
     },
     {
       "rank": 9,
-      "title": "【Linux网络】路由器凭什么知道数据包往哪发？从私有 IP、NAT 地址转换到路由选择机制深度解析",
-      "url": "https://blog.csdn.net/2402_87731470/article/details/172436618",
-      "hot": "9401"
+      "title": "HBase - HBase 的四大核心特性：面向列、可伸缩、高可用等",
+      "url": "https://blog.csdn.net/qq_41187124/article/details/157683735",
+      "hot": "10648"
     },
     {
       "rank": 10,
-      "title": "K8S部署kube-state-metrics + CAdvisor 并使用 Prometheus 监控 Kubernetes 指标（适用于k8s1.37.2版本）",
-      "url": "https://blog.csdn.net/liu_chen_yang/article/details/172790452",
-      "hot": "9376"
+      "title": "【Linux网络】路由器凭什么知道数据包往哪发？从私有 IP、NAT 地址转换到路由选择机制深度解析",
+      "url": "https://blog.csdn.net/2402_87731470/article/details/172436618",
+      "hot": "10529"
     }
   ]
 }
