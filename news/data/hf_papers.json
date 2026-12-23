@@ -1,14 +1,14 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-23T01:07:15+00:00",
+  "updated_at": "2026-12-23T14:32:59+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "GNM Head: A Generative aNthropometric Model of the human head",
       "url": "https://huggingface.co/papers/2607.23687",
-      "hot": "10"
+      "hot": "12"
     },
     {
       "rank": 2,
@@ -26,13 +26,13 @@
       "rank": 4,
       "title": "360°-JEPA: Latent Prediction Is All You Need",
       "url": "https://huggingface.co/papers/2612.22573",
-      "hot": "286"
+      "hot": "287"
     },
     {
       "rank": 5,
       "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "url": "https://huggingface.co/papers/2612.29558",
-      "hot": "10"
+      "hot": "11"
     },
     {
       "rank": 6,
@@ -54,15 +54,15 @@
     },
     {
       "rank": 9,
-      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "url": "https://huggingface.co/papers/2508.02739",
-      "hot": "67"
+      "title": "Nanolize Code with Agents",
+      "url": "https://huggingface.co/papers/2612.10354",
+      "hot": "31"
     },
     {
       "rank": 10,
-      "title": "The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction",
-      "url": "https://huggingface.co/papers/2609.18063",
-      "hot": "39"
+      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "url": "https://huggingface.co/papers/2508.02739",
+      "hot": "67"
     }
   ]
 }

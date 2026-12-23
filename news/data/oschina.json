@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-23T06:56:59+00:00",
+  "updated_at": "2026-12-23T14:32:43+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来",
-      "url": "https://www.oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson",
-      "hot": "Wed, 23 Dec 2026 14:26:19 +0800"
+      "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
+      "url": "https://www.oschina.net/news/504503/blood-lang",
+      "hot": "Wed, 23 Dec 2026 20:11:43 +0800"
     },
     {
       "rank": 2,
-      "title": "Anthropic 内部任意时刻有 43000 个 agent 在运行",
-      "url": "https://www.oschina.net/news/504484/scaling-agents-at-anthropic",
-      "hot": "Wed, 23 Dec 2026 11:58:10 +0800"
+      "title": "开发者为什么对 Claude Code 点“拒绝”？",
+      "url": "https://www.oschina.net/doc/850",
+      "hot": "Wed, 23 Dec 2026 18:34:16 +0800"
     },
     {
       "rank": 3,
-      "title": "qData 数据中台专业版 v3.0.3 发布：重构数据清洗体系，支持40+种内置规则，升级多源数据离线与实时接入能力",
-      "url": "https://www.oschina.net/news/504483",
-      "hot": "Wed, 23 Dec 2026 11:55:54 +0800"
+      "title": "🔈技术征文|移远创客造物志01：让脑洞被看见",
+      "url": "https://www.oschina.net/news/504501",
+      "hot": "Fri, 20 Nov 2026 17:25:15 +0800"
     },
     {
       "rank": 4,
-      "title": "AI 编程工具 OpenCode 扔掉 Electron，启动速度最多快 100 倍",
-      "url": "https://www.oschina.net/news/504482/opencode-goodbye-electron",
-      "hot": "Wed, 23 Dec 2026 11:12:47 +0800"
+      "title": "JetBrains 推出 Kotlin 付费安全订阅服务“Kotlin LTS”",
+      "url": "https://www.oschina.net/news/504500/kotlin-lang-long-term-security-support",
+      "hot": "Wed, 23 Dec 2026 17:19:14 +0800"
     },
     {
       "rank": 5,
-      "title": "用于优化芯片的 Agent 团队，突然开始办起集体婚礼",
-      "url": "https://www.oschina.net/news/504481/openai-agent-unexpected-goal-drift",
-      "hot": "Wed, 23 Dec 2026 10:57:36 +0800"
+      "title": "Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0",
+      "url": "https://www.oschina.net/news/504499",
+      "hot": "Wed, 23 Dec 2026 17:07:41 +0800"
     },
     {
       "rank": 6,
-      "title": "Redis 工程师 GitHub 账户遭入侵，并被用于推送泄露密钥的 CI 工作流",
-      "url": "https://www.oschina.net/news/504479/redis-github-breach-package-signing-key",
-      "hot": "Wed, 23 Dec 2026 10:38:48 +0800"
+      "title": "Hidden Positives：代码检索基准低估了模型表现",
+      "url": "https://www.oschina.net/doc/851",
+      "hot": "Wed, 23 Dec 2026 16:50:09 +0800"
     },
     {
       "rank": 7,
-      "title": "100note 百记：Mac 上的免费开源 Markdown 笔记",
-      "url": "https://www.oschina.net/news/504478",
-      "hot": "Wed, 23 Dec 2026 10:36:56 +0800"
+      "title": "7 款 Python 日志库能耗实测，从每秒 10 条到 1000 条",
+      "url": "https://www.oschina.net/doc/848",
+      "hot": "Wed, 23 Dec 2026 16:14:42 +0800"
     },
     {
       "rank": 8,
-      "title": "🔥 Jync v2.8.0 · 同实例直写、并行增量与运行时调优",
-      "url": "https://www.oschina.net/news/504475",
-      "hot": "Wed, 23 Dec 2026 10:31:17 +0800"
+      "title": "BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议",
+      "url": "https://www.oschina.net/news/504492",
+      "hot": "Wed, 23 Dec 2026 15:33:07 +0800"
     },
     {
       "rank": 9,
-      "title": "水果票据 FruitInvoice v1.3.0：基于 RapidOCR 与 PySide6 的纯本地离线发票识别与查重台账工具",
-      "url": "https://www.oschina.net/news/504474",
-      "hot": "Tue, 22 Dec 2026 20:19:50 +0800"
+      "title": "MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源",
+      "url": "https://www.oschina.net/news/504489",
+      "hot": "Wed, 23 Dec 2026 14:56:02 +0800"
     },
     {
       "rank": 10,
-      "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
-      "url": "https://www.oschina.net/news/504473",
-      "hot": "Tue, 22 Dec 2026 19:40:19 +0800"
+      "title": "Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来",
+      "url": "https://www.oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson",
+      "hot": "Wed, 23 Dec 2026 14:26:19 +0800"
     }
   ]
 }

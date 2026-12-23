@@ -1,68 +1,68 @@
 {
   "source": "github",
   "title": "GitHub Trending",
-  "updated_at": "2026-12-23T01:03:49+00:00",
+  "updated_at": "2026-12-23T14:32:12+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "[Python] NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
-      "hot": "8,786"
+      "hot": "10,362"
     },
     {
       "rank": 2,
       "title": "[Python] google/GNM",
       "url": "https://github.com/google/GNM",
-      "hot": "8,217"
+      "hot": "8,774"
     },
     {
       "rank": 3,
       "title": "[C++] deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
-      "hot": "12,134"
+      "hot": "12,419"
     },
     {
       "rank": 4,
-      "title": "[Python] kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "hot": "7,845"
+      "title": "[Python] google/skills",
+      "url": "https://github.com/google/skills",
+      "hot": "27,013"
     },
     {
       "rank": 5,
-      "title": "[Python] google/skills",
-      "url": "https://github.com/google/skills",
-      "hot": "26,737"
+      "title": "[Python] sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "hot": "54,575"
     },
     {
       "rank": 6,
       "title": "[Python] HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "hot": "42,423"
+      "hot": "42,885"
     },
     {
       "rank": 7,
       "title": "[Python] NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
-      "hot": "12,527"
+      "hot": "12,782"
     },
     {
       "rank": 8,
       "title": "[Python] google-research/harness2",
       "url": "https://github.com/google-research/harness2",
-      "hot": "32,446"
+      "hot": "32,851"
     },
     {
       "rank": 9,
       "title": "[Go] alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
-      "hot": "59,998"
+      "hot": "60,240"
     },
     {
       "rank": 10,
       "title": "[TypeScript] openhackai/OpenHack",
       "url": "https://github.com/openhackai/OpenHack",
-      "hot": "5,012"
+      "hot": "5,485"
     }
   ]
 }

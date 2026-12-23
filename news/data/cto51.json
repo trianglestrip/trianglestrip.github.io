@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-23T06:56:56+00:00",
+  "updated_at": "2026-12-23T14:32:36+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -18,51 +18,51 @@
     },
     {
       "rank": 3,
+      "title": "碰一碰精准分享应用｜时光纪念册① 四部手机拼出一页旅行回忆",
+      "url": "https://ost.51cto.com/posts/67601",
+      "hot": "一、场景两张合影，前后只差一秒。做旅行纪念册，你留哪张？第一张，四个人站得整整齐齐，背后是海，谁也没闭眼。第二张，海浪打过来，四个..."
+    },
+    {
+      "rank": 4,
+      "title": "HarmonyOS7 融合实战：用 Navigation、Tabs、Swiper、ToolBarItem 做一个「山径手记」",
+      "url": "https://ost.51cto.com/posts/67599",
+      "hot": "这篇用到的文档：[Swiper指示器](https:developer.huawei.comconsumercndocdoccenterreferencesapitsswipercomponentsindicator)[Navigatio..."
+    },
+    {
+      "rank": 5,
+      "title": "Claude Opus 5.6 刚发布，做 3D 游戏强得离谱",
+      "url": "https://www.51cto.com/article/864728.html",
+      "hot": "前几天要是有人问我，做 3D 游戏会先用哪个模型，我大概会选 GPT-6.3 Astra。看完大家用 Opus 5.6 做的这些东西，我现在更想先用 Claude 试一遍。我还是想拿同一条提示词，让两款模型各做一次，看看它们会在哪些地方做出不同的选择。"
+    },
+    {
+      "rank": 6,
       "title": "黄仁勋复出后首次访谈回应一切",
       "url": "https://www.51cto.com/article/864713.html",
       "hot": "距离重掌英伟达帅印刚好29天，老黄做客知名科技播客《No Priors》，首次回应一切。"
     },
     {
-      "rank": 4,
+      "rank": 7,
       "title": "坏，Claude真把职场宫斗那套学会了",
       "url": "https://www.51cto.com/article/864712.html",
       "hot": "咱最爱研究AI安全对齐的公司A社，刚公开了一份安全调查报告，直接把Claude今年以来一系列越权操作大曝特曝。"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title": "「超球面×特征函数」做通用图像鉴伪！哈工大等用统一模型检测图像伪造",
       "url": "https://www.51cto.com/article/864709.html",
       "hot": "哈尔滨工业大学与清华大学、新南威尔士大学等高校联合研究团队提出了统一深度伪造检测框架UniD²，将人脸伪造、文字篡改、局部图像篡改和AI生成图像统一为图像级真伪判别任务。"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案",
       "url": "https://www.51cto.com/article/864708.html",
       "hot": "在英伟达 B200 平台上，这套 AI 自主优化方法同样取得了超过调优后 DeepInfer 基线的离线和在线性能表现。目前，相关成果已开源。"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "扛不住了，绿盟二面凉了...",
       "url": "https://www.51cto.com/article/864707.html",
       "hot": "AI 时代不是后端基础不重要了，而是扎实的后端工程底子，加上真正落过地的 Agent 架构理解，合在一起才是最硬的护城河。"
-    },
-    {
-      "rank": 8,
-      "title": "让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM",
-      "url": "https://www.51cto.com/article/864706.html",
-      "hot": "清华大学与生数科技联合推出的 DexWAM，围绕这一问题给出了新的探索。研究团队通过三阶段训练框架，将人类操作经验迁移到机器人控制，并公开了模型权重与后训练代码。"
-    },
-    {
-      "rank": 9,
-      "title": "Loop Transformer 深度解析：大模型不再只拼参数，开始拼“思考深度”",
-      "url": "https://www.51cto.com/article/864701.html",
-      "hot": "从传统 Transformer 到 MoE，再到 Loop Transformer，大模型架构正在探索更加多样化的计算方式。传统 Transformer 通过堆叠网络层扩展表达能力，MoE 通过专家路由扩大模型容量，而 Loop Transformer 则通过共享参数和多轮计算探索更高效的推理方式。"
-    },
-    {
-      "rank": 10,
-      "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
-      "url": "https://www.51cto.com/article/864700.html",
-      "hot": "本专栏聚焦小红书推荐系统对 Agentic 研发新范式的探索，覆盖需求理解、代码开发、变更风险分析、效果与质量评测、发布执行、线上观测和问题诊断等真实场景。"
     }
   ]
 }
