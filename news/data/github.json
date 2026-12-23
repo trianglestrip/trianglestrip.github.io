@@ -1,68 +1,68 @@
 {
   "source": "github",
   "title": "GitHub Trending",
-  "updated_at": "2026-12-22T15:30:12+00:00",
+  "updated_at": "2026-12-23T01:03:49+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "[Python] NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
-      "hot": "7,721"
+      "hot": "8,786"
     },
     {
       "rank": 2,
       "title": "[Python] google/GNM",
       "url": "https://github.com/google/GNM",
-      "hot": "7,894"
+      "hot": "8,217"
     },
     {
       "rank": 3,
       "title": "[C++] deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
-      "hot": "11,984"
+      "hot": "12,134"
     },
     {
       "rank": 4,
       "title": "[Python] kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "hot": "7,216"
+      "hot": "7,845"
     },
     {
       "rank": 5,
       "title": "[Python] google/skills",
       "url": "https://github.com/google/skills",
-      "hot": "26,583"
+      "hot": "26,737"
     },
     {
       "rank": 6,
-      "title": "[Python] sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "hot": "54,082"
+      "title": "[Python] HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "hot": "42,423"
     },
     {
       "rank": 7,
-      "title": "[Python] HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "hot": "42,206"
+      "title": "[Python] NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "hot": "12,527"
     },
     {
       "rank": 8,
-      "title": "[Python] NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "hot": "12,342"
+      "title": "[Python] google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "hot": "32,446"
     },
     {
       "rank": 9,
-      "title": "[Python] google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "hot": "32,094"
+      "title": "[Go] alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "hot": "59,998"
     },
     {
       "rank": 10,
-      "title": "[Go] alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "hot": "59,868"
+      "title": "[TypeScript] openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "hot": "5,012"
     }
   ]
 }
