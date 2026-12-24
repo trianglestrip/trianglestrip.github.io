@@ -1,68 +1,68 @@
 {
   "source": "github",
   "title": "GitHub Trending",
-  "updated_at": "2026-12-23T14:32:12+00:00",
+  "updated_at": "2026-12-24T00:12:08+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "[Python] NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "hot": "10,362"
+      "title": "[Python] mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "hot": "29,413"
     },
     {
       "rank": 2,
-      "title": "[Python] google/GNM",
-      "url": "https://github.com/google/GNM",
-      "hot": "8,774"
+      "title": "[Python] pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "hot": "30,113"
     },
     {
       "rank": 3,
-      "title": "[C++] deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "hot": "12,419"
+      "title": "[Java] apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "hot": "34,435"
     },
     {
       "rank": 4,
-      "title": "[Python] google/skills",
-      "url": "https://github.com/google/skills",
-      "hot": "27,013"
+      "title": "[TypeScript] solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "hot": "37,176"
     },
     {
       "rank": 5,
-      "title": "[Python] sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "hot": "54,575"
+      "title": "[JavaScript] sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "hot": "90,218"
     },
     {
       "rank": 6,
-      "title": "[Python] HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "hot": "42,885"
+      "title": "[Go] golang/go",
+      "url": "https://github.com/golang/go",
+      "hot": "138,386"
     },
     {
       "rank": 7,
-      "title": "[Python] NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "hot": "12,782"
+      "title": "[C++] dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "hot": "29,151"
     },
     {
       "rank": 8,
-      "title": "[Python] google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "hot": "32,851"
+      "title": "[Python] vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "hot": "99,409"
     },
     {
       "rank": 9,
-      "title": "[Go] alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "hot": "60,240"
+      "title": "[TypeScript] n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "hot": "215,116"
     },
     {
       "rank": 10,
-      "title": "[TypeScript] openhackai/OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "hot": "5,485"
+      "title": "[C++] electron/electron",
+      "url": "https://github.com/electron/electron",
+      "hot": "124,500"
     }
   ]
 }

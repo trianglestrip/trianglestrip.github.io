@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-23T14:32:58+00:00",
+  "updated_at": "2026-12-24T00:12:42+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "hot": "2474"
+      "hot": "2539"
     },
     {
       "rank": 2,
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "1588"
+      "hot": "1648"
     },
     {
       "rank": 3,
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "hot": "4806"
+      "hot": "4854"
     },
     {
       "rank": 4,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "11398"
+      "hot": "11469"
     },
     {
       "rank": 5,
       "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "hot": "886"
+      "hot": "927"
     },
     {
       "rank": 6,
       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "hot": "896"
+      "hot": "919"
     },
     {
       "rank": 7,
       "title": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
-      "hot": "912"
+      "hot": "935"
     },
     {
       "rank": 8,
       "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "hot": "779"
+      "hot": "812"
     },
     {
       "rank": 9,
-      "title": "LoyalAI/loyal-6gb",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "hot": "858"
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "hot": "532"
     },
     {
       "rank": 10,
       "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "hot": "872"
+      "hot": "924"
     }
   ]
 }
