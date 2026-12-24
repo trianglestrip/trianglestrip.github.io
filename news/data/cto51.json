@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-24T00:12:23+00:00",
+  "updated_at": "2026-12-24T05:58:46+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -18,51 +18,51 @@
     },
     {
       "rank": 3,
-      "title": "碰一碰精准分享应用｜时光纪念册① 四部手机拼出一页旅行回忆",
-      "url": "https://ost.51cto.com/posts/67601",
-      "hot": "一、场景两张合影，前后只差一秒。做旅行纪念册，你留哪张？第一张，四个人站得整整齐齐，背后是海，谁也没闭眼。第二张，海浪打过来，四个..."
+      "title": "2026 Agent Harness 全景解析：DeepSeek、Claude Code、Codex、OpenCode，究竟怎么选",
+      "url": "https://www.51cto.com/article/864823.html",
+      "hot": "开发者越来越关注另一个问题：如何让模型稳定地完成真实任务？这正是 Harness Engineering 的价值所在。"
     },
     {
       "rank": 4,
-      "title": "HarmonyOS7 融合实战：用 Navigation、Tabs、Swiper、ToolBarItem 做一个「山径手记」",
-      "url": "https://ost.51cto.com/posts/67599",
-      "hot": "这篇用到的文档：[Swiper指示器](https:developer.huawei.comconsumercndocdoccenterreferencesapitsswipercomponentsindicator)[Navigatio..."
+      "title": "空间音频导出少了最后一声，拿一枚脉冲检查 HarmonyOS 7 的渲染尾帧",
+      "url": "https://ost.51cto.com/posts/67722",
+      "hot": "源码与README&middot;​​尾帧标尺，含原生渲染管线、读数面板和复测说明​​我在一段半秒长的单声道素材末尾写了一个足够大的数，前面全部填零。..."
     },
     {
       "rank": 5,
-      "title": "Claude Opus 5.6 刚发布，做 3D 游戏强得离谱",
-      "url": "https://www.51cto.com/article/864728.html",
-      "hot": "前几天要是有人问我，做 3D 游戏会先用哪个模型，我大概会选 GPT-6.3 Astra。看完大家用 Opus 5.6 做的这些东西，我现在更想先用 Claude 试一遍。我还是想拿同一条提示词，让两款模型各做一次，看看它们会在哪些地方做出不同的选择。"
+      "title": "面向下一代基础模型架构，小红书 Dots 提出 SimpleHC！",
+      "url": "https://www.51cto.com/article/864817.html",
+      "hot": "小红书 Dots 团队系统拆解了 HC 的读门控、写门控与残差混合，发现 Sinkhorn 约束大幅削弱了混合收益，仅保留学习到的读/写门控即可媲美 mHC。在此基础上，团队提出 SimpleHC：去掉残差混合并引入跨层共享访存，配合高效算子将每层访存减半。"
     },
     {
       "rank": 6,
-      "title": "黄仁勋复出后首次访谈回应一切",
-      "url": "https://www.51cto.com/article/864713.html",
-      "hot": "距离重掌英伟达帅印刚好29天，老黄做客知名科技播客《No Priors》，首次回应一切。"
+      "title": "Agent失败归因：把失败轨迹反传回最早出错的那一步",
+      "url": "https://www.51cto.com/article/864810.html",
+      "hot": "本文按论文正文与实验表陈述它的机制和数字，不重跑实验。资料缺口有两处：论文没有决定性错误步的人工标注，归因准不准只能用下游任务成功率间接看；配套仓库创建于 12 月 7 日，截至 12 月 12 日根目录只有 LICENSE（Apache-2.0）与 README.md，没有代码。"
     },
     {
       "rank": 7,
-      "title": "坏，Claude真把职场宫斗那套学会了",
-      "url": "https://www.51cto.com/article/864712.html",
-      "hot": "咱最爱研究AI安全对齐的公司A社，刚公开了一份安全调查报告，直接把Claude今年以来一系列越权操作大曝特曝。"
+      "title": "【PoC 已公布】MongoDB Ops Manager 存在一处严重漏洞，未经身份验证即可重置管理员密码",
+      "url": "https://www.51cto.com/article/864808.html",
+      "hot": "MongoDB 将漏洞归因于密码重置功能中的 Unicode 大小写处理不一致，对应 CWE-178：Improper Handling of Case Sensitivity。"
     },
     {
       "rank": 8,
-      "title": "「超球面×特征函数」做通用图像鉴伪！哈工大等用统一模型检测图像伪造",
-      "url": "https://www.51cto.com/article/864709.html",
-      "hot": "哈尔滨工业大学与清华大学、新南威尔士大学等高校联合研究团队提出了统一深度伪造检测框架UniD²，将人脸伪造、文字篡改、局部图像篡改和AI生成图像统一为图像级真伪判别任务。"
+      "title": "Zig 0.17 变量与数据类型：从 i32 到泛型，把基础打牢",
+      "url": "https://www.51cto.com/article/864802.html",
+      "hot": "变量和类型，是每门语言的地基。Zig 在这一层就很较真：默认不可变、不做隐式转换、把\"可能没有\"和\"可能出错\"写进类型里。在这篇里我们先把常用的类型过一遍。"
     },
     {
       "rank": 9,
-      "title": "超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案",
-      "url": "https://www.51cto.com/article/864708.html",
-      "hot": "在英伟达 B200 平台上，这套 AI 自主优化方法同样取得了超过调优后 DeepInfer 基线的离线和在线性能表现。目前，相关成果已开源。"
+      "title": "刚刚，OpenAI公布GPT-Ada最新实测：这根本不是生成视频，是在底层给你手搓一个世界",
+      "url": "https://www.51cto.com/article/864801.html",
+      "hot": "OpenAI刚分享了更多演示，展示艺术家如何用GPT-Ada 自己写代码，操控专业 3D 工具，从零搭建出了完整的动画世界。"
     },
     {
       "rank": 10,
-      "title": "扛不住了，绿盟二面凉了...",
-      "url": "https://www.51cto.com/article/864707.html",
-      "hot": "AI 时代不是后端基础不重要了，而是扎实的后端工程底子，加上真正落过地的 Agent 架构理解，合在一起才是最硬的护城河。"
+      "title": "HarmonyOS 7.0 ImageKit 新能力尝鲜：图片元数据读取与隐私擦除",
+      "url": "https://ost.51cto.com/posts/67720",
+      "hot": "平时和朋友分享照片，或者往社交媒体发点日常，选图、点分享，一气呵成。但不知道大家有没有注意到一个功能&mdash;&mdash;隐私擦除。发出去之前，很少..."
     }
   ]
 }
