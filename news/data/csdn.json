@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-24T19:30:23+00:00",
+  "updated_at": "2026-12-24T23:44:12+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "机器学习（03）：抽样、验证与数据泄漏",
       "url": "https://blog.csdn.net/2401_83830408/article/details/172949572",
-      "hot": "22680"
+      "hot": "21281"
     },
     {
       "rank": 2,
-      "title": "单台 DGX Spark 跑 Qwen4，从 48 到 200 token/s，我做了什么？",
-      "url": "https://blog.csdn.net/Haozhongqing/article/details/172937608",
-      "hot": "13291"
+      "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
+      "url": "https://blog.csdn.net/2401_86112610/article/details/172847853",
+      "hot": "15462"
     },
     {
       "rank": 3,
       "title": "数据库这生意还能不能干了？聊聊我眼里的AI数据库，顺便给套能跑的 SQL",
       "url": "https://blog.csdn.net/beautifulmemory/article/details/172883896",
-      "hot": "12939"
+      "hot": "14993"
     },
     {
       "rank": 4,
-      "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
-      "url": "https://blog.csdn.net/2401_86112610/article/details/172847853",
-      "hot": "12833"
+      "title": "启动即退的 Cordova 应用，在鸿蒙PC上适配要读 RegexLab 栈帧",
+      "url": "https://blog.csdn.net/hhhjhl/article/details/172884951",
+      "hot": "13764"
     },
     {
       "rank": 5,
-      "title": "HBase - 列族的高级配置：TTL、最大版本数、块大小优化",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157683970",
-      "hot": "12138"
+      "title": "【AI智能体】Codex 基于SDD规范实现企业多模态知识库搭建实战操作详解",
+      "url": "https://blog.csdn.net/zhangcongyi420/article/details/170809407",
+      "hot": "12559"
     },
     {
       "rank": 6,
-      "title": "【AI智能体】Codex 基于SDD规范实现企业多模态知识库搭建实战操作详解",
-      "url": "https://blog.csdn.net/zhangcongyi420/article/details/170809407",
-      "hot": "11891"
+      "title": "单台 DGX Spark 跑 Qwen4，从 48 到 200 token/s，我做了什么？",
+      "url": "https://blog.csdn.net/Haozhongqing/article/details/172937608",
+      "hot": "12355"
     },
     {
       "rank": 7,
-      "title": "【人工智能驱动的电催化研究-22】科研问题建模与数据审计关卡",
-      "url": "https://blog.csdn.net/2402_84593233/article/details/172924608",
-      "hot": "11593"
+      "title": "工业级引擎与中间件全景图",
+      "url": "https://blog.csdn.net/2503_92624912/article/details/172882601",
+      "hot": "12297"
     },
     {
       "rank": 8,
-      "title": "【Linux网络】路由器凭什么知道数据包往哪发？从私有 IP、NAT 地址转换到路由选择机制深度解析",
-      "url": "https://blog.csdn.net/2402_87731470/article/details/172436618",
-      "hot": "11422"
+      "title": "【人工智能驱动的电催化研究-22】科研问题建模与数据审计关卡",
+      "url": "https://blog.csdn.net/2402_84593233/article/details/172924608",
+      "hot": "12004"
     },
     {
       "rank": 9,
-      "title": "服务全球 2 亿用户，SNOW 的千卡 GPU 集群如何接住 7 倍流量？",
-      "url": "https://blog.csdn.net/m0_67392010/article/details/172892425",
-      "hot": "11075"
+      "title": "PC玩手游还锁在60帧？雷电14.1 vs MuMu vs 应用宝深度横评：实测AI补帧翻倍与底层渲染重构",
+      "url": "https://blog.csdn.net/2401_86326742/article/details/172893322",
+      "hot": "11855"
     },
     {
       "rank": 10,
-      "title": "工业级引擎与中间件全景图",
-      "url": "https://blog.csdn.net/2503_92624912/article/details/172882601",
-      "hot": "10915"
+      "title": "销售社交智能：客户说我再看看，AI客服该继续推荐吗",
+      "url": "https://blog.csdn.net/weixin_74809706/article/details/172376356",
+      "hot": "11011"
     }
   ]
 }
