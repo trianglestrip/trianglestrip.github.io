@@ -1,68 +1,68 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-24T05:58:46+00:00",
+  "updated_at": "2026-12-24T13:07:22+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "摆脱传统架构束缚：MongoDB赋能车企与十亿级社交平台，完成数据架构现代化升级",
+      "url": "https://www.51cto.com/article/864854.html",
+      "hot": "长城汽车、Votee AI 与 Omnichat 分别面对车联网、大语言模型和全渠道通讯场景中的数据挑战。三家企业的实践显示，通过更灵活的数据库模型推动数据架构现代化，可以为业务扩展和 AI 应用建设提供新的技术路径。"
+    },
+    {
+      "rank": 2,
       "title": "大模型之外，AI Agent 如何靠检索落地？从向量搜索、重排序到实时数据",
       "url": "https://www.51cto.com/article/864594.html",
       "hot": "从向量搜索、自动嵌入到重排序，再到智能体与实时运营数据的连接，检索贯穿了 AI 应用的完整执行链路。让每一次检索尽可能命中相关信息，让智能体基于正确的数据运行，才能帮助企业在真实关键业务场景中构建更加稳定的 AI 应用。"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "RAG 检索如何兼顾精度、实时性与成本？拆解 MongoDB Atlas 四项上下文检索新能力",
       "url": "https://www.51cto.com/article/864197.html",
       "hot": "MongoDB Atlas 此次发布的上下文检索能力，主要围绕四条路径展开：通过自动嵌入保持业务数据与向量索引同步，通过统一 API 提供嵌入与重排模型，通过 voyage-code-4 改善代码检索，并将向量搜索扩展至流式数据。"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "软件需求的蛋糕正在变大！Rails之父：AI不是软件的终点，而是Web 2.0之后的新一轮起跑线！程序员不再是做软件的“守门人”",
+      "url": "https://www.51cto.com/article/864893.html",
+      "hot": "一个熟悉某门生意的人至少有机会先做个工具试用。变化不是老商家突然更懂技术了，而是懂那门生意的人，第一次有了别的办法把经验做进软件里。"
+    },
+    {
+      "rank": 5,
+      "title": "灯塔的月亮为什么成了一团灰？在 HarmonyOS 7 给 3DGS 邮票做双色打样",
+      "url": "https://ost.51cto.com/posts/67762",
+      "hot": "源码与README&middot;​​灯塔打样工程、邮票生成器与灰阶取样脚本​​印一枚夜航纪念票，能用的只有深蓝黑和纸白。样稿有个麻烦，塔顶那扇小窗与..."
+    },
+    {
+      "rank": 6,
+      "title": "HarmonyOS Core Vision Kit｜人脸检测框的裁切映射与触点反算",
+      "url": "https://ost.51cto.com/posts/67761",
+      "hot": "一张横图，宽640，高480。检测结果里有一个矩形，左边离原点180，上边90，宽120，高150。我要在边长360的正方形里把它画出来。你会把框的左..."
+    },
+    {
+      "rank": 7,
       "title": "2026 Agent Harness 全景解析：DeepSeek、Claude Code、Codex、OpenCode，究竟怎么选",
       "url": "https://www.51cto.com/article/864823.html",
       "hot": "开发者越来越关注另一个问题：如何让模型稳定地完成真实任务？这正是 Harness Engineering 的价值所在。"
     },
     {
-      "rank": 4,
-      "title": "空间音频导出少了最后一声，拿一枚脉冲检查 HarmonyOS 7 的渲染尾帧",
-      "url": "https://ost.51cto.com/posts/67722",
-      "hot": "源码与README&middot;​​尾帧标尺，含原生渲染管线、读数面板和复测说明​​我在一段半秒长的单声道素材末尾写了一个足够大的数，前面全部填零。..."
-    },
-    {
-      "rank": 5,
+      "rank": 8,
       "title": "面向下一代基础模型架构，小红书 Dots 提出 SimpleHC！",
       "url": "https://www.51cto.com/article/864817.html",
       "hot": "小红书 Dots 团队系统拆解了 HC 的读门控、写门控与残差混合，发现 Sinkhorn 约束大幅削弱了混合收益，仅保留学习到的读/写门控即可媲美 mHC。在此基础上，团队提出 SimpleHC：去掉残差混合并引入跨层共享访存，配合高效算子将每层访存减半。"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "Agent失败归因：把失败轨迹反传回最早出错的那一步",
       "url": "https://www.51cto.com/article/864810.html",
       "hot": "本文按论文正文与实验表陈述它的机制和数字，不重跑实验。资料缺口有两处：论文没有决定性错误步的人工标注，归因准不准只能用下游任务成功率间接看；配套仓库创建于 12 月 7 日，截至 12 月 12 日根目录只有 LICENSE（Apache-2.0）与 README.md，没有代码。"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "【PoC 已公布】MongoDB Ops Manager 存在一处严重漏洞，未经身份验证即可重置管理员密码",
       "url": "https://www.51cto.com/article/864808.html",
       "hot": "MongoDB 将漏洞归因于密码重置功能中的 Unicode 大小写处理不一致，对应 CWE-178：Improper Handling of Case Sensitivity。"
-    },
-    {
-      "rank": 8,
-      "title": "Zig 0.17 变量与数据类型：从 i32 到泛型，把基础打牢",
-      "url": "https://www.51cto.com/article/864802.html",
-      "hot": "变量和类型，是每门语言的地基。Zig 在这一层就很较真：默认不可变、不做隐式转换、把\"可能没有\"和\"可能出错\"写进类型里。在这篇里我们先把常用的类型过一遍。"
-    },
-    {
-      "rank": 9,
-      "title": "刚刚，OpenAI公布GPT-Ada最新实测：这根本不是生成视频，是在底层给你手搓一个世界",
-      "url": "https://www.51cto.com/article/864801.html",
-      "hot": "OpenAI刚分享了更多演示，展示艺术家如何用GPT-Ada 自己写代码，操控专业 3D 工具，从零搭建出了完整的动画世界。"
-    },
-    {
-      "rank": 10,
-      "title": "HarmonyOS 7.0 ImageKit 新能力尝鲜：图片元数据读取与隐私擦除",
-      "url": "https://ost.51cto.com/posts/67720",
-      "hot": "平时和朋友分享照片，或者往社交媒体发点日常，选图、点分享，一气呵成。但不知道大家有没有注意到一个功能&mdash;&mdash;隐私擦除。发出去之前，很少..."
     }
   ]
 }
