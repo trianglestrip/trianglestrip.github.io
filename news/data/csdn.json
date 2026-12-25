@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-25T17:25:34+00:00",
+  "updated_at": "2026-12-25T22:01:11+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "八个框减到两个框：金仓AI数据库是怎么把 RAG 链路收回库里的",
       "url": "https://blog.csdn.net/qq_57761637/article/details/173007048",
-      "hot": "20897"
+      "hot": "21231"
     },
     {
       "rank": 2,
-      "title": "机器学习（03）：抽样、验证与数据泄漏",
-      "url": "https://blog.csdn.net/2401_83830408/article/details/172949572",
-      "hot": "18014"
+      "title": "服务全球 2 亿用户，SNOW 的千卡 GPU 集群如何接住 7 倍流量？",
+      "url": "https://blog.csdn.net/beautifulmemory/article/details/172929291",
+      "hot": "16601"
     },
     {
       "rank": 3,
       "title": "销售社交智能：客户说我再看看，AI客服该继续推荐吗",
       "url": "https://blog.csdn.net/weixin_74809706/article/details/172376356",
-      "hot": "17863"
+      "hot": "15726"
     },
     {
       "rank": 4,
-      "title": "服务全球 2 亿用户，SNOW 的千卡 GPU 集群如何接住 7 倍流量？",
-      "url": "https://blog.csdn.net/beautifulmemory/article/details/172929291",
-      "hot": "15966"
+      "title": "机器学习（03）：抽样、验证与数据泄漏",
+      "url": "https://blog.csdn.net/2401_83830408/article/details/172949572",
+      "hot": "15594"
     },
     {
       "rank": 5,
       "title": "AI 知识库为什么总答非所问？实测 RAG 的 3 种检索方案，看看哪种效果更好",
       "url": "https://blog.csdn.net/2403_86779341/article/details/173006859",
-      "hot": "15456"
+      "hot": "14862"
     },
     {
       "rank": 6,
-      "title": "单台 DGX Spark 跑 Qwen4，从 48 到 200 token/s，我做了什么？",
-      "url": "https://blog.csdn.net/Haozhongqing/article/details/172937608",
-      "hot": "12179"
+      "title": "开源工程评测｜cisco-ai-defense/skill-scanner：面向 Agent Skill 的多引擎静态安全扫描器",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172993925",
+      "hot": "11922"
     },
     {
       "rank": 7,
-      "title": "开源工程评测｜cisco-ai-defense/skill-scanner：面向 Agent Skill 的多引擎静态安全扫描器",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172993925",
-      "hot": "11731"
+      "title": "单台 DGX Spark 跑 Qwen4，从 48 到 200 token/s，我做了什么？",
+      "url": "https://blog.csdn.net/Haozhongqing/article/details/172937608",
+      "hot": "11474"
     },
     {
       "rank": 8,
       "title": "飞牛NAS部署ImgCompress 后，网页图片转PDF还能自由设置",
       "url": "https://blog.csdn.net/2602_94956987/article/details/173005057",
-      "hot": "11460"
+      "hot": "10628"
     },
     {
       "rank": 9,
-      "title": "Sentinel第四篇_熔断降级",
-      "url": "https://blog.csdn.net/2502_93799892/article/details/172946968",
-      "hot": "9898"
+      "title": "构建工具演进：Webpack、Vite 与 Rollup 全解析",
+      "url": "https://blog.csdn.net/vipxieliang/article/details/172928182",
+      "hot": "9239"
     },
     {
       "rank": 10,
-      "title": "HBase - 列族的高级配置：TTL、最大版本数、块大小优化",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157683970",
-      "hot": "9421"
+      "title": "从“能运行“到“能上线“：两本书讲透多智能体协作",
+      "url": "https://blog.csdn.net/qq_32682301/article/details/172949404",
+      "hot": "8635"
     }
   ]
 }
