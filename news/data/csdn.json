@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-25T03:23:09+00:00",
+  "updated_at": "2026-12-25T10:53:16+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "机器学习（03）：抽样、验证与数据泄漏",
-      "url": "https://blog.csdn.net/2401_83830408/article/details/172949572",
-      "hot": "20723"
+      "title": "八个框减到两个框：金仓AI数据库是怎么把 RAG 链路收回库里的",
+      "url": "https://blog.csdn.net/qq_57761637/article/details/173007048",
+      "hot": "18473"
     },
     {
       "rank": 2,
-      "title": "服务全球 2 亿用户，SNOW 的千卡 GPU 集群如何接住 7 倍流量？",
-      "url": "https://blog.csdn.net/beautifulmemory/article/details/172929291",
-      "hot": "19041"
+      "title": "销售社交智能：客户说我再看看，AI客服该继续推荐吗",
+      "url": "https://blog.csdn.net/weixin_74809706/article/details/172376356",
+      "hot": "18154"
     },
     {
       "rank": 3,
-      "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
-      "url": "https://blog.csdn.net/2401_86112610/article/details/172847853",
-      "hot": "16433"
+      "title": "机器学习（03）：抽样、验证与数据泄漏",
+      "url": "https://blog.csdn.net/2401_83830408/article/details/172949572",
+      "hot": "18093"
     },
     {
       "rank": 4,
-      "title": "【人工智能驱动的电催化研究-22】科研问题建模与数据审计关卡",
-      "url": "https://blog.csdn.net/2402_84593233/article/details/172924608",
-      "hot": "14346"
+      "title": "服务全球 2 亿用户，SNOW 的千卡 GPU 集群如何接住 7 倍流量？",
+      "url": "https://blog.csdn.net/beautifulmemory/article/details/172929291",
+      "hot": "17908"
     },
     {
       "rank": 5,
       "title": "【AI智能体】Codex 基于SDD规范实现企业多模态知识库搭建实战操作详解",
       "url": "https://blog.csdn.net/zhangcongyi420/article/details/170809407",
-      "hot": "12813"
+      "hot": "14493"
     },
     {
       "rank": 6,
-      "title": "启动即退的 Cordova 应用，在鸿蒙PC上适配要读 RegexLab 栈帧",
-      "url": "https://blog.csdn.net/hhhjhl/article/details/172884951",
-      "hot": "12652"
+      "title": "AI 知识库为什么总答非所问？实测 RAG 的 3 种检索方案，看看哪种效果更好",
+      "url": "https://blog.csdn.net/2403_86779341/article/details/173006859",
+      "hot": "13730"
     },
     {
       "rank": 7,
-      "title": "销售社交智能：客户说我再看看，AI客服该继续推荐吗",
-      "url": "https://blog.csdn.net/weixin_74809706/article/details/172376356",
-      "hot": "12626"
+      "title": "PC玩手游还锁在60帧？雷电14.1 vs MuMu vs 应用宝深度横评：实测AI补帧翻倍与底层渲染重构",
+      "url": "https://blog.csdn.net/2401_86326742/article/details/172893322",
+      "hot": "13164"
     },
     {
       "rank": 8,
       "title": "单台 DGX Spark 跑 Qwen4，从 48 到 200 token/s，我做了什么？",
       "url": "https://blog.csdn.net/Haozhongqing/article/details/172937608",
-      "hot": "12554"
+      "hot": "12922"
     },
     {
       "rank": 9,
-      "title": "工业级引擎与中间件全景图",
-      "url": "https://blog.csdn.net/2503_92624912/article/details/172882601",
-      "hot": "12484"
+      "title": "HBase - 列族的高级配置：TTL、最大版本数、块大小优化",
+      "url": "https://blog.csdn.net/qq_41187124/article/details/157683970",
+      "hot": "12119"
     },
     {
       "rank": 10,
-      "title": "PC玩手游还锁在60帧？雷电14.1 vs MuMu vs 应用宝深度横评：实测AI补帧翻倍与底层渲染重构",
-      "url": "https://blog.csdn.net/2401_86326742/article/details/172893322",
-      "hot": "12213"
+      "title": "从0实现基于LLM的微服务智能数据处理平台（9） Etcd-SDK 的使用与微服务注册发现机制的封装",
+      "url": "https://blog.csdn.net/Face_FeaR/article/details/172891479",
+      "hot": "11392"
     }
   ]
 }

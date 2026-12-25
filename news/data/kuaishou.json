@@ -1,8 +1,9 @@
 {
   "source": "kuaishou",
   "title": "快手热榜",
-  "updated_at": "2026-12-25T03:22:48+00:00",
-  "fetch_ok": true,
+  "updated_at": "2026-12-25T10:52:50+00:00",
+  "fetch_ok": false,
+  "error": "Command '['hotboard', 'kuaishou', '--format', 'json']' timed out after 60 seconds",
   "items": [
     {
       "rank": 1,

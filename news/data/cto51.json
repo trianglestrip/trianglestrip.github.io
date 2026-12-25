@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-25T03:24:45+00:00",
+  "updated_at": "2026-12-25T10:53:22+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,45 +24,45 @@
     },
     {
       "rank": 4,
+      "title": "【三方库】HarmonyOS 7 Epublib 阅读器实战 04｜ArkUI 字号重排后的段落定位与滚动恢复",
+      "url": "https://ost.51cto.com/posts/67914",
+      "hot": "阅读器里有一项很容易被忽视的体验：用户把字调大一些，页面忽然跳回章首。这个问题并不难解释&mdash;&mdash;字号发生变化之后文本需要重新布局，原来..."
+    },
+    {
+      "rank": 5,
+      "title": "取到的是哪一层颜色？用 HarmonyOS 7 沉浸光感页签校准桌面取色器",
+      "url": "https://ost.51cto.com/posts/67913",
+      "hot": "源码与README&middot;​​双层取色器工程与全屏原图取样脚本​​设计稿给了一块青色底板，我在上面放了一条带沉浸光感的悬浮页签。准备把效果收入..."
+    },
+    {
+      "rank": 6,
       "title": "Zig 0.17 控制流：让代码按你的意思走",
       "url": "https://www.51cto.com/article/864964.html",
       "hot": "Zig 的控制流不算花哨，但有几个别的语言少见的招：带值的 switch、标签跳转、try/catch、还有编译期就能跑的循环。这篇带你捋一下zig控制流程。"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "利用 TLS 漏洞实现的完整“零点击”AirDrop 漏洞传播链",
       "url": "https://www.51cto.com/article/864963.html",
       "hot": "这个漏洞官方描述是“处于特权网络位置的攻击者可拦截网络流量”，大多数人第一反应是明文窃听。Calif 的切入点不一样：既然能伪造身份，那能不能骗过 AirDrop 的身份判断？"
     },
     {
-      "rank": 6,
-      "title": "把一行配置拖进校对窗，HarmonyOS 7 能带过去多少信息",
-      "url": "https://ost.51cto.com/posts/67885",
-      "hot": "源码与README&middot;​​差异校对台完整双窗工程及协议说明​​这次代码评审只有一处变更。左右两栏的第十四行，把上游请求的超时时间从八百毫秒..."
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "title": "从 CMS 到 G1 到 ZGC：低延迟 GC 演进史",
       "url": "https://www.51cto.com/article/864959.html",
       "hot": "把这三代串起来看，低延迟 GC 的演进史就一句话：从\"停下来搬\"，到\"算着搬\"，最后到\"边跑边搬\"。"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "npj Digital Medicine 2026 | 按症状追问的Dual-Agent如何采集眼科病史？一项与住院医师对照的预问诊随机试验",
       "url": "https://www.51cto.com/article/864958.html",
       "hot": "团队让两个大语言模型智能体分工，一个根据患者的回答追问，另一个同步整理病史。研究比较了这套系统与眼科住院医师在真实门诊中采集病史的质量，并考察补充眼部体征后，双方的诊断表现如何变化。"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "TCP 协议：三次握手与四次挥手",
       "url": "https://www.51cto.com/article/864954.html",
       "hot": "TCP 面向连接、可靠传输、基于字节流——而\"可靠\"的基石，正是建立连接时的三次握手和断开连接时的四次挥手。"
-    },
-    {
-      "rank": 10,
-      "title": "HarmonyOS 7.0 AVImageGenerator 新能力尝鲜：实时取帧与缓存做拖动预览",
-      "url": "https://ost.51cto.com/posts/67881",
-      "hot": "fetchFrameByTime这个api想必很多做音视频的朋友都不陌生，有人拿它离线抽几帧做封面，有人拿它做拖动预览。之前我写过关键帧算法，最近看i..."
     }
   ]
 }
