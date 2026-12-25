@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-25T10:53:16+00:00",
+  "updated_at": "2026-12-25T17:25:34+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "八个框减到两个框：金仓AI数据库是怎么把 RAG 链路收回库里的",
       "url": "https://blog.csdn.net/qq_57761637/article/details/173007048",
-      "hot": "18473"
+      "hot": "20897"
     },
     {
       "rank": 2,
-      "title": "销售社交智能：客户说我再看看，AI客服该继续推荐吗",
-      "url": "https://blog.csdn.net/weixin_74809706/article/details/172376356",
-      "hot": "18154"
+      "title": "机器学习（03）：抽样、验证与数据泄漏",
+      "url": "https://blog.csdn.net/2401_83830408/article/details/172949572",
+      "hot": "18014"
     },
     {
       "rank": 3,
-      "title": "机器学习（03）：抽样、验证与数据泄漏",
-      "url": "https://blog.csdn.net/2401_83830408/article/details/172949572",
-      "hot": "18093"
+      "title": "销售社交智能：客户说我再看看，AI客服该继续推荐吗",
+      "url": "https://blog.csdn.net/weixin_74809706/article/details/172376356",
+      "hot": "17863"
     },
     {
       "rank": 4,
       "title": "服务全球 2 亿用户，SNOW 的千卡 GPU 集群如何接住 7 倍流量？",
       "url": "https://blog.csdn.net/beautifulmemory/article/details/172929291",
-      "hot": "17908"
+      "hot": "15966"
     },
     {
       "rank": 5,
-      "title": "【AI智能体】Codex 基于SDD规范实现企业多模态知识库搭建实战操作详解",
-      "url": "https://blog.csdn.net/zhangcongyi420/article/details/170809407",
-      "hot": "14493"
+      "title": "AI 知识库为什么总答非所问？实测 RAG 的 3 种检索方案，看看哪种效果更好",
+      "url": "https://blog.csdn.net/2403_86779341/article/details/173006859",
+      "hot": "15456"
     },
     {
       "rank": 6,
-      "title": "AI 知识库为什么总答非所问？实测 RAG 的 3 种检索方案，看看哪种效果更好",
-      "url": "https://blog.csdn.net/2403_86779341/article/details/173006859",
-      "hot": "13730"
+      "title": "单台 DGX Spark 跑 Qwen4，从 48 到 200 token/s，我做了什么？",
+      "url": "https://blog.csdn.net/Haozhongqing/article/details/172937608",
+      "hot": "12179"
     },
     {
       "rank": 7,
-      "title": "PC玩手游还锁在60帧？雷电14.1 vs MuMu vs 应用宝深度横评：实测AI补帧翻倍与底层渲染重构",
-      "url": "https://blog.csdn.net/2401_86326742/article/details/172893322",
-      "hot": "13164"
+      "title": "开源工程评测｜cisco-ai-defense/skill-scanner：面向 Agent Skill 的多引擎静态安全扫描器",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/172993925",
+      "hot": "11731"
     },
     {
       "rank": 8,
-      "title": "单台 DGX Spark 跑 Qwen4，从 48 到 200 token/s，我做了什么？",
-      "url": "https://blog.csdn.net/Haozhongqing/article/details/172937608",
-      "hot": "12922"
+      "title": "飞牛NAS部署ImgCompress 后，网页图片转PDF还能自由设置",
+      "url": "https://blog.csdn.net/2602_94956987/article/details/173005057",
+      "hot": "11460"
     },
     {
       "rank": 9,
-      "title": "HBase - 列族的高级配置：TTL、最大版本数、块大小优化",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157683970",
-      "hot": "12119"
+      "title": "Sentinel第四篇_熔断降级",
+      "url": "https://blog.csdn.net/2502_93799892/article/details/172946968",
+      "hot": "9898"
     },
     {
       "rank": 10,
-      "title": "从0实现基于LLM的微服务智能数据处理平台（9） Etcd-SDK 的使用与微服务注册发现机制的封装",
-      "url": "https://blog.csdn.net/Face_FeaR/article/details/172891479",
-      "hot": "11392"
+      "title": "HBase - 列族的高级配置：TTL、最大版本数、块大小优化",
+      "url": "https://blog.csdn.net/qq_41187124/article/details/157683970",
+      "hot": "9421"
     }
   ]
 }
