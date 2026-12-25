@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-24T23:44:17+00:00",
+  "updated_at": "2026-12-25T03:24:45+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,45 +24,45 @@
     },
     {
       "rank": 4,
-      "title": "软件需求的蛋糕正在变大！Rails之父：AI不是软件的终点，而是Web 2.0之后的新一轮起跑线！程序员不再是做软件的“守门人”",
-      "url": "https://www.51cto.com/article/864893.html",
-      "hot": "一个熟悉某门生意的人至少有机会先做个工具试用。变化不是老商家突然更懂技术了，而是懂那门生意的人，第一次有了别的办法把经验做进软件里。"
+      "title": "Zig 0.17 控制流：让代码按你的意思走",
+      "url": "https://www.51cto.com/article/864964.html",
+      "hot": "Zig 的控制流不算花哨，但有几个别的语言少见的招：带值的 switch、标签跳转、try/catch、还有编译期就能跑的循环。这篇带你捋一下zig控制流程。"
     },
     {
       "rank": 5,
-      "title": "灯塔的月亮为什么成了一团灰？在 HarmonyOS 7 给 3DGS 邮票做双色打样",
-      "url": "https://ost.51cto.com/posts/67762",
-      "hot": "源码与README&middot;​​灯塔打样工程、邮票生成器与灰阶取样脚本​​印一枚夜航纪念票，能用的只有深蓝黑和纸白。样稿有个麻烦，塔顶那扇小窗与..."
+      "title": "利用 TLS 漏洞实现的完整“零点击”AirDrop 漏洞传播链",
+      "url": "https://www.51cto.com/article/864963.html",
+      "hot": "这个漏洞官方描述是“处于特权网络位置的攻击者可拦截网络流量”，大多数人第一反应是明文窃听。Calif 的切入点不一样：既然能伪造身份，那能不能骗过 AirDrop 的身份判断？"
     },
     {
       "rank": 6,
-      "title": "HarmonyOS Core Vision Kit｜人脸检测框的裁切映射与触点反算",
-      "url": "https://ost.51cto.com/posts/67761",
-      "hot": "一张横图，宽640，高480。检测结果里有一个矩形，左边离原点180，上边90，宽120，高150。我要在边长360的正方形里把它画出来。你会把框的左..."
+      "title": "把一行配置拖进校对窗，HarmonyOS 7 能带过去多少信息",
+      "url": "https://ost.51cto.com/posts/67885",
+      "hot": "源码与README&middot;​​差异校对台完整双窗工程及协议说明​​这次代码评审只有一处变更。左右两栏的第十四行，把上游请求的超时时间从八百毫秒..."
     },
     {
       "rank": 7,
-      "title": "2026 Agent Harness 全景解析：DeepSeek、Claude Code、Codex、OpenCode，究竟怎么选",
-      "url": "https://www.51cto.com/article/864823.html",
-      "hot": "开发者越来越关注另一个问题：如何让模型稳定地完成真实任务？这正是 Harness Engineering 的价值所在。"
+      "title": "从 CMS 到 G1 到 ZGC：低延迟 GC 演进史",
+      "url": "https://www.51cto.com/article/864959.html",
+      "hot": "把这三代串起来看，低延迟 GC 的演进史就一句话：从\"停下来搬\"，到\"算着搬\"，最后到\"边跑边搬\"。"
     },
     {
       "rank": 8,
-      "title": "面向下一代基础模型架构，小红书 Dots 提出 SimpleHC！",
-      "url": "https://www.51cto.com/article/864817.html",
-      "hot": "小红书 Dots 团队系统拆解了 HC 的读门控、写门控与残差混合，发现 Sinkhorn 约束大幅削弱了混合收益，仅保留学习到的读/写门控即可媲美 mHC。在此基础上，团队提出 SimpleHC：去掉残差混合并引入跨层共享访存，配合高效算子将每层访存减半。"
+      "title": "npj Digital Medicine 2026 | 按症状追问的Dual-Agent如何采集眼科病史？一项与住院医师对照的预问诊随机试验",
+      "url": "https://www.51cto.com/article/864958.html",
+      "hot": "团队让两个大语言模型智能体分工，一个根据患者的回答追问，另一个同步整理病史。研究比较了这套系统与眼科住院医师在真实门诊中采集病史的质量，并考察补充眼部体征后，双方的诊断表现如何变化。"
     },
     {
       "rank": 9,
-      "title": "Agent失败归因：把失败轨迹反传回最早出错的那一步",
-      "url": "https://www.51cto.com/article/864810.html",
-      "hot": "本文按论文正文与实验表陈述它的机制和数字，不重跑实验。资料缺口有两处：论文没有决定性错误步的人工标注，归因准不准只能用下游任务成功率间接看；配套仓库创建于 12 月 7 日，截至 12 月 12 日根目录只有 LICENSE（Apache-2.0）与 README.md，没有代码。"
+      "title": "TCP 协议：三次握手与四次挥手",
+      "url": "https://www.51cto.com/article/864954.html",
+      "hot": "TCP 面向连接、可靠传输、基于字节流——而\"可靠\"的基石，正是建立连接时的三次握手和断开连接时的四次挥手。"
     },
     {
       "rank": 10,
-      "title": "【PoC 已公布】MongoDB Ops Manager 存在一处严重漏洞，未经身份验证即可重置管理员密码",
-      "url": "https://www.51cto.com/article/864808.html",
-      "hot": "MongoDB 将漏洞归因于密码重置功能中的 Unicode 大小写处理不一致，对应 CWE-178：Improper Handling of Case Sensitivity。"
+      "title": "HarmonyOS 7.0 AVImageGenerator 新能力尝鲜：实时取帧与缓存做拖动预览",
+      "url": "https://ost.51cto.com/posts/67881",
+      "hot": "fetchFrameByTime这个api想必很多做音视频的朋友都不陌生，有人拿它离线抽几帧做封面，有人拿它做拖动预览。之前我写过关键帧算法，最近看i..."
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-24T19:30:40+00:00",
+  "updated_at": "2026-12-25T03:24:58+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "GNM Head: A Generative aNthropometric Model of the human head",
       "url": "https://huggingface.co/papers/2607.23687",
-      "hot": "12"
+      "hot": "13"
     },
     {
       "rank": 2,
@@ -20,7 +20,7 @@
       "rank": 3,
       "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
       "url": "https://huggingface.co/papers/2612.35593",
-      "hot": "91"
+      "hot": "92"
     },
     {
       "rank": 4,
@@ -44,7 +44,7 @@
       "rank": 7,
       "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "url": "https://huggingface.co/papers/2612.29558",
-      "hot": "11"
+      "hot": "12"
     },
     {
       "rank": 8,
@@ -56,7 +56,7 @@
       "rank": 9,
       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
       "url": "https://huggingface.co/papers/2612.05429",
-      "hot": "184"
+      "hot": "185"
     },
     {
       "rank": 10,

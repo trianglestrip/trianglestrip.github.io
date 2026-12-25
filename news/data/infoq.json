@@ -1,68 +1,68 @@
 {
   "source": "infoq",
   "title": "InfoQ",
-  "updated_at": "2026-12-24T23:44:23+00:00",
+  "updated_at": "2026-12-25T03:24:50+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+      "url": "https://www.infoq.cn/article/xLfHDakU44Cfo2aMoBeN?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 25 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "rank": 2,
+      "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "url": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 25 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "rank": 3,
+      "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
+      "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 25 Dec 2026 10:10:44 GMT"
+    },
+    {
+      "rank": 4,
+      "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+      "url": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 25 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "rank": 5,
+      "title": "每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计",
+      "url": "https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 25 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "rank": 6,
+      "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
+      "url": "https://www.infoq.cn/article/81jLoriXYVDL4Z8ICdoP?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 25 Dec 2026 09:19:49 GMT"
+    },
+    {
+      "rank": 7,
+      "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
+      "url": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 25 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "rank": 8,
+      "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+      "url": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 25 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "rank": 9,
       "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
       "url": "https://www.infoq.cn/article/pivjDEOI7Md80TJMqav0?utm_source=rss&utm_medium=article",
       "hot": "Thu, 24 Dec 2026 19:10:59 GMT"
     },
     {
-      "rank": 2,
+      "rank": 10,
       "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
       "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
       "hot": "Thu, 24 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "rank": 3,
-      "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
-      "url": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 24 Dec 2026 18:43:09 GMT"
-    },
-    {
-      "rank": 4,
-      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
-      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 24 Dec 2026 18:13:11 GMT"
-    },
-    {
-      "rank": 5,
-      "title": "电机换了，厂房还是旧的：智能组织到底要重建什么",
-      "url": "https://www.infoq.cn/article/IDzMqHJ6hRcAu0Bs9v8Y?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 24 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "rank": 6,
-      "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
-      "url": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 24 Dec 2026 17:00:00 GMT"
-    },
-    {
-      "rank": 7,
-      "title": "所有 IoT 终端都值得被 AI 重做一遍",
-      "url": "https://www.infoq.cn/article/3EWp6pxHAFjII2tE6jNv?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 24 Dec 2026 16:04:25 GMT"
-    },
-    {
-      "rank": 8,
-      "title": "测了5套Skills、调了十几次提示词：ToB售前的专业，怎样被AI放大｜企业AI应用场景案例",
-      "url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 24 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "rank": 9,
-      "title": "平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？",
-      "url": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 24 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "rank": 10,
-      "title": "极客邦科技参编国标《数字化转型 数字人才技术能力和培养要求》 ：把“数字人才”这件事说清楚了",
-      "url": "https://www.infoq.cn/article/rADmzZSNGgcxChBfemXA?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 24 Dec 2026 14:00:00 GMT"
     }
   ]
 }
