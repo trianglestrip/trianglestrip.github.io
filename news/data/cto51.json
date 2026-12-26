@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-26T08:31:34+00:00",
+  "updated_at": "2026-12-26T15:08:14+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,15 +24,15 @@
     },
     {
       "rank": 4,
-      "title": "【三方库】HarmonyOS 7 Epublib 阅读器实战 04｜ArkUI 字号重排后的段落定位与滚动恢复",
-      "url": "https://ost.51cto.com/posts/67914",
-      "hot": "阅读器里有一项很容易被忽视的体验：用户把字调大一些，页面忽然跳回章首。这个问题并不难解释&mdash;&mdash;字号发生变化之后文本需要重新布局，原来..."
+      "title": "【三方库】HarmonyOS 7 Epublib 阅读器实战 06｜基于 Preferences 的书签持久化与会话一致性",
+      "url": "https://ost.51cto.com/posts/68033",
+      "hot": "写到第六篇，LeafReader已经有了清晰的出版物模型、目录跳转、可重排定位和资源生命周期。最后我不打算再增加一个与阅读无关的功能，而是回..."
     },
     {
       "rank": 5,
-      "title": "取到的是哪一层颜色？用 HarmonyOS 7 沉浸光感页签校准桌面取色器",
-      "url": "https://ost.51cto.com/posts/67913",
-      "hot": "源码与README&middot;​​双层取色器工程与全屏原图取样脚本​​设计稿给了一块青色底板，我在上面放了一条带沉浸光感的悬浮页签。准备把效果收入..."
+      "title": "HarmonyOS Audio Kit｜双声道延迟引发的单声道抵消与梳状滤波",
+      "url": "https://ost.51cto.com/posts/68025",
+      "hot": "先把播放音量调低，戴上耳机，听一遍这段六秒钟的小旋律。开头声音靠左，最后落到右边。中途不需要转头，先注意旋律经过正中的那一下，有没..."
     },
     {
       "rank": 6,
