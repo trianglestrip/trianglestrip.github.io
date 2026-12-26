@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-25T22:01:18+00:00",
+  "updated_at": "2026-12-26T02:05:42+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "hot": "418"
+      "hot": "746"
     },
     {
       "rank": 2,
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "hot": "48"
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "hot": "51"
     },
     {
       "rank": 3,
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize/",
-      "hot": "28"
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "hot": "160"
     },
     {
       "rank": 4,
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "hot": "224"
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "hot": "16"
     },
     {
       "rank": 5,
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "hot": "49"
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "hot": "51"
     },
     {
       "rank": 6,
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "hot": "39"
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "hot": "58"
     },
     {
       "rank": 7,
-      "title": "World's largest telescope dome perform its first half-turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "hot": "24"
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "hot": "293"
     },
     {
       "rank": 8,
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "hot": "82"
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "hot": "121"
     },
     {
       "rank": 9,
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "hot": "28"
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "hot": "101"
     },
     {
       "rank": 10,
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "hot": "44"
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "hot": "119"
     }
   ]
 }

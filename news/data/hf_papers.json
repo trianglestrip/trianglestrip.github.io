@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-25T17:25:57+00:00",
+  "updated_at": "2026-12-26T02:05:54+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -18,15 +18,15 @@
     },
     {
       "rank": 3,
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "url": "https://huggingface.co/papers/2612.35593",
-      "hot": "92"
-    },
-    {
-      "rank": 4,
       "title": "Nanolize Code with Agents",
       "url": "https://huggingface.co/papers/2612.10354",
       "hot": "30"
+    },
+    {
+      "rank": 4,
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "hot": "92"
     },
     {
       "rank": 5,
@@ -36,15 +36,15 @@
     },
     {
       "rank": 6,
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "hot": "290"
-    },
-    {
-      "rank": 7,
       "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "url": "https://huggingface.co/papers/2612.29558",
       "hot": "12"
+    },
+    {
+      "rank": 7,
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "hot": "290"
     },
     {
       "rank": 8,
@@ -60,9 +60,9 @@
     },
     {
       "rank": 10,
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "hot": "18"
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "url": "https://huggingface.co/papers/2309.06180",
+      "hot": "84"
     }
   ]
 }
