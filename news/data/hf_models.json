@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-27T15:33:34+00:00",
+  "updated_at": "2026-12-27T23:27:05+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "meta-models/Muse-Glimmer-1.5-30B",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "2114"
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "hot": "1058"
     },
     {
       "rank": 2,
-      "title": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "hot": "1009"
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "hot": "2163"
     },
     {
       "rank": 3,
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "hot": "2900"
+      "hot": "2957"
     },
     {
       "rank": 4,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "11909"
+      "hot": "11967"
     },
     {
       "rank": 5,
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "hot": "5275"
+      "hot": "5311"
     },
     {
       "rank": 6,
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "hot": "1189"
+      "title": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "hot": "624"
     },
     {
       "rank": 7,
-      "title": "FermionResearch/Neutrino-2",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "hot": "586"
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "hot": "1219"
     },
     {
       "rank": 8,
-      "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "hot": "1045"
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "hot": "590"
     },
     {
       "rank": 9,
       "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "hot": "549"
+      "hot": "580"
     },
     {
       "rank": 10,
       "title": "inclusionAI/Ling-3.3-flash",
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "hot": "408"
+      "hot": "440"
     }
   ]
 }

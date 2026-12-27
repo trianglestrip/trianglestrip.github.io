@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-27T19:58:47+00:00",
+  "updated_at": "2026-12-27T23:26:53+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "hot": "232"
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "hot": "789"
     },
     {
       "rank": 2,
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "hot": "352"
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "hot": "404"
     },
     {
       "rank": 3,
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "hot": "258"
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "hot": "84"
     },
     {
       "rank": 4,
       "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
-      "hot": "438"
+      "hot": "521"
     },
     {
       "rank": 5,
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "hot": "228"
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "hot": "329"
     },
     {
       "rank": 6,
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "hot": "134"
+      "hot": "203"
     },
     {
       "rank": 7,
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "hot": "55"
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "hot": "292"
     },
     {
       "rank": 8,
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "hot": "366"
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "hot": "39"
     },
     {
       "rank": 9,
-      "title": "Predictive store forwarding on Zen 3",
-      "url": "https://hexrat.cc/pages/blog/2026_12_23",
-      "hot": "22"
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "url": "https://hackerdude.tech/vault/Anubis/",
+      "hot": "20"
     },
     {
       "rank": 10,
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "hot": "85"
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "hot": "433"
     }
   ]
 }

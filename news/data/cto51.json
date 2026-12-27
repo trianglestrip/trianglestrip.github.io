@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-27T19:58:45+00:00",
+  "updated_at": "2026-12-27T23:26:52+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,45 +24,45 @@
     },
     {
       "rank": 4,
+      "title": "Redis 穿透、击穿、雪崩怎么把库打垮的？别一上来就堆方案，按成本分层防",
+      "url": "https://www.51cto.com/article/864761.html",
+      "hot": "做工程不是凑八股文。先搞清楚这三种故障到底是怎么把 MySQL 打挂的，再按成本从低到高分层去防——能用两行代码挡住 80% 风险的，绝不第一天就往项目里塞新中间件。"
+    },
+    {
+      "rank": 5,
+      "title": "聊聊 Anthropic 的新语言 Rattle：AI 写代码、形式化验证与语言生态的未来",
+      "url": "https://www.51cto.com/article/864632.html",
+      "hot": "Rattle 指向的是一种不同的分层方式：未来的重要软件代码库，可能会逐渐裂成一薄一厚两层。上面是一层很薄、人类能一眼审清边界的规约层；下面是一层很厚、充满反直觉底层优化与数学证明的实现层，交给 AI 和证明检查器去反复迭代。"
+    },
+    {
+      "rank": 6,
       "title": "【三方库】HarmonyOS 7 Epublib 阅读器实战 06｜基于 Preferences 的书签持久化与会话一致性",
       "url": "https://ost.51cto.com/posts/68033",
       "hot": "写到第六篇，LeafReader已经有了清晰的出版物模型、目录跳转、可重排定位和资源生命周期。最后我不打算再增加一个与阅读无关的功能，而是回..."
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "HarmonyOS Audio Kit｜双声道延迟引发的单声道抵消与梳状滤波",
       "url": "https://ost.51cto.com/posts/68025",
       "hot": "先把播放音量调低，戴上耳机，听一遍这段六秒钟的小旋律。开头声音靠左，最后落到右边。中途不需要转头，先注意旋律经过正中的那一下，有没..."
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Zig 0.17 控制流：让代码按你的意思走",
       "url": "https://www.51cto.com/article/864964.html",
       "hot": "Zig 的控制流不算花哨，但有几个别的语言少见的招：带值的 switch、标签跳转、try/catch、还有编译期就能跑的循环。这篇带你捋一下zig控制流程。"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "利用 TLS 漏洞实现的完整“零点击”AirDrop 漏洞传播链",
       "url": "https://www.51cto.com/article/864963.html",
       "hot": "这个漏洞官方描述是“处于特权网络位置的攻击者可拦截网络流量”，大多数人第一反应是明文窃听。Calif 的切入点不一样：既然能伪造身份，那能不能骗过 AirDrop 的身份判断？"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "从 CMS 到 G1 到 ZGC：低延迟 GC 演进史",
       "url": "https://www.51cto.com/article/864959.html",
       "hot": "把这三代串起来看，低延迟 GC 的演进史就一句话：从\"停下来搬\"，到\"算着搬\"，最后到\"边跑边搬\"。"
-    },
-    {
-      "rank": 9,
-      "title": "npj Digital Medicine 2026 | 按症状追问的Dual-Agent如何采集眼科病史？一项与住院医师对照的预问诊随机试验",
-      "url": "https://www.51cto.com/article/864958.html",
-      "hot": "团队让两个大语言模型智能体分工，一个根据患者的回答追问，另一个同步整理病史。研究比较了这套系统与眼科住院医师在真实门诊中采集病史的质量，并考察补充眼部体征后，双方的诊断表现如何变化。"
-    },
-    {
-      "rank": 10,
-      "title": "TCP 协议：三次握手与四次挥手",
-      "url": "https://www.51cto.com/article/864954.html",
-      "hot": "TCP 面向连接、可靠传输、基于字节流——而\"可靠\"的基石，正是建立连接时的三次握手和断开连接时的四次挥手。"
     }
   ]
 }
