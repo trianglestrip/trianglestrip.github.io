@@ -1,68 +1,68 @@
 {
   "source": "juejin",
   "title": "稀土掘金",
-  "updated_at": "2026-12-27T15:33:05+00:00",
+  "updated_at": "2026-12-27T19:58:37+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Flutter Scene 0.25，惊艳你的 3D 世界观！AI 时代，为什么还要用 Flutter？",
       "url": "https://juejin.cn/post/7722741374046846991",
-      "hot": "360"
+      "hot": "378"
     },
     {
       "rank": 2,
       "title": "它先说“我不写”，判词问它敢不敢说“你错了”",
       "url": "https://juejin.cn/post/7722748406465298473",
-      "hot": "315"
+      "hot": "324"
     },
     {
       "rank": 3,
       "title": "Rstest 1.0 发布：用 Rspack 加速测试",
       "url": "https://juejin.cn/post/7722774343709769754",
-      "hot": "288"
+      "hot": "306"
     },
     {
       "rank": 4,
       "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
       "url": "https://juejin.cn/post/7722767952168484900",
-      "hot": "288"
+      "hot": "297"
     },
     {
       "rank": 5,
       "title": "一个外包程序员的 AI 自救实战",
       "url": "https://juejin.cn/post/7722800244233355264",
-      "hot": "198"
+      "hot": "207"
     },
     {
       "rank": 6,
-      "title": "我给 AI 塞了整份代码库，它却把三条消息前的约束忘了",
-      "url": "https://juejin.cn/post/7722742431655034906",
-      "hot": "171"
+      "title": "JDK 28 结构化并发转正：它到底补齐了 CompletableFuture 的哪块短板？",
+      "url": "https://juejin.cn/post/7722831957390950441",
+      "hot": "144"
     },
     {
       "rank": 7,
-      "title": "写给女儿的圣诞礼物：一棵会回应小手的极光圣诞树",
-      "url": "https://juejin.cn/post/7722675179207458851",
-      "hot": "162"
+      "title": "很多人学了 Go 这么久，还是没真正搞懂管道",
+      "url": "https://juejin.cn/post/7722795138578169906",
+      "hot": "144"
     },
     {
       "rank": 8,
-      "title": "很多人学了 Go 这么久，还是没真正搞懂管道",
-      "url": "https://juejin.cn/post/7722795138578169906",
-      "hot": "135"
-    },
-    {
-      "rank": 9,
-      "title": "JDK 28 结构化并发转正：它到底补齐了 CompletableFuture 的哪块短板？",
-      "url": "https://juejin.cn/post/7722831957390950441",
-      "hot": "135"
-    },
-    {
-      "rank": 10,
       "title": "我把土豆姐的 pstack 拆开读了一遍，做成了一个中文学习站",
       "url": "https://juejin.cn/post/7722777070082785295",
       "hot": "126"
+    },
+    {
+      "rank": 9,
+      "title": "Canvas 命中检测：几何计算、isPointInPath 与颜色拾取 3 种方案对比",
+      "url": "https://juejin.cn/post/7722741374047502351",
+      "hot": "126"
+    },
+    {
+      "rank": 10,
+      "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
+      "url": "https://juejin.cn/post/7723090322436374578",
+      "hot": "117"
     }
   ]
 }
