@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-27T23:27:05+00:00",
+  "updated_at": "2026-12-28T11:00:06+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "hot": "1058"
+      "hot": "1124"
     },
     {
       "rank": 2,
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "2163"
+      "hot": "2229"
     },
     {
       "rank": 3,
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "hot": "2957"
+      "hot": "2997"
     },
     {
       "rank": 4,
-      "title": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "11967"
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "hot": "821"
     },
     {
       "rank": 5,
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "hot": "5311"
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "hot": "12036"
     },
     {
       "rank": 6,
       "title": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "hot": "624"
+      "hot": "655"
     },
     {
       "rank": 7,
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "hot": "1219"
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "hot": "5364"
     },
     {
       "rank": 8,
-      "title": "TelegramMessenger/TinyASR",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "hot": "590"
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "hot": "1244"
     },
     {
       "rank": 9,
       "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "hot": "580"
+      "hot": "607"
     },
     {
       "rank": 10,
-      "title": "inclusionAI/Ling-3.3-flash",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "hot": "440"
+      "title": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "hot": "489"
     }
   ]
 }
