@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-27T23:26:52+00:00",
+  "updated_at": "2026-12-28T03:01:32+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,45 +24,45 @@
     },
     {
       "rank": 4,
-      "title": "Redis 穿透、击穿、雪崩怎么把库打垮的？别一上来就堆方案，按成本分层防",
-      "url": "https://www.51cto.com/article/864761.html",
-      "hot": "做工程不是凑八股文。先搞清楚这三种故障到底是怎么把 MySQL 打挂的，再按成本从低到高分层去防——能用两行代码挡住 80% 风险的，绝不第一天就往项目里塞新中间件。"
+      "title": "HarmonyOS7 鸿蒙懒布局实战，为什么出炉单首屏还在计算每笔订单的键？",
+      "url": "https://ost.51cto.com/posts/68240",
+      "hot": "早上七点半，面包店开门。第一张取货单要两个海盐黄油卷，还特意写了句&ldquo;分两袋装，袋口贴同一取货号&rdquo;。店员把两个纸袋并排放好，点一下&ldquo;..."
     },
     {
       "rank": 5,
-      "title": "聊聊 Anthropic 的新语言 Rattle：AI 写代码、形式化验证与语言生态的未来",
-      "url": "https://www.51cto.com/article/864632.html",
-      "hot": "Rattle 指向的是一种不同的分层方式：未来的重要软件代码库，可能会逐渐裂成一薄一厚两层。上面是一层很薄、人类能一眼审清边界的规约层；下面是一层很厚、充满反直觉底层优化与数学证明的实现层，交给 AI 和证明检查器去反复迭代。"
+      "title": "OH-SwiftUI 实战：用 Swift 给鸿蒙应用做一块记分牌",
+      "url": "https://ost.51cto.com/posts/68239",
+      "hot": "主队2比1领先，客队连拿两分。你在记分牌上点两次「客队+1」，除了客队的分数，还有哪里要变？主队领先客队反超::::最上面那行字。第一次点..."
     },
     {
       "rank": 6,
-      "title": "【三方库】HarmonyOS 7 Epublib 阅读器实战 06｜基于 Preferences 的书签持久化与会话一致性",
-      "url": "https://ost.51cto.com/posts/68033",
-      "hot": "写到第六篇，LeafReader已经有了清晰的出版物模型、目录跳转、可重排定位和资源生命周期。最后我不打算再增加一个与阅读无关的功能，而是回..."
+      "title": "MySQL缺少的AI特性，WodenBase补上了",
+      "url": "https://www.51cto.com/article/865157.html",
+      "hot": "MySQL 是全球最流行的开源数据库。很多团队用 MySQL 8.0 存订单、记流水、管客服知识库。可要让 AI 助手从知识库里找答案，MySQL 8.0 社区版一直缺少一项基础能力——原生向量相似度检索。"
     },
     {
       "rank": 7,
-      "title": "HarmonyOS Audio Kit｜双声道延迟引发的单声道抵消与梳状滤波",
-      "url": "https://ost.51cto.com/posts/68025",
-      "hot": "先把播放音量调低，戴上耳机，听一遍这段六秒钟的小旋律。开头声音靠左，最后落到右边。中途不需要转头，先注意旋律经过正中的那一下，有没..."
+      "title": "OpenAI连发八篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "url": "https://www.51cto.com/article/865128.html",
+      "hot": "就在刚刚，OpenAI一口气在GitHub上放出了8篇数学论文，宣称已经完整证明BSD猜想。"
     },
     {
       "rank": 8,
-      "title": "Zig 0.17 控制流：让代码按你的意思走",
-      "url": "https://www.51cto.com/article/864964.html",
-      "hot": "Zig 的控制流不算花哨，但有几个别的语言少见的招：带值的 switch、标签跳转、try/catch、还有编译期就能跑的循环。这篇带你捋一下zig控制流程。"
+      "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+      "url": "https://www.51cto.com/article/865126.html",
+      "hot": "眼瞅着2026年就要过完了，谷歌官方一口气盘点了过去一年最实用的70条AI使用技巧。"
     },
     {
       "rank": 9,
-      "title": "利用 TLS 漏洞实现的完整“零点击”AirDrop 漏洞传播链",
-      "url": "https://www.51cto.com/article/864963.html",
-      "hot": "这个漏洞官方描述是“处于特权网络位置的攻击者可拦截网络流量”，大多数人第一反应是明文窃听。Calif 的切入点不一样：既然能伪造身份，那能不能骗过 AirDrop 的身份判断？"
+      "title": "金蝶 EAS Cloud 文件上传远程代码执行漏洞 (QVD-2026-138704)【复现】",
+      "url": "https://www.51cto.com/article/865153.html",
+      "hot": "QVD-2026-138704 是一条典型的低门槛、高后果链路：上传接口校验缺陷直接转化为服务权限的远程代码执行，CVSS 9.8 与之相符。"
     },
     {
       "rank": 10,
-      "title": "从 CMS 到 G1 到 ZGC：低延迟 GC 演进史",
-      "url": "https://www.51cto.com/article/864959.html",
-      "hot": "把这三代串起来看，低延迟 GC 的演进史就一句话：从\"停下来搬\"，到\"算着搬\"，最后到\"边跑边搬\"。"
+      "title": "黎曼猜想还能这么证？昔日学生和Claude这招，连菲奖得主都没想到！",
+      "url": "https://www.51cto.com/article/865125.html",
+      "hot": "近日，在一段访谈中，Tsimerman聊起了自己研读这份证明的经历。读下来，他的感受是「太过瘾了」。"
     }
   ]
 }

@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-27T23:26:56+00:00",
+  "updated_at": "2026-12-28T03:01:38+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "Meerkat v1.0.0 正式版发布，服务器集群实时监控平台",
+      "url": "https://www.oschina.net/news/504570",
+      "hot": "Mon, 28 Dec 2026 08:52:27 +0800"
+    },
+    {
+      "rank": 2,
+      "title": "枫树浏览器创始人推出AI智能体专用浏览器Embiody 1.0，配套MCP工具BrowserDo",
+      "url": "https://www.oschina.net/news/504568",
+      "hot": "Mon, 28 Dec 2026 08:05:02 +0800"
+    },
+    {
+      "rank": 3,
       "title": "Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付",
       "url": "https://www.oschina.net/news/504567",
       "hot": "Mon, 28 Dec 2026 01:02:59 +0800"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
       "url": "https://www.oschina.net/news/504566",
       "hot": "Mon, 28 Dec 2026 00:46:02 +0800"
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "title": "DBPanel 1.1.10 发布：网站过载保护、Node.js 托管和 DBStats 极速安装",
+      "url": "https://www.oschina.net/news/504564",
+      "hot": "Sun, 27 Dec 2026 15:38:23 +0800"
+    },
+    {
+      "rank": 6,
+      "title": "《EdgeOne 自动部署》插件发布，Z-BlogPHP 接入 EdgeOne Makers",
+      "url": "https://www.oschina.net/news/504563",
+      "hot": "Sun, 27 Dec 2026 11:47:17 +0800"
+    },
+    {
+      "rank": 7,
+      "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
+      "url": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
+      "hot": "Sat, 26 Dec 2026 17:33:03 +0800"
+    },
+    {
+      "rank": 8,
+      "title": "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式",
+      "url": "https://www.oschina.net/news/504561",
+      "hot": "Sat, 26 Dec 2026 16:05:21 +0800"
+    },
+    {
+      "rank": 9,
       "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
       "url": "https://www.oschina.net/doc/866",
       "hot": "Fri, 25 Dec 2026 18:11:08 +0800"
     },
     {
-      "rank": 4,
+      "rank": 10,
       "title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
       "url": "https://www.oschina.net/news/504556",
       "hot": "Fri, 25 Dec 2026 17:01:37 +0800"
-    },
-    {
-      "rank": 5,
-      "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
-      "url": "https://www.oschina.net/news/504555",
-      "hot": "Fri, 25 Dec 2026 16:43:53 +0800"
-    },
-    {
-      "rank": 6,
-      "title": "Go Learning &amp; Documentation Translations 简体中文版 v2 正式上线",
-      "url": "https://www.oschina.net/news/504553",
-      "hot": "Fri, 25 Dec 2026 16:22:49 +0800"
-    },
-    {
-      "rank": 7,
-      "title": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
-      "url": "https://www.oschina.net/news/504550",
-      "hot": "Fri, 25 Dec 2026 15:08:40 +0800"
-    },
-    {
-      "rank": 8,
-      "title": "qData 主数据平台（qData-mdm）开源版 v1.1.0 发布：新增流程管理与任务管理，提升主数据审批与协同效率",
-      "url": "https://www.oschina.net/news/504549",
-      "hot": "Fri, 25 Dec 2026 14:58:20 +0800"
-    },
-    {
-      "rank": 9,
-      "title": "🔥ApiGo 接口发布平台 v5.6.3 发布",
-      "url": "https://www.oschina.net/news/504547",
-      "hot": "Fri, 25 Dec 2026 11:49:28 +0800"
-    },
-    {
-      "rank": 10,
-      "title": "主数据平台1.9.0发布，专注解决单点登录和开放平台",
-      "url": "https://www.oschina.net/news/504542",
-      "hot": "Fri, 25 Dec 2026 09:54:29 +0800"
     }
   ]
 }
