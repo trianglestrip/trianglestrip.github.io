@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-28T11:00:07+00:00",
+  "updated_at": "2026-12-28T21:22:13+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -42,15 +42,15 @@
     },
     {
       "rank": 7,
-      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-      "url": "https://huggingface.co/papers/2412.20138",
-      "hot": "177"
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "hot": "83"
     },
     {
       "rank": 8,
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "url": "https://huggingface.co/papers/2612.41443",
-      "hot": "36"
+      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "url": "https://huggingface.co/papers/2412.20138",
+      "hot": "177"
     },
     {
       "rank": 9,

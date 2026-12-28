@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-28T10:59:52+00:00",
+  "updated_at": "2026-12-28T21:22:03+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
+      "url": "https://www.oschina.net/news/504599",
+      "hot": "Mon, 28 Dec 2026 19:25:59 +0800"
+    },
+    {
+      "rank": 2,
+      "title": "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业",
+      "url": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes",
+      "hot": "Mon, 28 Dec 2026 18:59:25 +0800"
+    },
+    {
+      "rank": 3,
       "title": "MongoPlus 2.2.0 更新公告",
       "url": "https://www.oschina.net/news/504597",
       "hot": "Mon, 28 Dec 2026 18:24:09 +0800"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！",
       "url": "https://my.oschina.net/u/4518156/blog/19864384",
       "hot": "Mon, 28 Dec 2026 18:00:41 +0800"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？",
       "url": "https://www.oschina.net/doc/869",
       "hot": "Mon, 28 Dec 2026 17:52:20 +0800"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
       "url": "https://www.oschina.net/news/504594/esr-osai-defense",
       "hot": "Mon, 28 Dec 2026 17:36:23 +0800"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "酷瓜云课堂（网校开源版）v2.0.4 发布，修复验证登录CRC32碰撞问题",
       "url": "https://www.oschina.net/news/504593",
       "hot": "Mon, 28 Dec 2026 17:31:49 +0800"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench",
       "url": "https://www.oschina.net/doc/867",
       "hot": "Mon, 28 Dec 2026 17:12:41 +0800"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
       "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
       "hot": "Mon, 28 Dec 2026 16:51:14 +0800"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "AtomUI OSS 语义化版本与公开 API 兼容性规范",
       "url": "https://www.oschina.net/news/504590",
       "hot": "Mon, 28 Dec 2026 16:01:02 +0800"
-    },
-    {
-      "rank": 9,
-      "title": "Solaris 11.4 将成为唯一获得甲骨文提供更新的版本",
-      "url": "https://www.oschina.net/news/504588/solaris-gets-closer-to-a-final-sunset-as-oracle",
-      "hot": "Mon, 28 Dec 2026 15:27:47 +0800"
-    },
-    {
-      "rank": 10,
-      "title": "DBStats 统计分析系统 1.0.0 发布，支持自托管的网站统计与商城经营分析",
-      "url": "https://www.oschina.net/news/504587",
-      "hot": "Mon, 28 Dec 2026 15:08:35 +0800"
     }
   ]
 }
