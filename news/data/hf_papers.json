@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-28T21:22:13+00:00",
+  "updated_at": "2026-12-29T03:48:53+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -44,7 +44,7 @@
       "rank": 7,
       "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
       "url": "https://huggingface.co/papers/2612.41456",
-      "hot": "83"
+      "hot": "87"
     },
     {
       "rank": 8,
@@ -54,9 +54,9 @@
     },
     {
       "rank": 9,
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "hot": "18"
+      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "url": "https://huggingface.co/papers/2611.26603",
+      "hot": "42"
     },
     {
       "rank": 10,

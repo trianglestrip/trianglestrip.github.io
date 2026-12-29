@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-28T21:21:59+00:00",
+  "updated_at": "2026-12-29T03:48:37+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,45 +24,45 @@
     },
     {
       "rank": 4,
-      "title": "从光影美学到计算摄影：Feiray 绯光相机如何实现清透感",
-      "url": "https://ost.51cto.com/posts/68252",
-      "hot": "大家好，今天和大家聊一聊手机摄影中的光影。不知道大家有没有关注过大疆Pocket的拍摄效果，幽蓝君非常喜欢它拍摄人像时那种清澈、通透的感..."
+      "title": "AI 降本不能只盯 Token：MongoDB 以数据架构现代化减少返工，支撑生产级 AI 落地",
+      "url": "https://www.51cto.com/article/865305.html",
+      "hot": "随着 AI 从试点探索走向业务投产，企业关注的问题已经从“要不要使用 AI”转向“如何控制 AI 成本”。模型定价、Token 账单、GPU 成本、软件许可费和云资源消耗等支出直观可见，也最容易衡量，但它们并不是 AI 成本的全部。"
     },
     {
       "rank": 5,
-      "title": "HarmonyOS 7App Linking Kit与 绒绒邮局 手记：把一只毛绒玩具装进链接",
-      "url": "https://ost.51cto.com/posts/68250",
-      "hot": "「绒绒邮局」是一个很小的应用：挑一只毛绒玩偶，写一句想说的话，把它变成一条链接；朋友点开链接，应用直接翻到那只玩偶的签收页，拆出一..."
+      "title": "HarmonyOS搜索实战：为什么输入了南京，最后显示的却是南的搜索结果？",
+      "url": "https://ost.51cto.com/posts/68341",
+      "hot": "大家好，今天和大家分享一个在开发搜索功能时比较容易遇到的问题。我们在搜索框中输入一个&ldquo;南&rdquo;字，下面显示了南京、南宁、南昌等几个城市..."
     },
     {
       "rank": 6,
+      "title": "HarmonyOS 7.0 ArkTS 对比实验：@ReusableV2 与 LazyForEach 做长列表",
+      "url": "https://ost.51cto.com/posts/68340",
+      "hot": "哈喽大家好，我是木斯佳，状态管理V2推出来有一阵了，但前面几篇一直在讲Kit的新能力，还没专门拿它做过一个Demo。这次补上，顺手把另一个..."
+    },
+    {
+      "rank": 7,
+      "title": "skills.sh 热榜出现冒牌 Skill，你装的是李逵还是李鬼？",
+      "url": "https://www.51cto.com/article/864877.html",
+      "hot": "从热榜刷单、审计滞后、Markdown 暗度陈仓，一路追到本地双目录漏检，把整条链路摊在桌面上看，所有弯路其实最后都指向同一个非常现实的工程问题：今天我逐行审过这份 Skill，明天同事安装的时候，怎么确保他拿到的还是我审过的那一份，而且就算真出问题，也能把影响关在笼子里？"
+    },
+    {
+      "rank": 8,
       "title": "MySQL缺少的AI特性，WodenBase补上了",
       "url": "https://www.51cto.com/article/865157.html",
       "hot": "MySQL 是全球最流行的开源数据库。很多团队用 MySQL 8.0 存订单、记流水、管客服知识库。可要让 AI 助手从知识库里找答案，MySQL 8.0 社区版一直缺少一项基础能力——原生向量相似度检索。"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "OpenAI连发八篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
       "url": "https://www.51cto.com/article/865128.html",
       "hot": "就在刚刚，OpenAI一口气在GitHub上放出了8篇数学论文，宣称已经完整证明BSD猜想。"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
       "url": "https://www.51cto.com/article/865126.html",
       "hot": "眼瞅着2026年就要过完了，谷歌官方一口气盘点了过去一年最实用的70条AI使用技巧。"
-    },
-    {
-      "rank": 9,
-      "title": "金蝶 EAS Cloud 文件上传远程代码执行漏洞 (QVD-2026-138704)【复现】",
-      "url": "https://www.51cto.com/article/865153.html",
-      "hot": "QVD-2026-138704 是一条典型的低门槛、高后果链路：上传接口校验缺陷直接转化为服务权限的远程代码执行，CVSS 9.8 与之相符。"
-    },
-    {
-      "rank": 10,
-      "title": "黎曼猜想还能这么证？昔日学生和Claude这招，连菲奖得主都没想到！",
-      "url": "https://www.51cto.com/article/865125.html",
-      "hot": "近日，在一段访谈中，Tsimerman聊起了自己研读这份证明的经历。读下来，他的感受是「太过瘾了」。"
     }
   ]
 }

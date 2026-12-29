@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-28T21:22:03+00:00",
+  "updated_at": "2026-12-29T03:48:41+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级",
+      "url": "https://www.oschina.net/news/504604",
+      "hot": "Tue, 29 Dec 2026 10:41:02 +0800"
+    },
+    {
+      "rank": 2,
+      "title": "开源跨平台 Markdown 编辑器 FinchMark 发布：主打低门槛编辑与 .mdz 图片打包",
+      "url": "https://www.oschina.net/news/504603",
+      "hot": "Tue, 29 Dec 2026 10:27:02 +0800"
+    },
+    {
+      "rank": 3,
+      "title": "JeeSite V5.20.1 发布，大量的体验优化，性能提升，让操作更丝滑",
+      "url": "https://www.oschina.net/news/504601",
+      "hot": "Tue, 29 Dec 2026 09:45:28 +0800"
+    },
+    {
+      "rank": 4,
+      "title": "ObjectStack 开源：基于 TypeScript 元数据的可执行业务本体协议与运行时框架",
+      "url": "https://www.oschina.net/news/504600",
+      "hot": "Tue, 29 Dec 2026 09:27:07 +0800"
+    },
+    {
+      "rank": 5,
       "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
       "url": "https://www.oschina.net/news/504599",
       "hot": "Mon, 28 Dec 2026 19:25:59 +0800"
     },
     {
-      "rank": 2,
+      "rank": 6,
       "title": "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业",
       "url": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes",
       "hot": "Mon, 28 Dec 2026 18:59:25 +0800"
     },
     {
-      "rank": 3,
+      "rank": 7,
       "title": "MongoPlus 2.2.0 更新公告",
       "url": "https://www.oschina.net/news/504597",
       "hot": "Mon, 28 Dec 2026 18:24:09 +0800"
     },
     {
-      "rank": 4,
+      "rank": 8,
       "title": "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！",
       "url": "https://my.oschina.net/u/4518156/blog/19864384",
       "hot": "Mon, 28 Dec 2026 18:00:41 +0800"
     },
     {
-      "rank": 5,
+      "rank": 9,
       "title": "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？",
       "url": "https://www.oschina.net/doc/869",
       "hot": "Mon, 28 Dec 2026 17:52:20 +0800"
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
       "url": "https://www.oschina.net/news/504594/esr-osai-defense",
       "hot": "Mon, 28 Dec 2026 17:36:23 +0800"
-    },
-    {
-      "rank": 7,
-      "title": "酷瓜云课堂（网校开源版）v2.0.4 发布，修复验证登录CRC32碰撞问题",
-      "url": "https://www.oschina.net/news/504593",
-      "hot": "Mon, 28 Dec 2026 17:31:49 +0800"
-    },
-    {
-      "rank": 8,
-      "title": "香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench",
-      "url": "https://www.oschina.net/doc/867",
-      "hot": "Mon, 28 Dec 2026 17:12:41 +0800"
-    },
-    {
-      "rank": 9,
-      "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
-      "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
-      "hot": "Mon, 28 Dec 2026 16:51:14 +0800"
-    },
-    {
-      "rank": 10,
-      "title": "AtomUI OSS 语义化版本与公开 API 兼容性规范",
-      "url": "https://www.oschina.net/news/504590",
-      "hot": "Mon, 28 Dec 2026 16:01:02 +0800"
     }
   ]
 }

@@ -1,9 +1,8 @@
 {
   "source": "douban_movie",
   "title": "豆瓣电影",
-  "updated_at": "2026-12-28T21:21:40+00:00",
-  "fetch_ok": false,
-  "error": "HTTP Error 403: Forbidden",
+  "updated_at": "2026-12-29T03:48:11+00:00",
+  "fetch_ok": true,
   "items": [
     {
       "rank": 1,
@@ -55,15 +54,15 @@
     },
     {
       "rank": 9,
-      "title": "此刻的生活",
-      "url": "https://movie.douban.com/subject/36449466/",
-      "hot": "评分 5.9"
-    },
-    {
-      "rank": 10,
       "title": "八仙！",
       "url": "https://movie.douban.com/subject/36882191/",
       "hot": "评分 8.2"
+    },
+    {
+      "rank": 10,
+      "title": "梦响年代",
+      "url": "https://movie.douban.com/subject/36924132/",
+      "hot": "评分 9.0"
     }
   ]
 }
