@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-29T03:48:29+00:00",
+  "updated_at": "2026-12-29T11:44:14+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "【AI智能体】SpringBoot AI CRM 项目从部署到二次开发实战操作详解",
       "url": "https://blog.csdn.net/zhangcongyi420/article/details/172262357",
-      "hot": "17638"
+      "hot": "20050"
     },
     {
       "rank": 2,
       "title": "【人工智能驱动的电催化研究-24】线性回归——从平方误差到参数",
       "url": "https://blog.csdn.net/2402_84593233/article/details/173202425",
-      "hot": "17465"
+      "hot": "17271"
     },
     {
       "rank": 3,
-      "title": "两台 DGX Spark 跑 Qwen4，怎么部署？多人共使用效果如何？",
-      "url": "https://blog.csdn.net/Haozhongqing/article/details/173190987",
-      "hot": "15556"
+      "title": "开源工程评测｜NVIDIA/physicsnemo：面向物理机器学习 Physics‑AI 的 SciML 框架",
+      "url": "https://blog.csdn.net/TunerT_TQ/article/details/173152741",
+      "hot": "16585"
     },
     {
       "rank": 4,
-      "title": "开源工程评测｜NVIDIA/physicsnemo：面向物理机器学习 Physics‑AI 的 SciML 框架",
-      "url": "https://blog.csdn.net/TunerT_TQ/article/details/173152741",
-      "hot": "14170"
+      "title": "从零吃透分布式系统与 Redis：一条从单机到微服务的架构演进之路",
+      "url": "https://blog.csdn.net/2601_94861874/article/details/173154245",
+      "hot": "15124"
     },
     {
       "rank": 5,
-      "title": "12GB内存如何运行748B模型：从专家缓存算到每个Token的读取量",
-      "url": "https://blog.csdn.net/weixin_74809706/article/details/172947624",
-      "hot": "14048"
+      "title": "两台 DGX Spark 跑 Qwen4，怎么部署？多人共使用效果如何？",
+      "url": "https://blog.csdn.net/Haozhongqing/article/details/173190987",
+      "hot": "14815"
     },
     {
       "rank": 6,
-      "title": "从零吃透分布式系统与 Redis：一条从单机到微服务的架构演进之路",
-      "url": "https://blog.csdn.net/2601_94861874/article/details/173154245",
-      "hot": "13804"
+      "title": "写在 2026 年的末尾，致AI时代迷茫的你",
+      "url": "https://blog.csdn.net/Face_FeaR/article/details/173244927",
+      "hot": "13335"
     },
     {
       "rank": 7,
-      "title": "【超音速】从切片抽检到工业CT，高端PCB正在迎来怎样的质量管理变革？",
-      "url": "https://blog.csdn.net/he_zhidan/article/details/173151535",
-      "hot": "12906"
+      "title": "AI 客服查订单总答错？用 Spring AI 接入实时订单查询与转人工",
+      "url": "https://blog.csdn.net/2403_86779341/article/details/173205256",
+      "hot": "12752"
     },
     {
       "rank": 8,
-      "title": "AI 日报（2026年12月28日）",
-      "url": "https://blog.csdn.net/u130130/article/details/173189798",
-      "hot": "11849"
+      "title": "【LangChainV1】（三）Agent 核心能力：模型、工具、提示词、结构化输出与状态",
+      "url": "https://blog.csdn.net/2601_96587588/article/details/173000740",
+      "hot": "12079"
     },
     {
       "rank": 9,
-      "title": "AI 客服查订单总答错？用 Spring AI 接入实时订单查询与转人工",
-      "url": "https://blog.csdn.net/2403_86779341/article/details/173205256",
-      "hot": "11515"
+      "title": "假冒 Qwen4 模型投毒事件解读：一场不碰权重的 AI 供应链攻击",
+      "url": "https://blog.csdn.net/Rqaqedamancy/article/details/173196124",
+      "hot": "11954"
     },
     {
       "rank": 10,
-      "title": "Spark - 内存配置优化：堆内存与存储内存调优",
-      "url": "https://blog.csdn.net/qq_41187124/article/details/157697595",
-      "hot": "11181"
+      "title": "Linux网络——Reactor反应堆模式",
+      "url": "https://blog.csdn.net/2501_93697341/article/details/173058935",
+      "hot": "11547"
     }
   ]
 }

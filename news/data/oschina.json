@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-29T03:48:41+00:00",
+  "updated_at": "2026-12-29T11:44:28+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级",
-      "url": "https://www.oschina.net/news/504604",
-      "hot": "Tue, 29 Dec 2026 10:41:02 +0800"
+      "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
+      "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
+      "hot": "Tue, 29 Dec 2026 18:59:47 +0800"
     },
     {
       "rank": 2,
-      "title": "开源跨平台 Markdown 编辑器 FinchMark 发布：主打低门槛编辑与 .mdz 图片打包",
-      "url": "https://www.oschina.net/news/504603",
-      "hot": "Tue, 29 Dec 2026 10:27:02 +0800"
+      "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
+      "url": "https://www.oschina.net/news/504633",
+      "hot": "Tue, 29 Dec 2026 17:59:17 +0800"
     },
     {
       "rank": 3,
-      "title": "JeeSite V5.20.1 发布，大量的体验优化，性能提升，让操作更丝滑",
-      "url": "https://www.oschina.net/news/504601",
-      "hot": "Tue, 29 Dec 2026 09:45:28 +0800"
+      "title": "爱丁堡大学将 OpenMP 和 OpenACC 程序移植到 Tenstorrent 加速器",
+      "url": "https://www.oschina.net/doc/878",
+      "hot": "Tue, 29 Dec 2026 17:58:29 +0800"
     },
     {
       "rank": 4,
-      "title": "ObjectStack 开源：基于 TypeScript 元数据的可执行业务本体协议与运行时框架",
-      "url": "https://www.oschina.net/news/504600",
-      "hot": "Tue, 29 Dec 2026 09:27:07 +0800"
+      "title": "Anthropic 承认 Claude 桌面版检测代码越界，已停用 Umber Finch",
+      "url": "https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers",
+      "hot": "Tue, 29 Dec 2026 16:59:33 +0800"
     },
     {
       "rank": 5,
-      "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
-      "url": "https://www.oschina.net/news/504599",
-      "hot": "Mon, 28 Dec 2026 19:25:59 +0800"
+      "title": "Mugsun 1.0 开源中后台上线，顺带发了 uni-app x 五端组件库 v1.1.0",
+      "url": "https://www.oschina.net/news/504628",
+      "hot": "Tue, 29 Dec 2026 16:52:24 +0800"
     },
     {
       "rank": 6,
-      "title": "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业",
-      "url": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes",
-      "hot": "Mon, 28 Dec 2026 18:59:25 +0800"
+      "title": "12 张 AI 生成的全景图，腾讯与四川大学等将其还原成立体场景",
+      "url": "https://www.oschina.net/doc/873",
+      "hot": "Tue, 29 Dec 2026 16:41:10 +0800"
     },
     {
       "rank": 7,
-      "title": "MongoPlus 2.2.0 更新公告",
-      "url": "https://www.oschina.net/news/504597",
-      "hot": "Mon, 28 Dec 2026 18:24:09 +0800"
+      "title": "2027 年，Code2Video 会长出更多重磅能力",
+      "url": "https://my.oschina.net/u/9771256/blog/19854851",
+      "hot": "Tue, 29 Dec 2026 15:55:36 +0800"
     },
     {
       "rank": 8,
-      "title": "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！",
-      "url": "https://my.oschina.net/u/4518156/blog/19864384",
-      "hot": "Mon, 28 Dec 2026 18:00:41 +0800"
+      "title": "马斯克：22 万块 GB300 训练完 3.6T 模型只要 20 天，旧 JAX 栈要半年",
+      "url": "https://www.oschina.net/news/504616",
+      "hot": "Tue, 29 Dec 2026 15:18:42 +0800"
     },
     {
       "rank": 9,
-      "title": "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？",
-      "url": "https://www.oschina.net/doc/869",
-      "hot": "Mon, 28 Dec 2026 17:52:20 +0800"
+      "title": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
+      "url": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
+      "hot": "Tue, 29 Dec 2026 14:54:45 +0800"
     },
     {
       "rank": 10,
-      "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
-      "url": "https://www.oschina.net/news/504594/esr-osai-defense",
-      "hot": "Mon, 28 Dec 2026 17:36:23 +0800"
+      "title": "🔥企业数据 安全访问平台 v6.6.0 发布",
+      "url": "https://www.oschina.net/news/504614",
+      "hot": "Tue, 29 Dec 2026 14:45:35 +0800"
     }
   ]
 }

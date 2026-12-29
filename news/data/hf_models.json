@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-29T03:48:52+00:00",
+  "updated_at": "2026-12-29T11:44:46+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "hot": "1228"
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "hot": "1382"
     },
     {
       "rank": 2,
-      "title": "TelegramMessenger/TinyASR",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "hot": "1168"
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "hot": "1263"
     },
     {
       "rank": 3,
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "2300"
+      "hot": "2337"
     },
     {
       "rank": 4,
-      "title": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "12168"
+      "title": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "hot": "764"
     },
     {
       "rank": 5,
-      "title": "FermionResearch/Neutrino-2",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "hot": "725"
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "hot": "12225"
     },
     {
       "rank": 6,
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "hot": "3084"
+      "hot": "3117"
     },
     {
       "rank": 7,
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "hot": "5451"
+      "hot": "5504"
     },
     {
       "rank": 8,
-      "title": "tencent/Hy4.1-flash",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "hot": "533"
+      "title": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "hot": "666"
     },
     {
       "rank": 9,
       "title": "inclusionAI/Ling-3.3-flash",
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "hot": "527"
+      "hot": "556"
     },
     {
       "rank": 10,
-      "title": "neuphonic/neutts-mini-1",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "hot": "592"
+      "title": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "hot": "550"
     }
   ]
 }
