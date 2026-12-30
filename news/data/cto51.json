@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-30T00:30:47+00:00",
+  "updated_at": "2026-12-30T07:00:58+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,45 +24,45 @@
     },
     {
       "rank": 4,
-      "title": "毛球对跖点与 HarmonyOS 7 离线地理计算：把地球翻个面",
-      "url": "https://ost.51cto.com/posts/68418",
-      "hot": "偶然听到阎鹤祥讲了一段关于&ldquo;对跖点&rdquo;的脱口秀。&ldquo;对跖点&rdquo;也作&ldquo;对趾点&rdquo;，指的是地球上与某点隔着地心相对的那个位置。他骑摩托一路跑到..."
+      "title": "HarmonyOS 动效实战：标题栏线条小猫的实现 —— 帧动画选型、状态机管理与资源优化",
+      "url": "https://ost.51cto.com/posts/68589",
+      "hot": "HarmonyOS动效实战：标题栏线条小猫的实现&mdash;&mdash;帧动画选型、状态机管理与资源优化本文以应用[「不想上班」](https:appgallery.huawei.comapp..."
     },
     {
       "rank": 5,
-      "title": "HarmonyOS7 鸿蒙相册转场实战，滑到哪张大图就缩回哪张缩略图",
-      "url": "https://ost.51cto.com/posts/68417",
-      "hot": "给手机换壁纸，我在相册里挑中了一张蓝顶教堂。点开大图才想起来，这张是横着拍的。试着用手挡住两边，屋顶倒是还在，旁边那一片白房子全没..."
+      "title": "【三方库】HarmonyOS 7 AmbilWarna 拼豆图纸开发（五）｜四邻域孤点检测与细节保护",
+      "url": "https://ost.51cto.com/posts/68588",
+      "hot": "打开豆绘，载入默认灯塔，先忍住别碰&ldquo;确认清理&rdquo;。把修图页上的预览打开，找第十七列、第二十二行。第一篇里我特意把它的数组下标写了下来..."
     },
     {
       "rank": 6,
-      "title": "“AI教父”辛顿年末预警：2027年或迎来AI的“切尔诺贝利时刻”！我唯一的遗憾，是太晚意识到危险",
-      "url": "https://www.51cto.com/article/865314.html",
-      "hot": "美国当地时间12月27日，诺贝尔物理学奖得主辛顿在美国广播公司（ABC）《本周》节目中，和主持人谈到了AI在2026年的表现，以及他对2027年的判断。"
+      "title": "DeepSeek 工程师的年终总结，他正在亲手教会 AI 取代自己",
+      "url": "https://www.51cto.com/article/865383.html",
+      "hot": "做过底层性能调优的人大概都知道，现代芯片里的张量计算单元算得飞快，真正拖慢速度的，往往是把数据从大显存（HBM）搬进片上存储器（SRAM）的那段路——好比大厨炒菜三秒一锅，却老得自己跑去冷库一趟趟端食材。"
     },
     {
       "rank": 7,
-      "title": "雪花算法如何生成全局唯一 ID？",
-      "url": "https://www.51cto.com/article/865075.html",
-      "hot": "雪花算法不是随机数生成器，而是一套编码规则。它把分布式唯一性拆成了三个可以分别管理的问题：「时间隔离、节点隔离和毫秒内计数。」​"
+      "title": "UltraCache：高性能 KV Cache 架构实践",
+      "url": "https://www.51cto.com/article/865448.html",
+      "hot": "缓存与推理服务伴生。 UltraCache 利用推理机富余的主机内存、SSD 和 RDMA 带宽，按网络域自动组池，随推理服务扩缩容。每台新增推理机都能分担索引查询和数据读写。"
     },
     {
       "rank": 8,
-      "title": "AI 降本不能只盯 Token：MongoDB 以数据架构现代化减少返工，支撑生产级 AI 落地",
-      "url": "https://www.51cto.com/article/865305.html",
-      "hot": "随着 AI 从试点探索走向业务投产，企业关注的问题已经从“要不要使用 AI”转向“如何控制 AI 成本”。模型定价、Token 账单、GPU 成本、软件许可费和云资源消耗等支出直观可见，也最容易衡量，但它们并不是 AI 成本的全部。"
+      "title": "私钥没被偷，钱照样划出去了  ——关于银企直联的分析",
+      "url": "https://www.51cto.com/article/865387.html",
+      "hot": "密码学没有输给AI，失效的是把审批、改参数、盖章和看日志放在同一间屋子里的授权假设。企业要继续享受银企直联的效率，就得接受一个交换，让盖章的机器专心盖章，把决定这笔钱该不该付出去的权力放到它够不到的地方。签名真实，不等于业务真实。"
     },
     {
       "rank": 9,
-      "title": "2027年数据治理五大发展趋势研究",
-      "url": "https://www.51cto.com/article/865288.html",
-      "hot": "2026年末，国家数据局、Gartner、IDC 及多家国内外机构陆续发布面向 2027 年的工作部署与技术预测。本文梳理了 2027 年数据治理领域的五个主要趋势，并结合企业实践给出实施建议。"
+      "title": "突发！数学界大一统来了？匿名大佬甩出GLn广义黎曼猜想全证明，MIT已验证过半",
+      "url": "https://www.51cto.com/article/865429.html",
+      "hot": "一个名为“constantterm”的匿名GitHub账户上传了仓库gln，宣称用Lean形式化证明了Langlands纲领中的关键进展。"
     },
     {
       "rank": 10,
-      "title": "不给攻击策略，反而更容易攻破大模型？",
-      "url": "https://www.51cto.com/article/865287.html",
-      "hot": "当 Agent 不再只是执行预设流程，而是开始自主决定下一步应该做什么时，安全防御也必须从单次请求检测走向对整个交互过程的持续治理。"
+      "title": "一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型NeuroPlato",
+      "url": "https://www.51cto.com/article/865428.html",
+      "hot": "清华大学贾晓轩、王立元团队提出并开源了跨模态、跨物种的通用大脑基础模型 NeuroPlato。"
     }
   ]
 }

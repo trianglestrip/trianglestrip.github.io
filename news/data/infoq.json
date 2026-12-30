@@ -1,68 +1,68 @@
 {
   "source": "infoq",
   "title": "InfoQ",
-  "updated_at": "2026-12-30T00:30:52+00:00",
+  "updated_at": "2026-12-30T07:01:04+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "AI 时代，我们该如何守住人类的主体性",
+      "url": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 30 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "rank": 2,
+      "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+      "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 30 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "rank": 3,
+      "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+      "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 30 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "rank": 4,
+      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 30 Dec 2026 11:04:22 GMT"
+    },
+    {
+      "rank": 5,
+      "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+      "url": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 30 Dec 2026 11:00:59 GMT"
+    },
+    {
+      "rank": 6,
+      "title": "Cloudflare 针对 Workers 和 Durable Object 推出了支出限额",
+      "url": "https://www.infoq.cn/article/j2qARufR74pAocOowN8q?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 30 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "rank": 7,
+      "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
+      "url": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF?utm_source=rss&utm_medium=article",
+      "hot": "Wed, 30 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "rank": 8,
       "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
       "url": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&utm_medium=article",
       "hot": "Tue, 29 Dec 2026 17:15:11 GMT"
     },
     {
-      "rank": 2,
+      "rank": 9,
       "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
       "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
       "hot": "Tue, 29 Dec 2026 16:11:28 GMT"
     },
     {
-      "rank": 3,
+      "rank": 10,
       "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
       "url": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&utm_medium=article",
       "hot": "Tue, 29 Dec 2026 14:48:57 GMT"
-    },
-    {
-      "rank": 4,
-      "title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
-      "url": "https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN?utm_source=rss&utm_medium=article",
-      "hot": "Tue, 29 Dec 2026 14:10:16 GMT"
-    },
-    {
-      "rank": 5,
-      "title": "Pinterest 重构了 Guardian 滥用检测平台，将索引数据的规模从 2 万列缩减至 1 千列",
-      "url": "https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll?utm_source=rss&utm_medium=article",
-      "hot": "Tue, 29 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "rank": 6,
-      "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
-      "url": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
-      "hot": "Tue, 29 Dec 2026 13:08:01 GMT"
-    },
-    {
-      "rank": 7,
-      "title": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
-      "url": "https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&utm_medium=article",
-      "hot": "Tue, 29 Dec 2026 13:00:00 GMT"
-    },
-    {
-      "rank": 8,
-      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
-      "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
-      "hot": "Tue, 29 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "rank": 9,
-      "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
-      "url": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article",
-      "hot": "Tue, 29 Dec 2026 11:57:44 GMT"
-    },
-    {
-      "rank": 10,
-      "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
-      "url": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
-      "hot": "Tue, 29 Dec 2026 11:47:47 GMT"
     }
   ]
 }

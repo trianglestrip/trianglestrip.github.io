@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-29T19:10:38+00:00",
+  "updated_at": "2026-12-30T07:01:17+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "hot": "1725"
+      "hot": "2193"
     },
     {
       "rank": 2,
       "title": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "hot": "1290"
+      "hot": "1357"
     },
     {
       "rank": 3,
       "title": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "hot": "898"
+      "hot": "1039"
     },
     {
       "rank": 4,
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "2358"
+      "hot": "2431"
     },
     {
       "rank": 5,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "12256"
+      "hot": "12351"
     },
     {
       "rank": 6,
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "hot": "3140"
+      "hot": "3192"
     },
     {
       "rank": 7,
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "hot": "5527"
+      "title": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "hot": "818"
     },
     {
       "rank": 8,
-      "title": "neuphonic/neutts-mini-1",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "hot": "708"
+      "title": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "hot": "544"
     },
     {
       "rank": 9,
-      "title": "inclusionAI/Ling-3.3-flash",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "hot": "562"
+      "title": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "hot": "697"
     },
     {
       "rank": 10,
-      "title": "tencent/Hy4.1-flash",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "hot": "604"
+      "title": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "hot": "601"
     }
   ]
 }
