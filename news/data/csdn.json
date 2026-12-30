@@ -1,68 +1,68 @@
 {
   "source": "csdn",
   "title": "CSDN",
-  "updated_at": "2026-12-30T07:00:50+00:00",
+  "updated_at": "2026-12-30T14:56:28+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "写在 2026 年的末尾，致AI时代迷茫的你",
-      "url": "https://blog.csdn.net/Face_FeaR/article/details/173244927",
-      "hot": "23887"
+      "title": "【Linux网络】多台电脑共用一个公网 IP，路由器怎么知道回包该给谁？从 NAT、NAPT 到代理与内网穿透",
+      "url": "https://blog.csdn.net/2402_87731470/article/details/173203910",
+      "hot": "20549"
     },
     {
       "rank": 2,
-      "title": "【Linux网络】多台电脑共用一个公网 IP，路由器怎么知道回包该给谁？从 NAT、NAPT 到代理与内网穿透",
-      "url": "https://blog.csdn.net/2402_87731470/article/details/173203910",
-      "hot": "19276"
+      "title": "写在 2026 年的末尾，致AI时代迷茫的你",
+      "url": "https://blog.csdn.net/Face_FeaR/article/details/173244927",
+      "hot": "19001"
     },
     {
       "rank": 3,
-      "title": "抽屉里还有台闲置安卓机?用OpenList把手机存储变成可访问的文件空间",
-      "url": "https://blog.csdn.net/2401_87848736/article/details/173242001",
-      "hot": "18669"
+      "title": "飞牛NAS部署MediaGo：网页媒体下载任务集中管理与远程提交实战",
+      "url": "https://blog.csdn.net/qq_54796785/article/details/173189593",
+      "hot": "18047"
     },
     {
       "rank": 4,
-      "title": "【AI智能体】SpringBoot AI CRM 项目从部署到二次开发实战操作详解",
-      "url": "https://blog.csdn.net/zhangcongyi420/article/details/172262357",
-      "hot": "16456"
+      "title": "抽屉里还有台闲置安卓机?用OpenList把手机存储变成可访问的文件空间",
+      "url": "https://blog.csdn.net/2401_87848736/article/details/173242001",
+      "hot": "15735"
     },
     {
       "rank": 5,
       "title": "开源工程评测｜NVIDIA/physicsnemo：面向物理机器学习 Physics‑AI 的 SciML 框架",
       "url": "https://blog.csdn.net/TunerT_TQ/article/details/173152741",
-      "hot": "14685"
+      "hot": "14704"
     },
     {
       "rank": 6,
-      "title": "飞牛NAS部署MediaGo：网页媒体下载任务集中管理与远程提交实战",
-      "url": "https://blog.csdn.net/qq_54796785/article/details/173189593",
-      "hot": "13817"
+      "title": "2026高德空间智能开发者大赛：AI agent 城市沙盘 CitySandbox 全栈技术拆解",
+      "url": "https://blog.csdn.net/qq_36034945/article/details/173251565",
+      "hot": "13132"
     },
     {
       "rank": 7,
-      "title": "两台 DGX Spark 跑 Qwen4，怎么部署？多人共使用效果如何？",
-      "url": "https://blog.csdn.net/Haozhongqing/article/details/173190987",
-      "hot": "12136"
+      "title": "详解 Flowable 工作流引擎核心设计：流程版本管理与动态发布机制",
+      "url": "https://blog.csdn.net/zhouzhongyan/article/details/173153430",
+      "hot": "11065"
     },
     {
       "rank": 8,
-      "title": "【LangChainV1】（三）Agent 核心能力：模型、工具、提示词、结构化输出与状态",
-      "url": "https://blog.csdn.net/2601_96587588/article/details/173000740",
-      "hot": "12047"
+      "title": "Linux系统篇（十四）：从冯·诺依曼体系结构到操作系统与系统调用",
+      "url": "https://blog.csdn.net/2603_95728536/article/details/173190643",
+      "hot": "10105"
     },
     {
       "rank": 9,
-      "title": "假冒 Qwen4 模型投毒事件解读：一场不碰权重的 AI 供应链攻击",
-      "url": "https://blog.csdn.net/Rqaqedamancy/article/details/173196124",
-      "hot": "11362"
+      "title": "一张地铁站照片如何生成可交互 3D 网页：WorkBuddy（DeepSeek-V4.1-Flash）+ EdgeOne Makers Skills 实录",
+      "url": "https://blog.csdn.net/yelangkingwuzuhu/article/details/173137702",
+      "hot": "10029"
     },
     {
       "rank": 10,
-      "title": "一张地铁站照片如何生成可交互 3D 网页：WorkBuddy（DeepSeek-V4.1-Flash）+ EdgeOne Makers Skills 实录",
-      "url": "https://blog.csdn.net/yelangkingwuzuhu/article/details/173137702",
-      "hot": "10693"
+      "title": "两台 DGX Spark 跑 Qwen4，怎么部署？多人共使用效果如何？",
+      "url": "https://blog.csdn.net/Haozhongqing/article/details/173190987",
+      "hot": "8659"
     }
   ]
 }

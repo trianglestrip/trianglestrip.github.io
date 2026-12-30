@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-30T07:01:02+00:00",
+  "updated_at": "2026-12-30T14:56:42+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
-      "url": "https://www.oschina.net/news/504643",
-      "hot": "Wed, 30 Dec 2026 10:40:05 +0800"
+      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+      "hot": "Wed, 30 Dec 2026 19:22:10 +0800"
     },
     {
       "rank": 2,
-      "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
-      "url": "https://www.oschina.net/news/504635",
-      "hot": "Tue, 29 Dec 2026 22:02:53 +0800"
+      "title": "分布式性能优化-关键基础设施",
+      "url": "https://my.oschina.net/xiandafu/blog/19873779",
+      "hot": "Wed, 30 Dec 2026 19:07:57 +0800"
     },
     {
       "rank": 3,
-      "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
-      "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
-      "hot": "Tue, 29 Dec 2026 18:59:47 +0800"
+      "title": "英伟达开源 Agent 框架“nano-code2video”，用代码生成 3D 场景",
+      "url": "https://www.oschina.net/news/504665/nvidia-nanolize-code2video",
+      "hot": "Wed, 30 Dec 2026 19:03:55 +0800"
     },
     {
       "rank": 4,
-      "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
-      "url": "https://www.oschina.net/news/504633",
-      "hot": "Tue, 29 Dec 2026 17:59:17 +0800"
+      "title": "Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶",
+      "url": "https://www.oschina.net/news/504664/easysearch-3-0-0-release",
+      "hot": "Wed, 30 Dec 2026 18:55:49 +0800"
     },
     {
       "rank": 5,
-      "title": "爱丁堡大学将 OpenMP 和 OpenACC 程序移植到 Tenstorrent 加速器",
-      "url": "https://www.oschina.net/doc/878",
-      "hot": "Tue, 29 Dec 2026 17:58:29 +0800"
+      "title": "Goodlink 全新传输协议，叠加 BBR 拥塞控制算法与丢包补偿",
+      "url": "https://www.oschina.net/news/504663",
+      "hot": "Wed, 30 Dec 2026 18:45:39 +0800"
     },
     {
       "rank": 6,
-      "title": "Anthropic 承认 Claude 桌面版检测代码越界，已停用 Umber Finch",
-      "url": "https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers",
-      "hot": "Tue, 29 Dec 2026 16:59:33 +0800"
+      "title": "一张照片、一段声音，YiMu v1 让数字人实时响应文字指令",
+      "url": "https://www.oschina.net/doc/882",
+      "hot": "Wed, 30 Dec 2026 17:04:55 +0800"
     },
     {
       "rank": 7,
-      "title": "Mugsun 1.0 开源中后台上线，顺带发了 uni-app x 五端组件库 v1.1.0",
-      "url": "https://www.oschina.net/news/504628",
-      "hot": "Tue, 29 Dec 2026 16:52:24 +0800"
+      "title": "数据库迁移同步工具CloudCanal新版本发布，OceanBase Oracle原生直连CDC",
+      "url": "https://www.oschina.net/news/504649",
+      "hot": "Wed, 30 Dec 2026 16:27:43 +0800"
     },
     {
       "rank": 8,
-      "title": "12 张 AI 生成的全景图，腾讯与四川大学等将其还原成立体场景",
-      "url": "https://www.oschina.net/doc/873",
-      "hot": "Tue, 29 Dec 2026 16:41:10 +0800"
+      "title": "JimuBI 积木 BI 2.6.0：一句话生成仪表盘，选张表就能出图",
+      "url": "https://www.oschina.net/news/504648",
+      "hot": "Wed, 30 Dec 2026 16:03:55 +0800"
     },
     {
       "rank": 9,
-      "title": "2027 年，Code2Video 会长出更多重磅能力",
-      "url": "https://my.oschina.net/u/9771256/blog/19854851",
-      "hot": "Tue, 29 Dec 2026 15:55:36 +0800"
+      "title": "JimuReport 积木报表 2.6.0：四项功能免费开放，复杂报表从取数到打印更顺手",
+      "url": "https://www.oschina.net/news/504647",
+      "hot": "Wed, 30 Dec 2026 16:00:00 +0800"
     },
     {
       "rank": 10,
-      "title": "马斯克：22 万块 GB300 训练完 3.6T 模型只要 20 天，旧 JAX 栈要半年",
-      "url": "https://www.oschina.net/news/504616",
-      "hot": "Tue, 29 Dec 2026 15:18:42 +0800"
+      "title": "只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%",
+      "url": "https://www.oschina.net/doc/879",
+      "hot": "Wed, 30 Dec 2026 15:57:24 +0800"
     }
   ]
 }

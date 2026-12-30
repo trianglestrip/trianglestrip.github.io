@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-30T07:01:17+00:00",
+  "updated_at": "2026-12-30T14:56:54+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -44,25 +44,25 @@
       "rank": 7,
       "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
       "url": "https://huggingface.co/papers/2412.20138",
-      "hot": "177"
+      "hot": "178"
     },
     {
       "rank": 8,
-      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
-      "url": "https://huggingface.co/papers/2309.06180",
-      "hot": "84"
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "hot": "77"
     },
     {
       "rank": 9,
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "url": "https://huggingface.co/papers/2612.41456",
-      "hot": "99"
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "url": "https://huggingface.co/papers/2309.06180",
+      "hot": "85"
     },
     {
       "rank": 10,
-      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
-      "url": "https://huggingface.co/papers/2611.26603",
-      "hot": "43"
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "hot": "100"
     }
   ]
 }

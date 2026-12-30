@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2026-12-30T07:00:58+00:00",
+  "updated_at": "2026-12-30T14:56:35+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -24,45 +24,45 @@
     },
     {
       "rank": 4,
-      "title": "HarmonyOS 动效实战：标题栏线条小猫的实现 —— 帧动画选型、状态机管理与资源优化",
-      "url": "https://ost.51cto.com/posts/68589",
-      "hot": "HarmonyOS动效实战：标题栏线条小猫的实现&mdash;&mdash;帧动画选型、状态机管理与资源优化本文以应用[「不想上班」](https:appgallery.huawei.comapp..."
+      "title": "前亚马逊工程师揭露硅谷“AI Washing”： 程序员对AI的恐慌被夸大了，现在反而是入行的好时机",
+      "url": "https://www.51cto.com/article/865521.html",
+      "hot": "小时候，阿查里亚照着书把代码敲进电脑，游戏能玩了，他就知道自己做成了。几十年后，他给年轻程序员的建议里多了一个动作：发出来，让别人试试。自己用得很顺手的软件，换个人可能连第一步都不知道该点哪儿。原本以为最重要的功能，对方试了一遍就再也没打开过。"
     },
     {
       "rank": 5,
-      "title": "【三方库】HarmonyOS 7 AmbilWarna 拼豆图纸开发（五）｜四邻域孤点检测与细节保护",
-      "url": "https://ost.51cto.com/posts/68588",
-      "hot": "打开豆绘，载入默认灯塔，先忍住别碰&ldquo;确认清理&rdquo;。把修图页上的预览打开，找第十七列、第二十二行。第一篇里我特意把它的数组下标写了下来..."
+      "title": "【HarmonyOS 7 合影隐私处理（八）】｜从漏检排查到成片交付的回归测试",
+      "url": "https://ost.51cto.com/posts/68623",
+      "hot": "只找到一张脸时仍有三人漏遮，恢复四个自动框后再补遮灯塔看开头几秒，检测门槛调到28，照片上只剩一个深蓝方块。我点了一次全遮。画面没动..."
     },
     {
       "rank": 6,
+      "title": "【HarmonyOS 7 合影隐私处理（七）】｜PixelMap 编码与 PNG 逐字节回读",
+      "url": "https://ost.51cto.com/posts/68622",
+      "hot": "从蒙版进入成片复查，编码回读通过后请求下载这次我把编辑器关了。桌面上只留下载回来的那张图片，换个解码器打开，重新数一遍上面有多少个..."
+    },
+    {
+      "rank": 7,
       "title": "DeepSeek 工程师的年终总结，他正在亲手教会 AI 取代自己",
       "url": "https://www.51cto.com/article/865383.html",
       "hot": "做过底层性能调优的人大概都知道，现代芯片里的张量计算单元算得飞快，真正拖慢速度的，往往是把数据从大显存（HBM）搬进片上存储器（SRAM）的那段路——好比大厨炒菜三秒一锅，却老得自己跑去冷库一趟趟端食材。"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "UltraCache：高性能 KV Cache 架构实践",
       "url": "https://www.51cto.com/article/865448.html",
       "hot": "缓存与推理服务伴生。 UltraCache 利用推理机富余的主机内存、SSD 和 RDMA 带宽，按网络域自动组池，随推理服务扩缩容。每台新增推理机都能分担索引查询和数据读写。"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "私钥没被偷，钱照样划出去了  ——关于银企直联的分析",
       "url": "https://www.51cto.com/article/865387.html",
       "hot": "密码学没有输给AI，失效的是把审批、改参数、盖章和看日志放在同一间屋子里的授权假设。企业要继续享受银企直联的效率，就得接受一个交换，让盖章的机器专心盖章，把决定这笔钱该不该付出去的权力放到它够不到的地方。签名真实，不等于业务真实。"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "突发！数学界大一统来了？匿名大佬甩出GLn广义黎曼猜想全证明，MIT已验证过半",
       "url": "https://www.51cto.com/article/865429.html",
       "hot": "一个名为“constantterm”的匿名GitHub账户上传了仓库gln，宣称用Lean形式化证明了Langlands纲领中的关键进展。"
-    },
-    {
-      "rank": 10,
-      "title": "一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型NeuroPlato",
-      "url": "https://www.51cto.com/article/865428.html",
-      "hot": "清华大学贾晓轩、王立元团队提出并开源了跨模态、跨物种的通用大脑基础模型 NeuroPlato。"
     }
   ]
 }
