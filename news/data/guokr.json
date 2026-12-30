@@ -1,8 +1,9 @@
 {
   "source": "guokr",
   "title": "果壳",
-  "updated_at": "2026-12-30T14:54:15+00:00",
-  "fetch_ok": true,
+  "updated_at": "2026-12-30T20:59:35+00:00",
+  "fetch_ok": false,
+  "error": "Command '['hotboard', 'guokr', '--format', 'json']' timed out after 60 seconds",
   "items": [
     {
       "rank": 1,
