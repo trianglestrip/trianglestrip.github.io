@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-31T08:14:58+00:00",
+  "updated_at": "2026-12-31T16:25:04+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
+      "url": "https://www.oschina.net/news/504694/ladybird-windows-alpha",
+      "hot": "Thu, 31 Dec 2026 18:35:31 +0800"
+    },
+    {
+      "rank": 2,
+      "title": "有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪",
+      "url": "https://www.oschina.net/news/504693/vlc-santa-hat",
+      "hot": "Thu, 31 Dec 2026 18:06:55 +0800"
+    },
+    {
+      "rank": 3,
+      "title": "AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型",
+      "url": "https://www.oschina.net/doc/888",
+      "hot": "Thu, 31 Dec 2026 17:03:29 +0800"
+    },
+    {
+      "rank": 4,
+      "title": "qData 数据中台开源版 v2.0.2 发布：增强 SQL 解析能力，优化脚本执行与 Oracle 元数据采集",
+      "url": "https://www.oschina.net/news/504690",
+      "hot": "Thu, 31 Dec 2026 16:55:21 +0800"
+    },
+    {
+      "rank": 5,
+      "title": "六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力",
+      "url": "https://www.oschina.net/doc/887",
+      "hot": "Thu, 31 Dec 2026 16:30:57 +0800"
+    },
+    {
+      "rank": 6,
+      "title": "AMH 7.4 发布，安全稳定轻量纯净的主机面板",
+      "url": "https://www.oschina.net/news/504686",
+      "hot": "Thu, 31 Dec 2026 16:20:44 +0800"
+    },
+    {
+      "rank": 7,
       "title": "“安卓跑 iOS”开源项目 iDroid 发布更新，显著提升帧率刷新绘制性能",
       "url": "https://www.oschina.net/news/504684",
       "hot": "Thu, 31 Dec 2026 15:48:39 +0800"
     },
     {
-      "rank": 2,
+      "rank": 8,
       "title": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
       "url": "https://my.oschina.net/IDP/blog/19873395",
       "hot": "Thu, 31 Dec 2026 14:38:07 +0800"
     },
     {
-      "rank": 3,
+      "rank": 9,
       "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
       "url": "https://my.oschina.net/u/5783135/blog/19844775",
       "hot": "Thu, 31 Dec 2026 14:37:29 +0800"
     },
     {
-      "rank": 4,
+      "rank": 10,
       "title": "开源数据库管理工具CloudDM支持SQL工单支持数据导入、导出和回滚备份",
       "url": "https://www.oschina.net/news/504678",
       "hot": "Thu, 31 Dec 2026 13:56:59 +0800"
-    },
-    {
-      "rank": 5,
-      "title": "qData 开源主数据平台（qData-mdm） v1.1.1 发布：升级全流程审批管理，完善主数据治理体系",
-      "url": "https://www.oschina.net/news/504677",
-      "hot": "Thu, 31 Dec 2026 13:40:22 +0800"
-    },
-    {
-      "rank": 6,
-      "title": "青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台",
-      "url": "https://www.oschina.net/news/504676",
-      "hot": "Thu, 31 Dec 2026 13:05:49 +0800"
-    },
-    {
-      "rank": 7,
-      "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
-      "url": "https://www.oschina.net/news/504675",
-      "hot": "Thu, 31 Dec 2026 12:08:47 +0800"
-    },
-    {
-      "rank": 8,
-      "title": "glibc 修复隐藏了 26 年的漏洞，普通用户无需密码即可提权 Root",
-      "url": "https://www.oschina.net/news/504673/glibc-local-privilege-escalation",
-      "hot": "Thu, 31 Dec 2026 11:46:52 +0800"
-    },
-    {
-      "rank": 9,
-      "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
-      "url": "https://www.oschina.net/news/504672",
-      "hot": "Thu, 31 Dec 2026 10:57:41 +0800"
-    },
-    {
-      "rank": 10,
-      "title": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞",
-      "url": "https://www.oschina.net/news/504669",
-      "hot": "Thu, 31 Dec 2026 07:44:15 +0800"
     }
   ]
 }

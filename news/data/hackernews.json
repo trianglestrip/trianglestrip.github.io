@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-31T08:14:55+00:00",
+  "updated_at": "2026-12-31T16:25:01+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "hot": "49"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "hot": "358"
     },
     {
       "rank": 2,
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "hot": "541"
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hot": "1007"
     },
     {
       "rank": 3,
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "hot": "1104"
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "hot": "86"
     },
     {
       "rank": 4,
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "hot": "971"
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "hot": "47"
     },
     {
       "rank": 5,
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
-      "hot": "171"
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "hot": "134"
     },
     {
       "rank": 6,
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "hot": "527"
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "hot": "31"
     },
     {
       "rank": 7,
-      "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
-      "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
-      "hot": "5"
-    },
-    {
-      "rank": 8,
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
       "hot": "411"
     },
     {
+      "rank": 8,
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "hot": "57"
+    },
+    {
       "rank": 9,
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "hot": "148"
+      "title": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "hot": "54"
     },
     {
       "rank": 10,
-      "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "hot": "12"
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "hot": "83"
     }
   ]
 }
