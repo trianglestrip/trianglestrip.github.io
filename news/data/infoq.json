@@ -1,68 +1,68 @@
 {
   "source": "infoq",
   "title": "InfoQ",
-  "updated_at": "2026-12-31T01:30:50+00:00",
+  "updated_at": "2026-12-31T08:14:59+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
+      "url": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article",
+      "hot": "Thu, 31 Dec 2026 14:48:57 GMT"
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+      "url": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article",
+      "hot": "Thu, 31 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "rank": 3,
+      "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
+      "url": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article",
+      "hot": "Thu, 31 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "rank": 4,
+      "title": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia",
+      "url": "https://www.infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz?utm_source=rss&utm_medium=article",
+      "hot": "Thu, 31 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "rank": 5,
+      "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
+      "url": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article",
+      "hot": "Thu, 31 Dec 2026 11:22:11 GMT"
+    },
+    {
+      "rank": 6,
+      "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+      "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article",
+      "hot": "Thu, 31 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "rank": 7,
+      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+      "url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article",
+      "hot": "Thu, 31 Dec 2026 10:40:21 GMT"
+    },
+    {
+      "rank": 8,
+      "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
+      "url": "https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM?utm_source=rss&utm_medium=article",
+      "hot": "Thu, 31 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "rank": 9,
       "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
       "url": "https://www.infoq.cn/article/sO7irahYBCZD4916Q8iB?utm_source=rss&utm_medium=article",
       "hot": "Thu, 31 Dec 2026 09:00:00 GMT"
     },
     {
-      "rank": 2,
+      "rank": 10,
       "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
       "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
       "hot": "Wed, 30 Dec 2026 20:30:14 GMT"
-    },
-    {
-      "rank": 3,
-      "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
-      "url": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 30 Dec 2026 18:31:13 GMT"
-    },
-    {
-      "rank": 4,
-      "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
-      "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 30 Dec 2026 18:15:58 GMT"
-    },
-    {
-      "rank": 5,
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
-      "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 30 Dec 2026 18:07:40 GMT"
-    },
-    {
-      "rank": 6,
-      "title": "AI 说“做完了”，客户凭什么付钱？",
-      "url": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 30 Dec 2026 17:16:40 GMT"
-    },
-    {
-      "rank": 7,
-      "title": "一个 OPC 的难题，能变成另一个 OPC 的订单吗？",
-      "url": "https://www.infoq.cn/article/ulRPAFKOSfM4DKxl4r3y?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 30 Dec 2026 17:12:55 GMT"
-    },
-    {
-      "rank": 8,
-      "title": "AI 时代，我们该如何守住人类的主体性",
-      "url": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 30 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "rank": 9,
-      "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
-      "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 30 Dec 2026 13:00:00 GMT"
-    },
-    {
-      "rank": 10,
-      "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
-      "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
-      "hot": "Wed, 30 Dec 2026 12:00:00 GMT"
     }
   ]
 }

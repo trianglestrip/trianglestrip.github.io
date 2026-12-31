@@ -1,14 +1,14 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-30T21:01:57+00:00",
+  "updated_at": "2026-12-31T08:15:11+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "MinerU2.5: A Decoupled Vision-Language Model for Efficient\n  High-Resolution Document Parsing",
       "url": "https://huggingface.co/papers/2509.22186",
-      "hot": "186"
+      "hot": "187"
     },
     {
       "rank": 2,
@@ -24,45 +24,45 @@
     },
     {
       "rank": 4,
-      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
-      "url": "https://huggingface.co/papers/2612.39723",
-      "hot": ""
-    },
-    {
-      "rank": 5,
       "title": "Harness^2: Recursive Agent Harnessing for an Open World",
       "url": "https://huggingface.co/papers/2610.14224",
       "hot": "84"
     },
     {
+      "rank": 5,
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.39723",
+      "hot": ""
+    },
+    {
       "rank": 6,
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "url": "https://huggingface.co/papers/2612.02442",
-      "hot": "126"
+      "hot": "127"
     },
     {
       "rank": 7,
       "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
       "url": "https://huggingface.co/papers/2612.45409",
-      "hot": "87"
+      "hot": "111"
     },
     {
       "rank": 8,
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "url": "https://huggingface.co/papers/2612.45408",
-      "hot": "125"
+      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "url": "https://huggingface.co/papers/2412.20138",
+      "hot": "179"
     },
     {
       "rank": 9,
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "url": "https://huggingface.co/papers/2612.35593",
-      "hot": "96"
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "hot": "339"
     },
     {
       "rank": 10,
-      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-      "url": "https://huggingface.co/papers/2412.20138",
-      "hot": "178"
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "hot": "96"
     }
   ]
 }

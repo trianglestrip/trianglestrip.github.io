@@ -1,68 +1,68 @@
 {
   "source": "oschina",
   "title": "开源中国",
-  "updated_at": "2026-12-31T01:30:48+00:00",
+  "updated_at": "2026-12-31T08:14:58+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
-      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
-      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
-      "hot": "Wed, 30 Dec 2026 19:22:10 +0800"
+      "title": "“安卓跑 iOS”开源项目 iDroid 发布更新，显著提升帧率刷新绘制性能",
+      "url": "https://www.oschina.net/news/504684",
+      "hot": "Thu, 31 Dec 2026 15:48:39 +0800"
     },
     {
       "rank": 2,
-      "title": "分布式性能优化-关键基础设施",
-      "url": "https://my.oschina.net/xiandafu/blog/19873779",
-      "hot": "Wed, 30 Dec 2026 19:07:57 +0800"
+      "title": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
+      "url": "https://my.oschina.net/IDP/blog/19873395",
+      "hot": "Thu, 31 Dec 2026 14:38:07 +0800"
     },
     {
       "rank": 3,
-      "title": "英伟达开源 Agent 框架“nano-code2video”，用代码生成 3D 场景",
-      "url": "https://www.oschina.net/news/504665/nvidia-nanolize-code2video",
-      "hot": "Wed, 30 Dec 2026 19:03:55 +0800"
+      "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+      "url": "https://my.oschina.net/u/5783135/blog/19844775",
+      "hot": "Thu, 31 Dec 2026 14:37:29 +0800"
     },
     {
       "rank": 4,
-      "title": "Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶",
-      "url": "https://www.oschina.net/news/504664/easysearch-3-0-0-release",
-      "hot": "Wed, 30 Dec 2026 18:55:49 +0800"
+      "title": "开源数据库管理工具CloudDM支持SQL工单支持数据导入、导出和回滚备份",
+      "url": "https://www.oschina.net/news/504678",
+      "hot": "Thu, 31 Dec 2026 13:56:59 +0800"
     },
     {
       "rank": 5,
-      "title": "Goodlink 全新传输协议，叠加 BBR 拥塞控制算法与丢包补偿",
-      "url": "https://www.oschina.net/news/504663",
-      "hot": "Wed, 30 Dec 2026 18:45:39 +0800"
+      "title": "qData 开源主数据平台（qData-mdm） v1.1.1 发布：升级全流程审批管理，完善主数据治理体系",
+      "url": "https://www.oschina.net/news/504677",
+      "hot": "Thu, 31 Dec 2026 13:40:22 +0800"
     },
     {
       "rank": 6,
-      "title": "一张照片、一段声音，YiMu v1 让数字人实时响应文字指令",
-      "url": "https://www.oschina.net/doc/882",
-      "hot": "Wed, 30 Dec 2026 17:04:55 +0800"
+      "title": "青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台",
+      "url": "https://www.oschina.net/news/504676",
+      "hot": "Thu, 31 Dec 2026 13:05:49 +0800"
     },
     {
       "rank": 7,
-      "title": "数据库迁移同步工具CloudCanal新版本发布，OceanBase Oracle原生直连CDC",
-      "url": "https://www.oschina.net/news/504649",
-      "hot": "Wed, 30 Dec 2026 16:27:43 +0800"
+      "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+      "url": "https://www.oschina.net/news/504675",
+      "hot": "Thu, 31 Dec 2026 12:08:47 +0800"
     },
     {
       "rank": 8,
-      "title": "JimuBI 积木 BI 2.6.0：一句话生成仪表盘，选张表就能出图",
-      "url": "https://www.oschina.net/news/504648",
-      "hot": "Wed, 30 Dec 2026 16:03:55 +0800"
+      "title": "glibc 修复隐藏了 26 年的漏洞，普通用户无需密码即可提权 Root",
+      "url": "https://www.oschina.net/news/504673/glibc-local-privilege-escalation",
+      "hot": "Thu, 31 Dec 2026 11:46:52 +0800"
     },
     {
       "rank": 9,
-      "title": "JimuReport 积木报表 2.6.0：四项功能免费开放，复杂报表从取数到打印更顺手",
-      "url": "https://www.oschina.net/news/504647",
-      "hot": "Wed, 30 Dec 2026 16:00:00 +0800"
+      "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
+      "url": "https://www.oschina.net/news/504672",
+      "hot": "Thu, 31 Dec 2026 10:57:41 +0800"
     },
     {
       "rank": 10,
-      "title": "只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%",
-      "url": "https://www.oschina.net/doc/879",
-      "hot": "Wed, 30 Dec 2026 15:57:24 +0800"
+      "title": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞",
+      "url": "https://www.oschina.net/news/504669",
+      "hot": "Thu, 31 Dec 2026 07:44:15 +0800"
     }
   ]
 }
