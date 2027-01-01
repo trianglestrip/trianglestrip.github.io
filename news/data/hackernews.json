@@ -1,68 +1,68 @@
 {
   "source": "hackernews",
   "title": "Hacker News",
-  "updated_at": "2026-12-31T22:00:17+00:00",
+  "updated_at": "2027-01-01T02:30:01+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "hot": "308"
+      "hot": "605"
     },
     {
       "rank": 2,
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "hot": "465"
+      "hot": "680"
     },
     {
       "rank": 3,
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "hot": "302"
+      "title": "The $25B Eigenvector [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "hot": "44"
     },
     {
       "rank": 4,
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "hot": "27"
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "hot": "72"
     },
     {
       "rank": 5,
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "hot": "1191"
+      "title": "What Do People Do All Day?",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "hot": "201"
     },
     {
       "rank": 6,
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "hot": "60"
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "hot": "283"
     },
     {
       "rank": 7,
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "hot": "121"
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "hot": "88"
     },
     {
       "rank": 8,
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "hot": "222"
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "hot": "133"
     },
     {
       "rank": 9,
-      "title": "Niri 26.12 Released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "hot": "157"
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "hot": "720"
     },
     {
       "rank": 10,
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "hot": "49"
+      "title": "Fil-C Forks",
+      "url": "https://fil-c.org/forks",
+      "hot": "96"
     }
   ]
 }

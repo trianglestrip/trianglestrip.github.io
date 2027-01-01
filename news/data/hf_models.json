@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2026-12-31T16:25:18+00:00",
+  "updated_at": "2027-01-01T02:30:16+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "hot": "3585"
+      "hot": "3753"
     },
     {
       "rank": 2,
       "title": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "hot": "919"
+      "hot": "958"
     },
     {
       "rank": 3,
-      "title": "FermionResearch/Neutrino-2",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "hot": "1218"
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "hot": "12688"
     },
     {
       "rank": 4,
-      "title": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "12620"
+      "title": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "hot": "1243"
     },
     {
       "rank": 5,
       "title": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "hot": "667"
+      "hot": "686"
     },
     {
       "rank": 6,
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "2597"
+      "hot": "2609"
     },
     {
       "rank": 7,
       "title": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "hot": "985"
+      "hot": "1016"
     },
     {
       "rank": 8,
       "title": "inclusionAI/Ling-3.3-flash",
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "hot": "657"
+      "hot": "669"
     },
     {
       "rank": 9,
-      "title": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "hot": "1452"
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "hot": "5457"
     },
     {
       "rank": 10,
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "hot": "3293"
+      "hot": "3312"
     }
   ]
 }

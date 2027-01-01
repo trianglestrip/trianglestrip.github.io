@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
   "title": "HF 热门论文",
-  "updated_at": "2026-12-31T16:25:18+00:00",
+  "updated_at": "2027-01-01T02:30:16+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -26,13 +26,13 @@
       "rank": 4,
       "title": "Harness^2: Recursive Agent Harnessing for an Open World",
       "url": "https://huggingface.co/papers/2610.14224",
-      "hot": "84"
+      "hot": "85"
     },
     {
       "rank": 5,
       "title": "Marlin: Recurrent KV Memory for Looped Language Models",
       "url": "https://huggingface.co/papers/2612.39723",
-      "hot": ""
+      "hot": "1"
     },
     {
       "rank": 6,
@@ -42,27 +42,27 @@
     },
     {
       "rank": 7,
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "url": "https://huggingface.co/papers/2612.45409",
-      "hot": "112"
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "hot": "50"
     },
     {
       "rank": 8,
+      "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and\n  Training Recipe",
+      "url": "https://huggingface.co/papers/2509.18154",
+      "hot": "64"
+    },
+    {
+      "rank": 9,
       "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
       "url": "https://huggingface.co/papers/2412.20138",
       "hot": "179"
     },
     {
-      "rank": 9,
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "url": "https://huggingface.co/papers/2612.35593",
-      "hot": "96"
-    },
-    {
       "rank": 10,
-      "title": "MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction",
-      "url": "https://huggingface.co/papers/2604.27393",
-      "hot": "70"
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "hot": "112"
     }
   ]
 }
