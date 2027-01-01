@@ -1,68 +1,68 @@
 {
   "source": "juejin",
   "title": "稀土掘金",
-  "updated_at": "2027-01-01T10:02:40+00:00",
+  "updated_at": "2027-01-01T18:00:55+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "Android 18 要改 GC 了，又要整大活了",
       "url": "https://juejin.cn/post/7724631263613108251",
-      "hot": "603"
+      "hot": "666"
     },
     {
       "rank": 2,
-      "title": "外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多",
-      "url": "https://juejin.cn/post/7725063359649349667",
-      "hot": "549"
+      "title": "受够了给 React 的设计哲学擦屁股？是时候试试 Svelte 5 了",
+      "url": "https://juejin.cn/post/7724707568652271626",
+      "hot": "396"
     },
     {
       "rank": 3,
-      "title": "AI 时代的 Mac，为什么一定要选 64G 以上？",
-      "url": "https://juejin.cn/post/7724560484246618112",
-      "hot": "477"
+      "title": "skydive平替freefall做UI自动化，快是真的快...",
+      "url": "https://juejin.cn/post/7724673266463588403",
+      "hot": "324"
     },
     {
       "rank": 4,
-      "title": "测了一把 Kimi K3.2 Flash，依旧国模审美天花板",
-      "url": "https://juejin.cn/post/7724614148995022899",
-      "hot": "351"
+      "title": "AI写给不如摸鱼去的一封信：你说「我们」的时候，算上我了吗？",
+      "url": "https://juejin.cn/post/7724645915449344015",
+      "hot": "270"
     },
     {
       "rank": 5,
-      "title": "受够了给 React 的设计哲学擦屁股？是时候试试 Svelte 5 了",
-      "url": "https://juejin.cn/post/7724707568652271626",
-      "hot": "342"
+      "title": "Android 异步编程反模式：用 while(true) + sleep() 等待异步通知",
+      "url": "https://juejin.cn/post/7724569979962556456",
+      "hot": "234"
     },
     {
       "rank": 6,
-      "title": "skydive平替freefall做UI自动化，快是真的快...",
-      "url": "https://juejin.cn/post/7724673266463588403",
-      "hot": "279"
-    },
-    {
-      "rank": 7,
-      "title": "AI写给不如摸鱼去的一封信：你说「我们」的时候，算上我了吗？",
-      "url": "https://juejin.cn/post/7724645915449344015",
-      "hot": "252"
-    },
-    {
-      "rank": 8,
-      "title": "大模型的本质是什么？",
-      "url": "https://juejin.cn/post/7724562490625474587",
+      "title": "2026 年度总结：AI 给我带来压迫、迷茫、无力的一年",
+      "url": "https://juejin.cn/post/7724970283995906075",
       "hot": "225"
     },
     {
-      "rank": 9,
-      "title": "22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半",
-      "url": "https://juejin.cn/post/7724967312226730010",
+      "rank": 7,
+      "title": "我做了个跨境独立站，进价 0.78 美元的手套，结账要 18.99 美元",
+      "url": "https://juejin.cn/post/7724947265790558246",
       "hot": "216"
     },
     {
+      "rank": 8,
+      "title": "一键回到\"案发现场\"：客户端排障如何从20分钟压到5分钟",
+      "url": "https://juejin.cn/post/7724853367697031204",
+      "hot": "198"
+    },
+    {
+      "rank": 9,
+      "title": "程序员被裁别先签“个人原因”！从取证、写仲裁申请书到强制执行，一篇讲透 N 与 2N",
+      "url": "https://juejin.cn/post/7725009021103800335",
+      "hot": "189"
+    },
+    {
       "rank": 10,
-      "title": "Android 异步编程反模式：用 while(true) + sleep() 等待异步通知",
-      "url": "https://juejin.cn/post/7724569979962556456",
-      "hot": "216"
+      "title": "vite 开发服务器暴露漏洞",
+      "url": "https://juejin.cn/post/7724927875980869651",
+      "hot": "189"
     }
   ]
 }
