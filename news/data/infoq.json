@@ -1,68 +1,68 @@
 {
   "source": "infoq",
   "title": "InfoQ",
-  "updated_at": "2027-01-01T02:30:06+00:00",
+  "updated_at": "2027-01-01T10:02:58+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 01 Jan 2027 12:00:00 GMT"
+    },
+    {
+      "rank": 2,
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 01 Jan 2027 11:00:00 GMT"
+    },
+    {
+      "rank": 3,
       "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
       "url": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
       "hot": "Fri, 01 Jan 2027 10:00:00 GMT"
     },
     {
-      "rank": 2,
+      "rank": 4,
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "hot": "Fri, 01 Jan 2027 00:12:00 GMT"
+    },
+    {
+      "rank": 5,
       "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
       "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
       "hot": "Thu, 31 Dec 2026 22:53:46 GMT"
     },
     {
-      "rank": 3,
+      "rank": 6,
       "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
       "url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article",
       "hot": "Thu, 31 Dec 2026 22:44:34 GMT"
     },
     {
-      "rank": 4,
+      "rank": 7,
       "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
       "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
       "hot": "Thu, 31 Dec 2026 19:18:43 GMT"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
       "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
       "hot": "Thu, 31 Dec 2026 19:18:24 GMT"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
       "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
       "hot": "Thu, 31 Dec 2026 19:04:31 GMT"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
       "url": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
       "hot": "Thu, 31 Dec 2026 18:16:37 GMT"
-    },
-    {
-      "rank": 8,
-      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
-      "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 31 Dec 2026 18:08:15 GMT"
-    },
-    {
-      "rank": 9,
-      "title": "一个视频，了解软件工厂、前沿软件工程，和 Kiro 最新发布",
-      "url": "https://www.infoq.cn/video/YMwpz8oZa6auBxYfZC7i?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 31 Dec 2026 17:54:12 GMT"
-    },
-    {
-      "rank": 10,
-      "title": "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续",
-      "url": "https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&utm_medium=article",
-      "hot": "Thu, 31 Dec 2026 17:23:50 GMT"
     }
   ]
 }
