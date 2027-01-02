@@ -1,68 +1,68 @@
 {
   "source": "hf_models",
   "title": "HF 热门模型",
-  "updated_at": "2027-01-02T03:33:40+00:00",
+  "updated_at": "2027-01-02T10:46:18+00:00",
   "fetch_ok": true,
   "items": [
     {
       "rank": 1,
       "title": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "hot": "4260"
+      "hot": "4375"
     },
     {
       "rank": 2,
       "title": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "hot": "1103"
+      "hot": "1127"
     },
     {
       "rank": 3,
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hot": "12872"
+      "hot": "12923"
     },
     {
       "rank": 4,
       "title": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "hot": "764"
+      "hot": "777"
     },
     {
       "rank": 5,
       "title": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "hot": "1110"
+      "hot": "1125"
     },
     {
       "rank": 6,
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "hot": "5559"
+      "hot": "5579"
     },
     {
       "rank": 7,
       "title": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "hot": "1301"
+      "hot": "1350"
     },
     {
       "rank": 8,
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "hot": "2693"
+      "hot": "2706"
     },
     {
       "rank": 9,
       "title": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "hot": "18483"
+      "hot": "18523"
     },
     {
       "rank": 10,
       "title": "riverai-org/River-1-Base",
       "url": "https://huggingface.co/riverai-org/River-1-Base",
-      "hot": "424"
+      "hot": "453"
     }
   ]
 }
