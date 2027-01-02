@@ -1,7 +1,7 @@
 {
   "source": "cto51",
   "title": "51CTO",
-  "updated_at": "2027-01-01T23:21:05+00:00",
+  "updated_at": "2027-01-02T03:33:26+00:00",
   "fetch_ok": true,
   "items": [
     {
@@ -30,39 +30,39 @@
     },
     {
       "rank": 5,
+      "title": "马斯克新年第一炸，Grok 5震撼发布！RSI登顶全球第一",
+      "url": "https://www.51cto.com/article/865678.html",
+      "hot": "开年第一天，马斯克携SpaceX SI，甩出一张震撼全球的王炸！就在刚刚，SpaceX Super Intelligence正式宣布，Grok 5 Beta发布。2027年开年第一波大招，让马斯克抢到了。"
+    },
+    {
+      "rank": 6,
       "title": "HarmonyOS 7.0 井字棋对战：落子动画与连线判胜",
       "url": "https://ost.51cto.com/posts/68897",
       "hot": "HarmonyOS7.0井字棋对战：落子动画与连线判胜井字棋的规则只有一句话：三子连成一线即胜。但落到代码里，问题会变成三个：谁负责判胜、动画..."
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "HarmonyOS 7.0 阔直板：宽度不产生价值就是浪费",
       "url": "https://ost.51cto.com/posts/68862",
       "hot": "HarmonyOS7.0阔直板：宽度不产生价值就是浪费阔直板PuraX上，单列列表项被拉得过长、底部tab挤掉内容区、右上角横滑够不着&mdash;&mdash;常规19.5:9长..."
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "程序员用AI提效，最后给产品经理创造了就业机会！Suno首席产品官：我原以为AI能让企业少招PM，结果恰恰相反",
       "url": "https://www.51cto.com/article/865674.html",
       "hot": "假设过去一个团队有10名程序员，配备一名产品经理。如今，借助AI，这10名程序员能够完成过去50名程序员的工作，那么，原来的那名产品经理，还能跟得上整个团队的开发速度吗？"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Claude Code 和 Codex 轮流干活，我居然只是个传话筒？",
       "url": "https://www.51cto.com/article/865557.html",
       "hot": "如果让 Codex 接着改代码，漏掉这四个答案确实让人血压上升；可要是反过来，请它独立审一遍 Claude Code 刚改完的代码，有些前任的想法倒未必该提前告诉它。"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Medical Image Analysis 2026 | FetUSAgents 如何用多智能体整合胎儿超声的工具测量与读图判断？",
       "url": "https://www.51cto.com/article/865602.html",
       "hot": "清华大学、加州大学圣地亚哥分校和四川大学华西第二医院的研究团队在这篇预印本中提出了 FetUSAgents。团队让专用视觉工具测量胎儿超声图像，同时让五个角色分别读图，再由一个仲裁者综合两路证据。团队还让单个模型读取相同工具的输出，以检验多智能体协作究竟能改善哪些判断。"
-    },
-    {
-      "rank": 10,
-      "title": "开源第一！清华Nature封面团队发布XeeAGI时空稀疏视觉大模型",
-      "url": "https://www.51cto.com/article/865600.html",
-      "hot": "2026 年的最后一天，一家孵化自清华大学类脑计算研究中心的初创企业晰见科技，正在改写 AI 看世界的方式。"
     }
   ]
 }
